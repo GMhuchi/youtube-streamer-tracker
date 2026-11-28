@@ -1,155 +1,7 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {
-    "UCEtUOMEAuAMz8dor89rt2RA": {
-      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-      "name": "心白てと",
-      "videoId": "g-zJ_8WdAmU",
-      "start": "2026-11-28T14:01:08Z",
-      "startSource": "observed",
-      "title": "〖 メン限 〗 11月が終わるから雑談しよ 〖 心白てと / ネオポルテ 〗",
-      "game": null,
-      "peakViewers": null,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-11-28T14:01:08Z",
-      "lastSeenAt": "2026-11-28T14:01:08Z",
-      "samples": []
-    },
-    "UCElYE3bfzjjmJ9xwjvro9Yw": {
-      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
-      "name": "日裏クロ",
-      "videoId": "hWKvbqSh9SY",
-      "start": "2026-11-28T14:01:08Z",
-      "startSource": "observed",
-      "title": "【雑談】夜は雑談に限る【日裏クロ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 51,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-11-28T14:01:08Z",
-      "lastSeenAt": "2026-11-28T14:01:08Z",
-      "samples": [
-        [
-          "2026-11-28T14:01:08Z",
-          51
-        ]
-      ]
-    },
-    "UCJWTT5HZQbrkP1NUBwwVEbQ": {
-      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-      "name": "望月ほぐの",
-      "videoId": "vhhPaDrUasI",
-      "start": "2026-11-28T14:01:08Z",
-      "startSource": "observed",
-      "title": "【ほぐラジ #13】今年も残り1ヶ月！やり残してることほぐのに言ってみ？【望月ほぐの/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 504,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-11-28T14:01:08Z",
-      "lastSeenAt": "2026-11-28T14:01:08Z",
-      "samples": [
-        [
-          "2026-11-28T14:01:08Z",
-          504
-        ]
-      ]
-    },
-    "UC_mXkuKyIkO1hYjSeMvbt5g": {
-      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
-      "name": "火狩夜れんま",
-      "videoId": "bERg4Qh69Bo",
-      "start": "2026-11-28T14:01:08Z",
-      "startSource": "observed",
-      "title": "【 PowerWash Simulator 】今月もそろそろ終わるね掃除雑談【ゆにれいど！/ 火狩夜れんま】",
-      "game": null,
-      "peakViewers": 31,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-11-28T14:01:08Z",
-      "lastSeenAt": "2026-11-28T14:01:08Z",
-      "samples": [
-        [
-          "2026-11-28T14:01:08Z",
-          31
-        ]
-      ]
-    },
-    "UCB-aip0wsqKQPcrLW1BBJaw": {
-      "channelId": "UCB-aip0wsqKQPcrLW1BBJaw",
-      "name": "綾見ユラ",
-      "videoId": "S_d5WV_tgpc",
-      "start": "2026-11-28T14:01:08Z",
-      "startSource": "observed",
-      "title": "調子はいかがですか",
-      "game": null,
-      "peakViewers": 93,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-11-28T14:01:08Z",
-      "lastSeenAt": "2026-11-28T14:01:08Z",
-      "samples": [
-        [
-          "2026-11-28T14:01:08Z",
-          93
-        ]
-      ]
-    },
-    "UCE0ETB-j-qiXQiKPIG-0tCA": {
-      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-      "name": "maŸUko",
-      "videoId": "gdTe_ZXsjJM",
-      "start": "2026-11-28T14:01:08Z",
-      "startSource": "observed",
-      "title": "🟣11/28【 #GTA5  】＃19 本当に今日はゆるく起きる #リライフ【 maŸUko / #Vtuber 】",
-      "game": null,
-      "peakViewers": 7,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-11-28T14:01:08Z",
-      "lastSeenAt": "2026-11-28T14:01:08Z",
-      "samples": [
-        [
-          "2026-11-28T14:01:08Z",
-          7
-        ]
-      ]
-    },
-    "UCXUu1nCtDMAbasD0wAK1cdw": {
-      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-      "name": "恋沼ミヤ",
-      "videoId": "FS2_adEwZvk",
-      "start": "2026-11-28T14:01:08Z",
-      "startSource": "observed",
-      "title": "【 Minecraftハードコア 】恋沼ミヤ視点🖤🍷🤍マイクラわからんけどミヤめろなら大丈夫だろ🔥【 #ミヤめろ / 恋沼ミヤ】",
-      "game": null,
-      "peakViewers": 35,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-11-28T14:01:08Z",
-      "lastSeenAt": "2026-11-28T14:01:08Z",
-      "samples": [
-        [
-          "2026-11-28T14:01:08Z",
-          35
-        ]
-      ]
-    },
-    "UCAS1tKQTTPVw4-TFnKTzvnw": {
-      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-      "name": "水上蒼太",
-      "videoId": "B-ixheUZwAE",
-      "start": "2026-11-28T14:01:08Z",
-      "startSource": "observed",
-      "title": "二周年カウントダウン配信　遂に水上蒼太も三年目に突入【水上蒼太/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 67,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-11-28T14:01:08Z",
-      "lastSeenAt": "2026-11-28T14:01:08Z",
-      "samples": [
-        [
-          "2026-11-28T14:01:08Z",
-          67
-        ]
-      ]
-    }
-  },
+  "open": {},
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -11334,12 +11186,7 @@
       "game": null,
       "peakViewers": 35,
       "avgViewers": 35.0,
-      "samples": [
-        [
-          "2026-10-14T12:55:26Z",
-          35
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -11356,12 +11203,7 @@
       "game": null,
       "peakViewers": 43,
       "avgViewers": 43.0,
-      "samples": [
-        [
-          "2026-10-14T12:55:26Z",
-          43
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -11378,12 +11220,7 @@
       "game": null,
       "peakViewers": 20,
       "avgViewers": 20.0,
-      "samples": [
-        [
-          "2026-10-14T12:55:26Z",
-          20
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -11400,12 +11237,7 @@
       "game": null,
       "peakViewers": 3,
       "avgViewers": 3.0,
-      "samples": [
-        [
-          "2026-10-14T12:55:26Z",
-          3
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -11422,12 +11254,7 @@
       "game": null,
       "peakViewers": 3,
       "avgViewers": 3.0,
-      "samples": [
-        [
-          "2026-10-14T12:55:26Z",
-          3
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -11444,12 +11271,7 @@
       "game": null,
       "peakViewers": 10,
       "avgViewers": 10.0,
-      "samples": [
-        [
-          "2026-10-14T12:55:26Z",
-          10
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -11466,12 +11288,7 @@
       "game": null,
       "peakViewers": 52,
       "avgViewers": 52.0,
-      "samples": [
-        [
-          "2026-10-14T12:55:26Z",
-          52
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -11488,16 +11305,7 @@
       "game": null,
       "peakViewers": 121,
       "avgViewers": 104.5,
-      "samples": [
-        [
-          "2026-10-14T12:55:26Z",
-          121
-        ],
-        [
-          "2026-10-14T17:49:11Z",
-          88
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -19214,6 +19022,177 @@
         [
           "2026-11-28T04:57:50Z",
           76
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "g-zJ_8WdAmU",
+      "videoUrl": "https://www.youtube.com/watch?v=g-zJ_8WdAmU",
+      "start": "2026-11-28T12:02:00Z",
+      "end": "2026-11-28T14:22:26Z",
+      "minutes": 140.4,
+      "startSource": "youtube",
+      "endSource": "youtube",
+      "title": "〖 メン限 〗 11月が終わるから雑談しよ 〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": null,
+      "avgViewers": null,
+      "samples": [],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
+      "name": "日裏クロ",
+      "videoId": "hWKvbqSh9SY",
+      "videoUrl": "https://www.youtube.com/watch?v=hWKvbqSh9SY",
+      "start": "2026-11-28T14:01:08Z",
+      "end": "2026-11-28T21:41:31Z",
+      "minutes": 460.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【雑談】夜は雑談に限る【日裏クロ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 51,
+      "avgViewers": 51.0,
+      "samples": [
+        [
+          "2026-11-28T14:01:08Z",
+          51
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "vhhPaDrUasI",
+      "videoUrl": "https://www.youtube.com/watch?v=vhhPaDrUasI",
+      "start": "2026-11-28T14:01:08Z",
+      "end": "2026-11-28T21:41:31Z",
+      "minutes": 460.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【ほぐラジ #13】今年も残り1ヶ月！やり残してることほぐのに言ってみ？【望月ほぐの/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 504,
+      "avgViewers": 504.0,
+      "samples": [
+        [
+          "2026-11-28T14:01:08Z",
+          504
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
+      "name": "火狩夜れんま",
+      "videoId": "bERg4Qh69Bo",
+      "videoUrl": "https://www.youtube.com/watch?v=bERg4Qh69Bo",
+      "start": "2026-11-28T14:01:08Z",
+      "end": "2026-11-28T21:41:31Z",
+      "minutes": 460.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 PowerWash Simulator 】今月もそろそろ終わるね掃除雑談【ゆにれいど！/ 火狩夜れんま】",
+      "game": null,
+      "peakViewers": 31,
+      "avgViewers": 31.0,
+      "samples": [
+        [
+          "2026-11-28T14:01:08Z",
+          31
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCB-aip0wsqKQPcrLW1BBJaw",
+      "name": "綾見ユラ",
+      "videoId": "S_d5WV_tgpc",
+      "videoUrl": "https://www.youtube.com/watch?v=S_d5WV_tgpc",
+      "start": "2026-11-28T14:01:08Z",
+      "end": "2026-11-28T21:41:31Z",
+      "minutes": 460.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "調子はいかがですか",
+      "game": null,
+      "peakViewers": 93,
+      "avgViewers": 93.0,
+      "samples": [
+        [
+          "2026-11-28T14:01:08Z",
+          93
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+      "name": "maŸUko",
+      "videoId": "gdTe_ZXsjJM",
+      "videoUrl": "https://www.youtube.com/watch?v=gdTe_ZXsjJM",
+      "start": "2026-11-28T14:01:08Z",
+      "end": "2026-11-28T21:41:31Z",
+      "minutes": 460.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "🟣11/28【 #GTA5  】＃19 本当に今日はゆるく起きる #リライフ【 maŸUko / #Vtuber 】",
+      "game": null,
+      "peakViewers": 7,
+      "avgViewers": 7.0,
+      "samples": [
+        [
+          "2026-11-28T14:01:08Z",
+          7
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+      "name": "恋沼ミヤ",
+      "videoId": "FS2_adEwZvk",
+      "videoUrl": "https://www.youtube.com/watch?v=FS2_adEwZvk",
+      "start": "2026-11-28T14:01:08Z",
+      "end": "2026-11-28T21:41:31Z",
+      "minutes": 460.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 Minecraftハードコア 】恋沼ミヤ視点🖤🍷🤍マイクラわからんけどミヤめろなら大丈夫だろ🔥【 #ミヤめろ / 恋沼ミヤ】",
+      "game": null,
+      "peakViewers": 35,
+      "avgViewers": 35.0,
+      "samples": [
+        [
+          "2026-11-28T14:01:08Z",
+          35
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+      "name": "水上蒼太",
+      "videoId": "B-ixheUZwAE",
+      "videoUrl": "https://www.youtube.com/watch?v=B-ixheUZwAE",
+      "start": "2026-11-28T14:01:08Z",
+      "end": "2026-11-28T21:41:31Z",
+      "minutes": 460.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "二周年カウントダウン配信　遂に水上蒼太も三年目に突入【水上蒼太/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 67,
+      "avgViewers": 67.0,
+      "samples": [
+        [
+          "2026-11-28T14:01:08Z",
+          67
         ]
       ],
       "isTargetGame": false
