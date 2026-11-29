@@ -1,60 +1,7 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {
-    "UCEtUOMEAuAMz8dor89rt2RA": {
-      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-      "name": "心白てと",
-      "videoId": "YuZzTXqxf_U",
-      "start": "2026-11-29T11:03:41Z",
-      "startSource": "observed",
-      "title": "〖 APEX 〗 ジブジブジブジブ〖 心白てと / ネオポルテ 〗",
-      "game": null,
-      "peakViewers": 484,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-11-29T11:03:41Z",
-      "lastSeenAt": "2026-11-29T11:03:41Z",
-      "samples": [
-        [
-          "2026-11-29T11:03:41Z",
-          484
-        ]
-      ]
-    },
-    "UCo3zRhsnXIieauvm6c-xwkA": {
-      "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
-      "name": "七乃羽すず",
-      "videoId": "S2m5rzg0vKA",
-      "start": "2026-11-29T11:03:41Z",
-      "startSource": "observed",
-      "title": "【雑談┊︎メンバー限定】2026.11月号｜最近の話とこれからの作戦会議【VTuber┊︎七乃羽すず】",
-      "game": null,
-      "peakViewers": null,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-11-29T11:03:41Z",
-      "lastSeenAt": "2026-11-29T11:03:41Z",
-      "samples": []
-    },
-    "UCE0ETB-j-qiXQiKPIG-0tCA": {
-      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-      "name": "maŸUko",
-      "videoId": "S4yGoJC-g_s",
-      "start": "2026-11-29T11:03:41Z",
-      "startSource": "observed",
-      "title": "🟣11/29【 #GTA5  】＃20 肉の日 #リライフ【 maŸUko / #Vtuber 】",
-      "game": null,
-      "peakViewers": 9,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-11-29T11:03:41Z",
-      "lastSeenAt": "2026-11-29T11:03:41Z",
-      "samples": [
-        [
-          "2026-11-29T11:03:41Z",
-          9
-        ]
-      ]
-    }
-  },
+  "open": {},
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -11443,12 +11390,7 @@
       "game": null,
       "peakViewers": 14,
       "avgViewers": 14.0,
-      "samples": [
-        [
-          "2026-10-15T13:40:53Z",
-          14
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -11465,12 +11407,7 @@
       "game": null,
       "peakViewers": 34,
       "avgViewers": 34.0,
-      "samples": [
-        [
-          "2026-10-15T13:40:53Z",
-          34
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -11487,12 +11424,7 @@
       "game": null,
       "peakViewers": 614,
       "avgViewers": 614.0,
-      "samples": [
-        [
-          "2026-10-15T13:40:53Z",
-          614
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -11509,12 +11441,7 @@
       "game": null,
       "peakViewers": 49,
       "avgViewers": 49.0,
-      "samples": [
-        [
-          "2026-10-15T13:40:53Z",
-          49
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -11531,12 +11458,7 @@
       "game": null,
       "peakViewers": 1,
       "avgViewers": 1.0,
-      "samples": [
-        [
-          "2026-10-15T13:40:53Z",
-          1
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -11553,12 +11475,7 @@
       "game": null,
       "peakViewers": 11,
       "avgViewers": 11.0,
-      "samples": [
-        [
-          "2026-10-15T13:40:53Z",
-          11
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -11575,12 +11492,7 @@
       "game": null,
       "peakViewers": 8,
       "avgViewers": 8.0,
-      "samples": [
-        [
-          "2026-10-15T13:40:53Z",
-          8
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -11597,12 +11509,7 @@
       "game": null,
       "peakViewers": 35,
       "avgViewers": 35.0,
-      "samples": [
-        [
-          "2026-10-15T13:40:53Z",
-          35
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -19231,6 +19138,67 @@
         [
           "2026-11-28T14:01:08Z",
           67
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
+      "name": "七乃羽すず",
+      "videoId": "S2m5rzg0vKA",
+      "videoUrl": "https://www.youtube.com/watch?v=S2m5rzg0vKA",
+      "start": "2026-11-29T09:59:29Z",
+      "end": "2026-11-29T11:54:17Z",
+      "minutes": 114.8,
+      "startSource": "youtube",
+      "endSource": "youtube",
+      "title": "【雑談┊︎メンバー限定】2026.11月号｜最近の話とこれからの作戦会議【VTuber┊︎七乃羽すず】",
+      "game": null,
+      "peakViewers": null,
+      "avgViewers": null,
+      "samples": [],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "YuZzTXqxf_U",
+      "videoUrl": "https://www.youtube.com/watch?v=YuZzTXqxf_U",
+      "start": "2026-11-29T11:03:41Z",
+      "end": "2026-11-29T19:11:26Z",
+      "minutes": 487.8,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "〖 APEX 〗 ジブジブジブジブ〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 484,
+      "avgViewers": 484.0,
+      "samples": [
+        [
+          "2026-11-29T11:03:41Z",
+          484
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+      "name": "maŸUko",
+      "videoId": "S4yGoJC-g_s",
+      "videoUrl": "https://www.youtube.com/watch?v=S4yGoJC-g_s",
+      "start": "2026-11-29T11:03:41Z",
+      "end": "2026-11-29T19:11:26Z",
+      "minutes": 487.8,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "🟣11/29【 #GTA5  】＃20 肉の日 #リライフ【 maŸUko / #Vtuber 】",
+      "game": null,
+      "peakViewers": 9,
+      "avgViewers": 9.0,
+      "samples": [
+        [
+          "2026-11-29T11:03:41Z",
+          9
         ]
       ],
       "isTargetGame": false
