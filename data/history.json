@@ -2,22 +2,79 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UC1_HUmjQShLtT_MuZjry3hQ": {
-      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-      "name": "グラニット",
-      "videoId": "pgZIT7M7ki4",
-      "start": "2026-11-30T01:26:13Z",
+    "UCEtUOMEAuAMz8dor89rt2RA": {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "qKI88KTsS8M",
+      "start": "2026-11-30T10:23:03Z",
       "startSource": "observed",
-      "title": "【 朝活 】雑談 そうシンプルな雑談【グラニット/ゆにれいど！】",
+      "title": "〖 APEX 〗 箱フルパ.ᐟ.ᐟ⭐︎やりたいキャラいっぱいある!! / レイド先輩、とい〖 心白てと / ネオポルテ 〗",
       "game": null,
-      "peakViewers": 21,
+      "peakViewers": 623,
       "isTargetGame": false,
-      "firstSeenAt": "2026-11-30T01:26:13Z",
-      "lastSeenAt": "2026-11-30T01:26:13Z",
+      "firstSeenAt": "2026-11-30T10:23:03Z",
+      "lastSeenAt": "2026-11-30T10:23:03Z",
       "samples": [
         [
-          "2026-11-30T01:26:13Z",
-          21
+          "2026-11-30T10:23:03Z",
+          623
+        ]
+      ]
+    },
+    "UC3Wxd3RwdF-3gwt-Bud0oEQ": {
+      "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
+      "name": "甘成じゅい",
+      "videoId": "zrLd-o0LShY",
+      "start": "2026-11-30T10:23:03Z",
+      "startSource": "observed",
+      "title": "〚 2周年記念配信〛まだ新人ですよねぇ？2年祝して皆でお祝うぞって！！ﾔｰ!!〚 甘成じゅい/ゆにれいど！ 〛",
+      "game": null,
+      "peakViewers": 43,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-11-30T10:23:03Z",
+      "lastSeenAt": "2026-11-30T10:23:03Z",
+      "samples": [
+        [
+          "2026-11-30T10:23:03Z",
+          43
+        ]
+      ]
+    },
+    "UC_mXkuKyIkO1hYjSeMvbt5g": {
+      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
+      "name": "火狩夜れんま",
+      "videoId": "HWoIrOFTEUc",
+      "start": "2026-11-30T10:23:03Z",
+      "startSource": "observed",
+      "title": "【 VALORANT 】VSPO ENさんの大会練習お手伝い w/概要欄【ゆにれいど！/ 火狩夜れんま】",
+      "game": null,
+      "peakViewers": 88,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-11-30T10:23:03Z",
+      "lastSeenAt": "2026-11-30T10:23:03Z",
+      "samples": [
+        [
+          "2026-11-30T10:23:03Z",
+          88
+        ]
+      ]
+    },
+    "UCXUu1nCtDMAbasD0wAK1cdw": {
+      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+      "name": "恋沼ミヤ",
+      "videoId": "fPoE9olnPjs",
+      "start": "2026-11-30T10:23:03Z",
+      "startSource": "observed",
+      "title": "【GTA６】新作でたのでやってみたいと思います…🔥　【#恋沼ミヤ】",
+      "game": null,
+      "peakViewers": 128,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-11-30T10:23:03Z",
+      "lastSeenAt": "2026-11-30T10:23:03Z",
+      "samples": [
+        [
+          "2026-11-30T10:23:03Z",
+          128
         ]
       ]
     }
@@ -11563,12 +11620,7 @@
       "game": null,
       "peakViewers": 261,
       "avgViewers": 261.0,
-      "samples": [
-        [
-          "2026-10-15T23:38:38Z",
-          261
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -11585,12 +11637,7 @@
       "game": null,
       "peakViewers": 22,
       "avgViewers": 22.0,
-      "samples": [
-        [
-          "2026-10-15T23:38:38Z",
-          22
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -19206,6 +19253,28 @@
         [
           "2026-11-29T11:03:41Z",
           9
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "pgZIT7M7ki4",
+      "videoUrl": "https://www.youtube.com/watch?v=pgZIT7M7ki4",
+      "start": "2026-11-30T01:26:13Z",
+      "end": "2026-11-30T10:23:03Z",
+      "minutes": 536.8,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 朝活 】雑談 そうシンプルな雑談【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 21,
+      "avgViewers": 21.0,
+      "samples": [
+        [
+          "2026-11-30T01:26:13Z",
+          21
         ]
       ],
       "isTargetGame": false
