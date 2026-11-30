@@ -1,7 +1,27 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {},
+  "open": {
+    "UC1_HUmjQShLtT_MuZjry3hQ": {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "pgZIT7M7ki4",
+      "start": "2026-11-30T01:26:13Z",
+      "startSource": "observed",
+      "title": "【 朝活 】雑談 そうシンプルな雑談【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 21,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-11-30T01:26:13Z",
+      "lastSeenAt": "2026-11-30T01:26:13Z",
+      "samples": [
+        [
+          "2026-11-30T01:26:13Z",
+          21
+        ]
+      ]
+    }
+  },
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -11526,20 +11546,7 @@
       "game": null,
       "peakViewers": 85,
       "avgViewers": 77.0,
-      "samples": [
-        [
-          "2026-10-15T13:40:53Z",
-          85
-        ],
-        [
-          "2026-10-15T17:54:42Z",
-          59
-        ],
-        [
-          "2026-10-15T20:59:45Z",
-          83
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
