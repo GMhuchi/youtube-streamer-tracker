@@ -2,22 +2,60 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UCJWTT5HZQbrkP1NUBwwVEbQ": {
-      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-      "name": "望月ほぐの",
-      "videoId": "v1rnoLVYGHY",
-      "start": "2026-12-04T23:54:12Z",
+    "UCEtUOMEAuAMz8dor89rt2RA": {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "o_wXyWXcSiI",
+      "start": "2026-12-05T06:21:18Z",
       "startSource": "observed",
-      "title": "【朝活/雑談】#328［2026.12/5］土曜日の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
+      "title": "〖 Potato Please 〗 ひたすらじゃがいもと向き合う、剥くだけに 〖 心白てと / ネオポルテ 〗",
       "game": null,
-      "peakViewers": 900,
+      "peakViewers": 146,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-04T23:54:12Z",
-      "lastSeenAt": "2026-12-04T23:54:12Z",
+      "firstSeenAt": "2026-12-05T06:21:18Z",
+      "lastSeenAt": "2026-12-05T06:21:18Z",
       "samples": [
         [
-          "2026-12-04T23:54:12Z",
-          900
+          "2026-12-05T06:21:18Z",
+          146
+        ]
+      ]
+    },
+    "UC3Wxd3RwdF-3gwt-Bud0oEQ": {
+      "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
+      "name": "甘成じゅい",
+      "videoId": "T0wCt8cqJJE",
+      "start": "2026-12-05T06:21:18Z",
+      "startSource": "observed",
+      "title": "〚 ゼルダの伝説 時のオカリナ〛コキリの村をでてオカリナを掲げていきてゆく#2〚 甘成じゅい/ゆにれいど！ 〛",
+      "game": null,
+      "peakViewers": 34,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-05T06:21:18Z",
+      "lastSeenAt": "2026-12-05T06:21:18Z",
+      "samples": [
+        [
+          "2026-12-05T06:21:18Z",
+          34
+        ]
+      ]
+    },
+    "UC1_HUmjQShLtT_MuZjry3hQ": {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "-44XBYFAmFQ",
+      "start": "2026-12-05T06:21:18Z",
+      "startSource": "observed",
+      "title": "【 Brick by Brick 】片づけに呼ばれたチル男 w/ぴりから【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 13,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-05T06:21:18Z",
+      "lastSeenAt": "2026-12-05T06:21:18Z",
+      "samples": [
+        [
+          "2026-12-05T06:21:18Z",
+          13
         ]
       ]
     }
@@ -12583,12 +12621,7 @@
       "game": null,
       "peakViewers": 22,
       "avgViewers": 22.0,
-      "samples": [
-        [
-          "2026-10-20T23:39:11Z",
-          22
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -19531,6 +19564,28 @@
         [
           "2026-12-04T17:08:27Z",
           3
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "v1rnoLVYGHY",
+      "videoUrl": "https://www.youtube.com/watch?v=v1rnoLVYGHY",
+      "start": "2026-12-04T23:54:12Z",
+      "end": "2026-12-05T06:21:18Z",
+      "minutes": 387.1,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【朝活/雑談】#328［2026.12/5］土曜日の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 900,
+      "avgViewers": 900.0,
+      "samples": [
+        [
+          "2026-12-04T23:54:12Z",
+          900
         ]
       ],
       "isTargetGame": false
