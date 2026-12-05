@@ -2,112 +2,22 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UCEtUOMEAuAMz8dor89rt2RA": {
-      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-      "name": "心白てと",
-      "videoId": "DP_j5v05OOo",
-      "start": "2026-12-05T15:51:52Z",
+    "UCJWTT5HZQbrkP1NUBwwVEbQ": {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "6qMiDiE3_uM",
+      "start": "2026-12-05T22:36:53Z",
       "startSource": "observed",
-      "title": "〖 メン限 〗 「新劇場版 銀魂 -吉原大炎上-」同時視聴配信〖 心白てと / ネオポルテ 〗",
+      "title": "【朝活/雑談】#329［2026.12/6］20万人の瞬間を一緒に見届けて欲しい、です！【望月ほぐの/ゆにれいど！】",
       "game": null,
-      "peakViewers": null,
+      "peakViewers": 782,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-05T15:51:52Z",
-      "lastSeenAt": "2026-12-05T15:51:52Z",
-      "samples": []
-    },
-    "UC_mXkuKyIkO1hYjSeMvbt5g": {
-      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
-      "name": "火狩夜れんま",
-      "videoId": "M56s_p56_hI",
-      "start": "2026-12-05T15:51:52Z",
-      "startSource": "observed",
-      "title": "【 マリオ ギャラクシー 2  #2 】ヨッシーno.1【ゆにれいど！/ 火狩夜れんま】",
-      "game": null,
-      "peakViewers": 15,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-05T15:51:52Z",
-      "lastSeenAt": "2026-12-05T15:51:52Z",
+      "firstSeenAt": "2026-12-05T22:36:53Z",
+      "lastSeenAt": "2026-12-05T22:36:53Z",
       "samples": [
         [
-          "2026-12-05T15:51:52Z",
-          15
-        ]
-      ]
-    },
-    "UCRY2TC7xV6N_q9Fsx4Mp2Pw": {
-      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
-      "name": "那和ツムグ",
-      "videoId": "g7ju4JmGJgo",
-      "start": "2026-12-05T15:51:52Z",
-      "startSource": "observed",
-      "title": "【#ストグラ】#ストグラSeason2　曲作りとCDショップといろいろ　～Day42～【YUMENOS/那和ツムグ】",
-      "game": null,
-      "peakViewers": 65,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-05T15:51:52Z",
-      "lastSeenAt": "2026-12-05T15:51:52Z",
-      "samples": [
-        [
-          "2026-12-05T15:51:52Z",
-          65
-        ]
-      ]
-    },
-    "UC7W6gEF88kzL-mN8V_QxzVg": {
-      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
-      "name": "埼凰リンネ",
-      "videoId": "JTT5tVRL3Js",
-      "start": "2026-12-05T15:51:52Z",
-      "startSource": "observed",
-      "title": "【歌枠】深夜のチル歌枠💤 疲れたそんな時にほっと一息1曲聞いていきませんか？【埼凰リンネ / YUMENOS】#新人vtuber",
-      "game": null,
-      "peakViewers": 29,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-05T15:51:52Z",
-      "lastSeenAt": "2026-12-05T15:51:52Z",
-      "samples": [
-        [
-          "2026-12-05T15:51:52Z",
-          29
-        ]
-      ]
-    },
-    "UCb8nGgTFAL6B5zOm060Ff3Q": {
-      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-      "name": "愁子",
-      "videoId": "IOGp-tI_nOM",
-      "start": "2026-12-05T15:51:52Z",
-      "startSource": "observed",
-      "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.16 イベントちょっといくわよ🎵 #愁子",
-      "game": null,
-      "peakViewers": 33,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-05T15:51:52Z",
-      "lastSeenAt": "2026-12-05T15:51:52Z",
-      "samples": [
-        [
-          "2026-12-05T15:51:52Z",
-          33
-        ]
-      ]
-    },
-    "UCE0ETB-j-qiXQiKPIG-0tCA": {
-      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-      "name": "maŸUko",
-      "videoId": "dTUTcYLnDqU",
-      "start": "2026-12-05T15:51:52Z",
-      "startSource": "observed",
-      "title": "🟣12/5【 #マーダーミステリー 】この恋文は届かない。　橙堂律希役：maŸUko視点",
-      "game": null,
-      "peakViewers": 11,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-05T15:51:52Z",
-      "lastSeenAt": "2026-12-05T15:51:52Z",
-      "samples": [
-        [
-          "2026-12-05T15:51:52Z",
-          11
+          "2026-12-05T22:36:53Z",
+          782
         ]
       ]
     }
@@ -12707,16 +12617,7 @@
       "game": null,
       "peakViewers": 172,
       "avgViewers": 134.0,
-      "samples": [
-        [
-          "2026-10-21T07:31:46Z",
-          172
-        ],
-        [
-          "2026-10-21T13:12:35Z",
-          96
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -12750,12 +12651,7 @@
       "game": null,
       "peakViewers": 33,
       "avgViewers": 33.0,
-      "samples": [
-        [
-          "2026-10-21T13:12:35Z",
-          33
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -12772,12 +12668,7 @@
       "game": null,
       "peakViewers": 14,
       "avgViewers": 14.0,
-      "samples": [
-        [
-          "2026-10-21T13:12:35Z",
-          14
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -12794,12 +12685,7 @@
       "game": null,
       "peakViewers": 70,
       "avgViewers": 70.0,
-      "samples": [
-        [
-          "2026-10-21T13:12:35Z",
-          70
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -12816,12 +12702,7 @@
       "game": null,
       "peakViewers": 53,
       "avgViewers": 53.0,
-      "samples": [
-        [
-          "2026-10-21T13:12:35Z",
-          53
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -12838,12 +12719,7 @@
       "game": null,
       "peakViewers": 41,
       "avgViewers": 41.0,
-      "samples": [
-        [
-          "2026-10-21T18:07:22Z",
-          41
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -19699,6 +19575,133 @@
         [
           "2026-12-05T06:21:18Z",
           13
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "DP_j5v05OOo",
+      "videoUrl": "https://www.youtube.com/watch?v=DP_j5v05OOo",
+      "start": "2026-12-05T12:11:51Z",
+      "end": "2026-12-05T16:21:03Z",
+      "minutes": 249.2,
+      "startSource": "youtube",
+      "endSource": "youtube",
+      "title": "〖 メン限 〗 「新劇場版 銀魂 -吉原大炎上-」同時視聴配信〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": null,
+      "avgViewers": null,
+      "samples": [],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
+      "name": "火狩夜れんま",
+      "videoId": "M56s_p56_hI",
+      "videoUrl": "https://www.youtube.com/watch?v=M56s_p56_hI",
+      "start": "2026-12-05T15:51:52Z",
+      "end": "2026-12-05T22:36:53Z",
+      "minutes": 405.0,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 マリオ ギャラクシー 2  #2 】ヨッシーno.1【ゆにれいど！/ 火狩夜れんま】",
+      "game": null,
+      "peakViewers": 15,
+      "avgViewers": 15.0,
+      "samples": [
+        [
+          "2026-12-05T15:51:52Z",
+          15
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
+      "name": "那和ツムグ",
+      "videoId": "g7ju4JmGJgo",
+      "videoUrl": "https://www.youtube.com/watch?v=g7ju4JmGJgo",
+      "start": "2026-12-05T15:51:52Z",
+      "end": "2026-12-05T22:36:53Z",
+      "minutes": 405.0,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#ストグラ】#ストグラSeason2　曲作りとCDショップといろいろ　～Day42～【YUMENOS/那和ツムグ】",
+      "game": null,
+      "peakViewers": 65,
+      "avgViewers": 65.0,
+      "samples": [
+        [
+          "2026-12-05T15:51:52Z",
+          65
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "JTT5tVRL3Js",
+      "videoUrl": "https://www.youtube.com/watch?v=JTT5tVRL3Js",
+      "start": "2026-12-05T15:51:52Z",
+      "end": "2026-12-05T22:36:53Z",
+      "minutes": 405.0,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【歌枠】深夜のチル歌枠💤 疲れたそんな時にほっと一息1曲聞いていきませんか？【埼凰リンネ / YUMENOS】#新人vtuber",
+      "game": null,
+      "peakViewers": 29,
+      "avgViewers": 29.0,
+      "samples": [
+        [
+          "2026-12-05T15:51:52Z",
+          29
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+      "name": "愁子",
+      "videoId": "IOGp-tI_nOM",
+      "videoUrl": "https://www.youtube.com/watch?v=IOGp-tI_nOM",
+      "start": "2026-12-05T15:51:52Z",
+      "end": "2026-12-05T22:36:53Z",
+      "minutes": 405.0,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.16 イベントちょっといくわよ🎵 #愁子",
+      "game": null,
+      "peakViewers": 33,
+      "avgViewers": 33.0,
+      "samples": [
+        [
+          "2026-12-05T15:51:52Z",
+          33
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+      "name": "maŸUko",
+      "videoId": "dTUTcYLnDqU",
+      "videoUrl": "https://www.youtube.com/watch?v=dTUTcYLnDqU",
+      "start": "2026-12-05T15:51:52Z",
+      "end": "2026-12-05T22:36:53Z",
+      "minutes": 405.0,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "🟣12/5【 #マーダーミステリー 】この恋文は届かない。　橙堂律希役：maŸUko視点",
+      "game": null,
+      "peakViewers": 11,
+      "avgViewers": 11.0,
+      "samples": [
+        [
+          "2026-12-05T15:51:52Z",
+          11
         ]
       ],
       "isTargetGame": false
