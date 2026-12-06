@@ -2,22 +2,22 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UCJWTT5HZQbrkP1NUBwwVEbQ": {
-      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-      "name": "望月ほぐの",
-      "videoId": "6qMiDiE3_uM",
-      "start": "2026-12-05T22:36:53Z",
+    "UCXUu1nCtDMAbasD0wAK1cdw": {
+      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+      "name": "恋沼ミヤ",
+      "videoId": "U334aF9p5II",
+      "start": "2026-12-06T03:28:52Z",
       "startSource": "observed",
-      "title": "【朝活/雑談】#329［2026.12/6］20万人の瞬間を一緒に見届けて欲しい、です！【望月ほぐの/ゆにれいど！】",
+      "title": "【雑談】初めてグラコロ初めて食べる🍔絶対おいしいぞこれ　 #恋沼ミヤ",
       "game": null,
-      "peakViewers": 782,
+      "peakViewers": 53,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-05T22:36:53Z",
-      "lastSeenAt": "2026-12-05T22:36:53Z",
+      "firstSeenAt": "2026-12-06T03:28:52Z",
+      "lastSeenAt": "2026-12-06T03:28:52Z",
       "samples": [
         [
-          "2026-12-05T22:36:53Z",
-          782
+          "2026-12-06T03:28:52Z",
+          53
         ]
       ]
     }
@@ -19702,6 +19702,28 @@
         [
           "2026-12-05T15:51:52Z",
           11
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "6qMiDiE3_uM",
+      "videoUrl": "https://www.youtube.com/watch?v=6qMiDiE3_uM",
+      "start": "2026-12-05T22:36:53Z",
+      "end": "2026-12-06T03:28:52Z",
+      "minutes": 292.0,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【朝活/雑談】#329［2026.12/6］20万人の瞬間を一緒に見届けて欲しい、です！【望月ほぐの/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 782,
+      "avgViewers": 782.0,
+      "samples": [
+        [
+          "2026-12-05T22:36:53Z",
+          782
         ]
       ],
       "isTargetGame": false
