@@ -2,26 +2,22 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UCEtUOMEAuAMz8dor89rt2RA": {
-      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-      "name": "心白てと",
-      "videoId": "oDmgwjt673I",
-      "start": "2026-12-06T12:29:05Z",
+    "UCb8nGgTFAL6B5zOm060Ff3Q": {
+      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+      "name": "愁子",
+      "videoId": "AvkjQm_lJhA",
+      "start": "2026-12-07T02:17:18Z",
       "startSource": "observed",
-      "title": "〖 APEX 〗 ネオポルテフルパパパ.ᐟ.ᐟ⭐︎ / ニウたそ、とい →うーちゃん、テンちゃん→シノくん〖 心白てと / ネオポルテ 〗",
+      "title": "朝活作業雑談 | 作業しつつ優雅な朝にしよう #愁子",
       "game": null,
-      "peakViewers": 380,
+      "peakViewers": 69,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-06T12:29:05Z",
-      "lastSeenAt": "2026-12-06T20:51:07Z",
+      "firstSeenAt": "2026-12-07T02:17:18Z",
+      "lastSeenAt": "2026-12-07T02:17:18Z",
       "samples": [
         [
-          "2026-12-06T12:29:05Z",
-          181
-        ],
-        [
-          "2026-12-06T20:51:07Z",
-          380
+          "2026-12-07T02:17:18Z",
+          69
         ]
       ]
     }
@@ -12808,16 +12804,7 @@
       "game": null,
       "peakViewers": 57,
       "avgViewers": 47.0,
-      "samples": [
-        [
-          "2026-10-22T15:13:02Z",
-          37
-        ],
-        [
-          "2026-10-22T19:16:08Z",
-          57
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -19879,6 +19866,32 @@
         [
           "2026-12-06T12:29:05Z",
           30
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "oDmgwjt673I",
+      "videoUrl": "https://www.youtube.com/watch?v=oDmgwjt673I",
+      "start": "2026-12-06T12:29:05Z",
+      "end": "2026-12-07T02:17:18Z",
+      "minutes": 828.2,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "〖 APEX 〗 ネオポルテフルパパパ.ᐟ.ᐟ⭐︎ / ニウたそ、とい →うーちゃん、テンちゃん→シノくん〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 380,
+      "avgViewers": 280.5,
+      "samples": [
+        [
+          "2026-12-06T12:29:05Z",
+          181
+        ],
+        [
+          "2026-12-06T20:51:07Z",
+          380
         ]
       ],
       "isTargetGame": false

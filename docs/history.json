@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:51:07Z",
+  "updatedAt": "2026-12-07T02:17:18Z",
   "timezone": "Asia/Seoul (UTC+9)",
   "windows": {
     "today": "오늘 00:00부터",
@@ -16,74 +16,303 @@
   ],
   "totals": {
     "today": {
-      "totalMinutes": 2457.8,
+      "totalMinutes": 2784.0,
       "gameMinutes": 0.0,
-      "totalHours": 40.96,
+      "totalHours": 46.4,
       "gameHours": 0.0,
-      "sessions": 7,
-      "avgViewers": 84.5,
+      "sessions": 8,
+      "avgViewers": 107.5,
       "peakViewers": 380
     },
     "week": {
-      "totalMinutes": 2457.8,
+      "totalMinutes": 2784.0,
       "gameMinutes": 0.0,
-      "totalHours": 40.96,
+      "totalHours": 46.4,
       "gameHours": 0.0,
-      "sessions": 7,
-      "avgViewers": 84.5,
+      "sessions": 8,
+      "avgViewers": 107.5,
       "peakViewers": 380
     },
     "month": {
-      "totalMinutes": 39046.8,
+      "totalMinutes": 39373.0,
       "gameMinutes": 0.0,
-      "totalHours": 650.78,
+      "totalHours": 656.22,
       "gameHours": 0.0,
-      "sessions": 49,
-      "avgViewers": 138.5,
+      "sessions": 50,
+      "avgViewers": 139.7,
       "peakViewers": 900
     }
   },
   "channels": [
     {
+      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+      "name": "愁子",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UCb8nGgTFAL6B5zOm060Ff3Q",
+      "isLive": true,
+      "liveSince": "2026-12-07T02:17:18Z",
+      "liveTitle": "朝活作業雑談 | 作業しつつ優雅な朝にしよう #愁子",
+      "lastEnd": "2026-12-05T22:36:53Z",
+      "lastTitle": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.16 イベントちょっといくわよ🎵 #愁子",
+      "buckets": {
+        "today": {
+          "totalMinutes": 0.0,
+          "gameMinutes": 0.0,
+          "totalHours": 0.0,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 69.0,
+          "peakViewers": 69
+        },
+        "week": {
+          "totalMinutes": 0.0,
+          "gameMinutes": 0.0,
+          "totalHours": 0.0,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 69.0,
+          "peakViewers": 69
+        },
+        "month": {
+          "totalMinutes": 1960.3,
+          "gameMinutes": 0.0,
+          "totalHours": 32.67,
+          "gameHours": 0.0,
+          "sessions": 4,
+          "avgViewers": 17.6,
+          "peakViewers": 69
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "IOGp-tI_nOM",
+          "videoUrl": "https://www.youtube.com/watch?v=IOGp-tI_nOM",
+          "start": "2026-12-05T15:51:52Z",
+          "end": "2026-12-05T22:36:53Z",
+          "minutes": 405.0,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.16 イベントちょっといくわよ🎵 #愁子",
+          "game": null,
+          "peakViewers": 33,
+          "avgViewers": 33.0,
+          "samples": [
+            [
+              "2026-12-05T15:51:52Z",
+              33
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "U_1gXyzuyg0",
+          "videoUrl": "https://www.youtube.com/watch?v=U_1gXyzuyg0",
+          "start": "2026-12-04T17:08:27Z",
+          "end": "2026-12-04T23:54:12Z",
+          "minutes": 405.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.15 JTS新人の愉快な日常🎵 #愁子",
+          "game": null,
+          "peakViewers": 21,
+          "avgViewers": 21.0,
+          "samples": [
+            [
+              "2026-12-04T17:08:27Z",
+              21
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "xnCGtMzbq4o",
+          "videoUrl": "https://www.youtube.com/watch?v=xnCGtMzbq4o",
+          "start": "2026-12-03T13:07:47Z",
+          "end": "2026-12-04T08:17:21Z",
+          "minutes": 1149.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "ダンガンロンパ  希望の学園と絶望の高校生 | #7 チャプター3終盤から！ずいぶん寂しくなりました #愁子",
+          "game": null,
+          "peakViewers": 11,
+          "avgViewers": 11.0,
+          "samples": [
+            [
+              "2026-12-03T13:07:47Z",
+              11
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "PmIWTQIUM5E",
+          "videoUrl": "https://www.youtube.com/watch?v=PmIWTQIUM5E",
+          "start": "2026-11-28T04:57:50Z",
+          "end": "2026-11-28T14:01:08Z",
+          "minutes": 543.3,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "昼活 | お仕事までまったりしよ～ #愁子",
+          "game": null,
+          "peakViewers": 76,
+          "avgViewers": 76.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "PguvoS5gX-4",
+          "videoUrl": "https://www.youtube.com/watch?v=PguvoS5gX-4",
+          "start": "2026-11-27T15:27:15Z",
+          "end": "2026-11-27T23:39:26Z",
+          "minutes": 492.2,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.14 今日は出勤するわよ～！ #愁子",
+          "game": null,
+          "peakViewers": 39,
+          "avgViewers": 39.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "wwX9hL25cF0",
+          "videoUrl": "https://www.youtube.com/watch?v=wwX9hL25cF0",
+          "start": "2026-11-25T13:02:18Z",
+          "end": "2026-11-25T14:46:53Z",
+          "minutes": 104.6,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "11月が終わる…ッ！メンバー限定雑談",
+          "game": null,
+          "peakViewers": null,
+          "avgViewers": null,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "zOohNYOHOvU",
+          "videoUrl": "https://www.youtube.com/watch?v=zOohNYOHOvU",
+          "start": "2026-11-24T10:49:19Z",
+          "end": "2026-11-24T20:53:52Z",
+          "minutes": 604.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "ダンガンロンパ  希望の学園と絶望の高校生 | #6 チャプター3から！地獄は続くよどこまでも #愁子",
+          "game": null,
+          "peakViewers": 66,
+          "avgViewers": 66.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "GcXEiQE2MHc",
+          "videoUrl": "https://www.youtube.com/watch?v=GcXEiQE2MHc",
+          "start": "2026-11-23T13:11:56Z",
+          "end": "2026-11-24T00:59:58Z",
+          "minutes": 708.0,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "Euro Truck Simulator2 | #87 バスドライバーの眼鏡お姉さんと喋ろうや 枠ガチャ #愁子",
+          "game": null,
+          "peakViewers": 48,
+          "avgViewers": 48.0,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ],
+      "liveViewers": 69,
+      "livePeakViewers": 69,
+      "liveAvgViewers": 69.0,
+      "liveSamples": [
+        [
+          "2026-12-07T02:17:18Z",
+          69
+        ]
+      ],
+      "liveVideoUrl": "https://www.youtube.com/watch?v=AvkjQm_lJhA"
+    },
+    {
       "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
       "name": "心白てと",
       "registered": true,
       "channelUrl": "https://www.youtube.com/channel/UCEtUOMEAuAMz8dor89rt2RA",
-      "isLive": true,
-      "liveSince": "2026-12-06T12:29:05Z",
-      "liveTitle": "〖 APEX 〗 ネオポルテフルパパパ.ᐟ.ᐟ⭐︎ / ニウたそ、とい →うーちゃん、テンちゃん→シノくん〖 心白てと / ネオポルテ 〗",
-      "lastEnd": "2026-12-05T16:21:03Z",
-      "lastTitle": "〖 メン限 〗 「新劇場版 銀魂 -吉原大炎上-」同時視聴配信〖 心白てと / ネオポルテ 〗",
+      "isLive": false,
+      "liveSince": null,
+      "liveTitle": null,
+      "lastEnd": "2026-12-07T02:17:18Z",
+      "lastTitle": "〖 APEX 〗 ネオポルテフルパパパ.ᐟ.ᐟ⭐︎ / ニウたそ、とい →うーちゃん、テンちゃん→シノくん〖 心白てと / ネオポルテ 〗",
       "buckets": {
         "today": {
-          "totalMinutes": 351.1,
+          "totalMinutes": 677.3,
           "gameMinutes": 0.0,
-          "totalHours": 5.85,
+          "totalHours": 11.29,
           "gameHours": 0.0,
           "sessions": 1,
           "avgViewers": 280.5,
           "peakViewers": 380
         },
         "week": {
-          "totalMinutes": 351.1,
+          "totalMinutes": 677.3,
           "gameMinutes": 0.0,
-          "totalHours": 5.85,
+          "totalHours": 11.29,
           "gameHours": 0.0,
           "sessions": 1,
           "avgViewers": 280.5,
           "peakViewers": 380
         },
         "month": {
-          "totalMinutes": 5921.9,
+          "totalMinutes": 6248.1,
           "gameMinutes": 0.0,
-          "totalHours": 98.7,
+          "totalHours": 104.14,
           "gameHours": 0.0,
           "sessions": 7,
-          "avgViewers": 347.1,
+          "avgViewers": 343.4,
           "peakViewers": 623
         }
       },
       "recentSessions": [
+        {
+          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+          "name": "心白てと",
+          "videoId": "oDmgwjt673I",
+          "videoUrl": "https://www.youtube.com/watch?v=oDmgwjt673I",
+          "start": "2026-12-06T12:29:05Z",
+          "end": "2026-12-07T02:17:18Z",
+          "minutes": 828.2,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〖 APEX 〗 ネオポルテフルパパパ.ᐟ.ᐟ⭐︎ / ニウたそ、とい →うーちゃん、テンちゃん→シノくん〖 心白てと / ネオポルテ 〗",
+          "game": null,
+          "peakViewers": 380,
+          "avgViewers": 280.5,
+          "samples": [
+            [
+              "2026-12-06T12:29:05Z",
+              181
+            ],
+            [
+              "2026-12-06T20:51:07Z",
+              380
+            ]
+          ],
+          "isTargetGame": false
+        },
         {
           "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
           "name": "心白てと",
@@ -137,12 +366,7 @@
           "game": null,
           "peakViewers": 265,
           "avgViewers": 265.0,
-          "samples": [
-            [
-              "2026-12-03T13:07:47Z",
-              265
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -212,39 +436,8 @@
           "avgViewers": 484.0,
           "samples": [],
           "isTargetGame": false
-        },
-        {
-          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-          "name": "心白てと",
-          "videoId": "g-zJ_8WdAmU",
-          "videoUrl": "https://www.youtube.com/watch?v=g-zJ_8WdAmU",
-          "start": "2026-11-28T12:02:00Z",
-          "end": "2026-11-28T14:22:26Z",
-          "minutes": 140.4,
-          "startSource": "youtube",
-          "endSource": "youtube",
-          "title": "〖 メン限 〗 11月が終わるから雑談しよ 〖 心白てと / ネオポルテ 〗",
-          "game": null,
-          "peakViewers": null,
-          "avgViewers": null,
-          "samples": [],
-          "isTargetGame": false
         }
-      ],
-      "liveViewers": 380,
-      "livePeakViewers": 380,
-      "liveAvgViewers": 280.5,
-      "liveSamples": [
-        [
-          "2026-12-06T12:29:05Z",
-          181
-        ],
-        [
-          "2026-12-06T20:51:07Z",
-          380
-        ]
-      ],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=oDmgwjt673I"
+      ]
     },
     {
       "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
@@ -1592,199 +1785,6 @@
           "game": null,
           "peakViewers": 19,
           "avgViewers": 19.0,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ]
-    },
-    {
-      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-      "name": "愁子",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UCb8nGgTFAL6B5zOm060Ff3Q",
-      "isLive": false,
-      "liveSince": null,
-      "liveTitle": null,
-      "lastEnd": "2026-12-05T22:36:53Z",
-      "lastTitle": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.16 イベントちょっといくわよ🎵 #愁子",
-      "buckets": {
-        "today": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 0,
-          "avgViewers": null,
-          "peakViewers": null
-        },
-        "week": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 0,
-          "avgViewers": null,
-          "peakViewers": null
-        },
-        "month": {
-          "totalMinutes": 1960.3,
-          "gameMinutes": 0.0,
-          "totalHours": 32.67,
-          "gameHours": 0.0,
-          "sessions": 3,
-          "avgViewers": 17.6,
-          "peakViewers": 33
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "IOGp-tI_nOM",
-          "videoUrl": "https://www.youtube.com/watch?v=IOGp-tI_nOM",
-          "start": "2026-12-05T15:51:52Z",
-          "end": "2026-12-05T22:36:53Z",
-          "minutes": 405.0,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.16 イベントちょっといくわよ🎵 #愁子",
-          "game": null,
-          "peakViewers": 33,
-          "avgViewers": 33.0,
-          "samples": [
-            [
-              "2026-12-05T15:51:52Z",
-              33
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "U_1gXyzuyg0",
-          "videoUrl": "https://www.youtube.com/watch?v=U_1gXyzuyg0",
-          "start": "2026-12-04T17:08:27Z",
-          "end": "2026-12-04T23:54:12Z",
-          "minutes": 405.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.15 JTS新人の愉快な日常🎵 #愁子",
-          "game": null,
-          "peakViewers": 21,
-          "avgViewers": 21.0,
-          "samples": [
-            [
-              "2026-12-04T17:08:27Z",
-              21
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "xnCGtMzbq4o",
-          "videoUrl": "https://www.youtube.com/watch?v=xnCGtMzbq4o",
-          "start": "2026-12-03T13:07:47Z",
-          "end": "2026-12-04T08:17:21Z",
-          "minutes": 1149.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "ダンガンロンパ  希望の学園と絶望の高校生 | #7 チャプター3終盤から！ずいぶん寂しくなりました #愁子",
-          "game": null,
-          "peakViewers": 11,
-          "avgViewers": 11.0,
-          "samples": [
-            [
-              "2026-12-03T13:07:47Z",
-              11
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "PmIWTQIUM5E",
-          "videoUrl": "https://www.youtube.com/watch?v=PmIWTQIUM5E",
-          "start": "2026-11-28T04:57:50Z",
-          "end": "2026-11-28T14:01:08Z",
-          "minutes": 543.3,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "昼活 | お仕事までまったりしよ～ #愁子",
-          "game": null,
-          "peakViewers": 76,
-          "avgViewers": 76.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "PguvoS5gX-4",
-          "videoUrl": "https://www.youtube.com/watch?v=PguvoS5gX-4",
-          "start": "2026-11-27T15:27:15Z",
-          "end": "2026-11-27T23:39:26Z",
-          "minutes": 492.2,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.14 今日は出勤するわよ～！ #愁子",
-          "game": null,
-          "peakViewers": 39,
-          "avgViewers": 39.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "wwX9hL25cF0",
-          "videoUrl": "https://www.youtube.com/watch?v=wwX9hL25cF0",
-          "start": "2026-11-25T13:02:18Z",
-          "end": "2026-11-25T14:46:53Z",
-          "minutes": 104.6,
-          "startSource": "youtube",
-          "endSource": "youtube",
-          "title": "11月が終わる…ッ！メンバー限定雑談",
-          "game": null,
-          "peakViewers": null,
-          "avgViewers": null,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "zOohNYOHOvU",
-          "videoUrl": "https://www.youtube.com/watch?v=zOohNYOHOvU",
-          "start": "2026-11-24T10:49:19Z",
-          "end": "2026-11-24T20:53:52Z",
-          "minutes": 604.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "ダンガンロンパ  希望の学園と絶望の高校生 | #6 チャプター3から！地獄は続くよどこまでも #愁子",
-          "game": null,
-          "peakViewers": 66,
-          "avgViewers": 66.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "GcXEiQE2MHc",
-          "videoUrl": "https://www.youtube.com/watch?v=GcXEiQE2MHc",
-          "start": "2026-11-23T13:11:56Z",
-          "end": "2026-11-24T00:59:58Z",
-          "minutes": 708.0,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "Euro Truck Simulator2 | #87 バスドライバーの眼鏡お姉さんと喋ろうや 枠ガチャ #愁子",
-          "game": null,
-          "peakViewers": 48,
-          "avgViewers": 48.0,
           "samples": [],
           "isTargetGame": false
         }
@@ -4095,6 +4095,22 @@
       "isTargetGame": false
     },
     {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "oDmgwjt673I",
+      "videoUrl": "https://www.youtube.com/watch?v=oDmgwjt673I",
+      "start": "2026-12-06T12:29:05Z",
+      "end": "2026-12-07T02:17:18Z",
+      "minutes": 828.2,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "〖 APEX 〗 ネオポルテフルパパパ.ᐟ.ᐟ⭐︎ / ニウたそ、とい →うーちゃん、テンちゃん→シノくん〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 380,
+      "avgViewers": 280.5,
+      "isTargetGame": false
+    },
+    {
       "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
       "name": "メーメントヴァニタス",
       "videoId": "y7UHO_q1HqQ",
@@ -4940,22 +4956,6 @@
       "game": null,
       "peakViewers": 67,
       "avgViewers": 67.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-      "name": "心白てと",
-      "videoId": "g-zJ_8WdAmU",
-      "videoUrl": "https://www.youtube.com/watch?v=g-zJ_8WdAmU",
-      "start": "2026-11-28T12:02:00Z",
-      "end": "2026-11-28T14:22:26Z",
-      "minutes": 140.4,
-      "startSource": "youtube",
-      "endSource": "youtube",
-      "title": "〖 メン限 〗 11月が終わるから雑談しよ 〖 心白てと / ネオポルテ 〗",
-      "game": null,
-      "peakViewers": null,
-      "avgViewers": null,
       "isTargetGame": false
     }
   ]
