@@ -1,7 +1,84 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {},
+  "open": {
+    "UCEtUOMEAuAMz8dor89rt2RA": {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "m8T5RMgjCEA",
+      "start": "2026-12-08T11:22:30Z",
+      "startSource": "observed",
+      "title": "〖 APEX 〗 ダイヤ帯へGOGO.ᐟ.ᐟ⭐︎ / ととち、うーちゃん〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 292,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-08T11:22:30Z",
+      "lastSeenAt": "2026-12-08T11:22:30Z",
+      "samples": [
+        [
+          "2026-12-08T11:22:30Z",
+          292
+        ]
+      ]
+    },
+    "UC_mXkuKyIkO1hYjSeMvbt5g": {
+      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
+      "name": "火狩夜れんま",
+      "videoId": "CxX4emPm2Kg",
+      "start": "2026-12-08T11:22:30Z",
+      "startSource": "observed",
+      "title": "マウスで完璧に絵を再現するゲーム！【Sloppy Forgeries 名画のつもり！】【ゆにれいど！/ 火狩夜れんま】",
+      "game": null,
+      "peakViewers": 26,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-08T11:22:30Z",
+      "lastSeenAt": "2026-12-08T11:22:30Z",
+      "samples": [
+        [
+          "2026-12-08T11:22:30Z",
+          26
+        ]
+      ]
+    },
+    "UC1_HUmjQShLtT_MuZjry3hQ": {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "0JxcR1NBte0",
+      "start": "2026-12-08T11:22:30Z",
+      "startSource": "observed",
+      "title": "【 Sloppy Forgeries 名画のつもり 】名画の模写の完成度を競え！ w/火狩夜れんま 聖ルナティア【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 8,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-08T11:22:30Z",
+      "lastSeenAt": "2026-12-08T11:22:30Z",
+      "samples": [
+        [
+          "2026-12-08T11:22:30Z",
+          8
+        ]
+      ]
+    },
+    "UCE0ETB-j-qiXQiKPIG-0tCA": {
+      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+      "name": "maŸUko",
+      "videoId": "h-YmP_2U_u0",
+      "start": "2026-12-08T11:22:30Z",
+      "startSource": "observed",
+      "title": "🟣12/8【 #Karnoeffel 】検索可能クイズってものに挑むぞ!! w/バーチャルグソクムシ🔍【 maŸUko / #Vtuber 】",
+      "game": null,
+      "peakViewers": 12,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-08T11:22:30Z",
+      "lastSeenAt": "2026-12-08T11:22:30Z",
+      "samples": [
+        [
+          "2026-12-08T11:22:30Z",
+          12
+        ]
+      ]
+    }
+  },
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -12920,20 +12997,7 @@
       "game": null,
       "peakViewers": 20,
       "avgViewers": 14.5,
-      "samples": [
-        [
-          "2026-10-23T15:26:47Z",
-          13
-        ],
-        [
-          "2026-10-23T19:28:55Z",
-          10
-        ],
-        [
-          "2026-10-23T22:33:33Z",
-          20
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -12950,12 +13014,7 @@
       "game": null,
       "peakViewers": 37,
       "avgViewers": 37.0,
-      "samples": [
-        [
-          "2026-10-24T01:02:35Z",
-          37
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
