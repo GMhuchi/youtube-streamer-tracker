@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:45:54Z",
+  "updatedAt": "2026-12-08T00:49:19Z",
   "timezone": "Asia/Seoul (UTC+9)",
   "windows": {
     "today": "오늘 00:00부터",
@@ -16,623 +16,34 @@
   ],
   "totals": {
     "today": {
-      "totalMinutes": 3352.6,
+      "totalMinutes": 1768.0,
       "gameMinutes": 0.0,
-      "totalHours": 55.88,
+      "totalHours": 29.47,
       "gameHours": 0.0,
-      "sessions": 11,
-      "avgViewers": 100.9,
+      "sessions": 3,
+      "avgViewers": 285.0,
       "peakViewers": 589
     },
     "week": {
-      "totalMinutes": 3352.6,
+      "totalMinutes": 5702.9,
       "gameMinutes": 0.0,
-      "totalHours": 55.88,
+      "totalHours": 95.05,
       "gameHours": 0.0,
       "sessions": 11,
-      "avgViewers": 100.9,
+      "avgViewers": 176.8,
       "peakViewers": 589
     },
     "month": {
-      "totalMinutes": 39941.7,
+      "totalMinutes": 42291.9,
       "gameMinutes": 0.0,
-      "totalHours": 665.69,
+      "totalHours": 704.86,
       "gameHours": 0.0,
       "sessions": 53,
-      "avgViewers": 138.7,
+      "avgViewers": 146.9,
       "peakViewers": 900
     }
   },
   "channels": [
-    {
-      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-      "name": "望月ほぐの",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UCJWTT5HZQbrkP1NUBwwVEbQ",
-      "isLive": true,
-      "liveSince": "2026-12-07T11:45:54Z",
-      "liveTitle": "【スパチャ読み雑談】20万人お祝いスパチャを『ありがとう』の気持ちを込めて読む日！【望月ほぐの/ゆにれいど！】",
-      "lastEnd": "2026-12-06T20:51:07Z",
-      "lastTitle": "【ポケモンチャンピオンズ】スカウトで出た新ポケ使ってランクマ行ってみたい！【望月ほぐの/ゆにれいど！】",
-      "buckets": {
-        "today": {
-          "totalMinutes": 351.1,
-          "gameMinutes": 0.0,
-          "totalHours": 5.85,
-          "gameHours": 0.0,
-          "sessions": 2,
-          "avgViewers": 11.0,
-          "peakViewers": 225
-        },
-        "week": {
-          "totalMinutes": 351.1,
-          "gameMinutes": 0.0,
-          "totalHours": 5.85,
-          "gameHours": 0.0,
-          "sessions": 2,
-          "avgViewers": 11.0,
-          "peakViewers": 225
-        },
-        "month": {
-          "totalMinutes": 3301.1,
-          "gameMinutes": 0.0,
-          "totalHours": 55.02,
-          "gameHours": 0.0,
-          "sessions": 6,
-          "avgViewers": 463.7,
-          "peakViewers": 900
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-          "name": "望月ほぐの",
-          "videoId": "RfErDe1p7c8",
-          "videoUrl": "https://www.youtube.com/watch?v=RfErDe1p7c8",
-          "start": "2026-12-06T12:29:05Z",
-          "end": "2026-12-06T20:51:07Z",
-          "minutes": 502.0,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【ポケモンチャンピオンズ】スカウトで出た新ポケ使ってランクマ行ってみたい！【望月ほぐの/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 11,
-          "avgViewers": 11.0,
-          "samples": [
-            [
-              "2026-12-06T12:29:05Z",
-              11
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-          "name": "望月ほぐの",
-          "videoId": "6qMiDiE3_uM",
-          "videoUrl": "https://www.youtube.com/watch?v=6qMiDiE3_uM",
-          "start": "2026-12-05T22:36:53Z",
-          "end": "2026-12-06T03:28:52Z",
-          "minutes": 292.0,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【朝活/雑談】#329［2026.12/6］20万人の瞬間を一緒に見届けて欲しい、です！【望月ほぐの/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 782,
-          "avgViewers": 782.0,
-          "samples": [
-            [
-              "2026-12-05T22:36:53Z",
-              782
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-          "name": "望月ほぐの",
-          "videoId": "v1rnoLVYGHY",
-          "videoUrl": "https://www.youtube.com/watch?v=v1rnoLVYGHY",
-          "start": "2026-12-04T23:54:12Z",
-          "end": "2026-12-05T06:21:18Z",
-          "minutes": 387.1,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【朝活/雑談】#328［2026.12/5］土曜日の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 900,
-          "avgViewers": 900.0,
-          "samples": [
-            [
-              "2026-12-04T23:54:12Z",
-              900
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-          "name": "望月ほぐの",
-          "videoId": "Yh86oKiUr5c",
-          "videoUrl": "https://www.youtube.com/watch?v=Yh86oKiUr5c",
-          "start": "2026-12-01T12:10:04Z",
-          "end": "2026-12-02T10:52:50Z",
-          "minutes": 1362.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【絶対遵守】ルールを破ると即〇の脱出ゲームに挑戦！！【望月ほぐの/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 316,
-          "avgViewers": 316.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-          "name": "望月ほぐの",
-          "videoId": "XCjhmihUcRI",
-          "videoUrl": "https://www.youtube.com/watch?v=XCjhmihUcRI",
-          "start": "2026-11-30T23:32:50Z",
-          "end": "2026-12-01T12:10:04Z",
-          "minutes": 757.2,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【朝活/雑談】#326［2026.12/1］12月最初の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 684,
-          "avgViewers": 684.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-          "name": "望月ほぐの",
-          "videoId": "vhhPaDrUasI",
-          "videoUrl": "https://www.youtube.com/watch?v=vhhPaDrUasI",
-          "start": "2026-11-28T14:01:08Z",
-          "end": "2026-11-28T21:41:31Z",
-          "minutes": 460.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【ほぐラジ #13】今年も残り1ヶ月！やり残してることほぐのに言ってみ？【望月ほぐの/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 504,
-          "avgViewers": 504.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-          "name": "望月ほぐの",
-          "videoId": "HNySO_rxgwU",
-          "videoUrl": "https://www.youtube.com/watch?v=HNySO_rxgwU",
-          "start": "2026-11-27T23:39:26Z",
-          "end": "2026-11-28T04:57:50Z",
-          "minutes": 318.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【朝活/雑談】#325［2026.11/28］土曜日の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 809,
-          "avgViewers": 809.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-          "name": "望月ほぐの",
-          "videoId": "9Zka2pybww4",
-          "videoUrl": "https://www.youtube.com/watch?v=9Zka2pybww4",
-          "start": "2026-11-27T13:00:57Z",
-          "end": "2026-11-27T15:36:06Z",
-          "minutes": 155.2,
-          "startSource": "youtube",
-          "endSource": "youtube",
-          "title": "【歌枠】２周年目前だしいろいろ歌いますか。【望月ほぐの/ゆにれいど！】",
-          "game": null,
-          "peakViewers": null,
-          "avgViewers": null,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ],
-      "liveViewers": 225,
-      "livePeakViewers": 225,
-      "liveAvgViewers": 225.0,
-      "liveSamples": [
-        [
-          "2026-12-07T11:45:54Z",
-          225
-        ]
-      ],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=hh91kroDfqQ"
-    },
-    {
-      "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
-      "name": "メーメントヴァニタス",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UCE4W22kKQQVdrA2KTiyZ_cA",
-      "isLive": true,
-      "liveSince": "2026-12-07T11:45:54Z",
-      "liveTitle": "【重大告知】ついにEP「Musicam Captare」の情報解禁✨【 #無原唱レコード / #メーメントヴァニタス 】",
-      "lastEnd": "2026-12-06T14:01:20Z",
-      "lastTitle": "【メン限】新衣装でナイショのおはなし【 #無原唱レコード / #メーメントヴァニタス 】",
-      "buckets": {
-        "today": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 589.0,
-          "peakViewers": 589
-        },
-        "week": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 589.0,
-          "peakViewers": 589
-        },
-        "month": {
-          "totalMinutes": 1462.8,
-          "gameMinutes": 0.0,
-          "totalHours": 24.38,
-          "gameHours": 0.0,
-          "sessions": 3,
-          "avgViewers": 546.0,
-          "peakViewers": 589
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
-          "name": "メーメントヴァニタス",
-          "videoId": "y7UHO_q1HqQ",
-          "videoUrl": "https://www.youtube.com/watch?v=y7UHO_q1HqQ",
-          "start": "2026-12-06T12:21:18Z",
-          "end": "2026-12-06T14:01:20Z",
-          "minutes": 100.0,
-          "startSource": "youtube",
-          "endSource": "youtube",
-          "title": "【メン限】新衣装でナイショのおはなし【 #無原唱レコード / #メーメントヴァニタス 】",
-          "game": null,
-          "peakViewers": null,
-          "avgViewers": null,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
-          "name": "メーメントヴァニタス",
-          "videoId": "WENHr_d1jAg",
-          "videoUrl": "https://www.youtube.com/watch?v=WENHr_d1jAg",
-          "start": "2026-12-01T12:10:04Z",
-          "end": "2026-12-02T10:52:50Z",
-          "minutes": 1362.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【プラネットコースター 2】朕の遊園地をつくってく！🎡【 #無原唱レコード / #メーメントヴァニタス 】",
-          "game": null,
-          "peakViewers": 546,
-          "avgViewers": 546.0,
-          "samples": [
-            [
-              "2026-12-01T12:10:04Z",
-              546
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
-          "name": "メーメントヴァニタス",
-          "videoId": "D7BatsXr6pY",
-          "videoUrl": "https://www.youtube.com/watch?v=D7BatsXr6pY",
-          "start": "2026-11-10T12:58:48Z",
-          "end": "2026-11-10T20:24:37Z",
-          "minutes": 445.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【これって重い？診断シート】メメこまほぐで診断してみた！【 #無原唱レコード / #メーメントヴァニタス 】",
-          "game": null,
-          "peakViewers": 21,
-          "avgViewers": 21.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
-          "name": "メーメントヴァニタス",
-          "videoId": "TjdeyetPICQ",
-          "videoUrl": "https://www.youtube.com/watch?v=TjdeyetPICQ",
-          "start": "2026-11-10T04:37:29Z",
-          "end": "2026-11-10T12:58:48Z",
-          "minutes": 501.3,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【#雑談】こんにちは！へへ #RIOTMUSIC #vtuber #vsinger 【 #無原唱レコード / #メーメントヴァニタス 】",
-          "game": null,
-          "peakViewers": 585,
-          "avgViewers": 585.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
-          "name": "メーメントヴァニタス",
-          "videoId": "WIdMviLUxyU",
-          "videoUrl": "https://www.youtube.com/watch?v=WIdMviLUxyU",
-          "start": "2026-10-30T13:09:23Z",
-          "end": "2026-10-30T18:37:28Z",
-          "minutes": 328.1,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【耐久配信】同接2000人耐久？！達成したら重大告知が…！！！ #歌枠【 #無原唱レコード / #メーメントヴァニタス 】",
-          "game": null,
-          "peakViewers": 16,
-          "avgViewers": 16.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
-          "name": "メーメントヴァニタス",
-          "videoId": "asTEGa1YWSI",
-          "videoUrl": "https://www.youtube.com/watch?v=asTEGa1YWSI",
-          "start": "2026-10-25T04:33:30Z",
-          "end": "2026-10-25T09:23:12Z",
-          "minutes": 289.7,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【雑談】起きて？おしゃべりしよ？【 #無原唱レコード / #メーメントヴァニタス 】",
-          "game": null,
-          "peakViewers": 11,
-          "avgViewers": 11.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
-          "name": "メーメントヴァニタス",
-          "videoId": "TzEInWc5t_Y",
-          "videoUrl": "https://www.youtube.com/watch?v=TzEInWc5t_Y",
-          "start": "2026-10-20T12:51:55Z",
-          "end": "2026-10-20T17:48:01Z",
-          "minutes": 296.1,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【#歌枠/KARAOKE 】たくさん歌いたいきもち #RIOTMUSIC #vtuber #vsinger 【 #無原唱レコード / #メーメントヴァニタス 】",
-          "game": null,
-          "peakViewers": 813,
-          "avgViewers": 813.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
-          "name": "メーメントヴァニタス",
-          "videoId": "ZS7last014E",
-          "videoUrl": "https://www.youtube.com/watch?v=ZS7last014E",
-          "start": "2026-10-17T12:43:37Z",
-          "end": "2026-10-17T15:58:59Z",
-          "minutes": 195.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【Japanese Ramen Simulator】朕たちのてづくりラーメン食ってく？！【 #無原唱レコード / #メーメントヴァニタス 】",
-          "game": null,
-          "peakViewers": 589,
-          "avgViewers": 589.0,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ],
-      "liveViewers": 589,
-      "livePeakViewers": 589,
-      "liveAvgViewers": 589.0,
-      "liveSamples": [
-        [
-          "2026-12-07T11:45:54Z",
-          589
-        ]
-      ],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=JScLCSNIfe0"
-    },
-    {
-      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-      "name": "水上蒼太",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UCAS1tKQTTPVw4-TFnKTzvnw",
-      "isLive": true,
-      "liveSince": "2026-12-07T11:45:54Z",
-      "liveTitle": "【歌枠】ゲリラで歌枠【水上蒼太/ゆにれいど！】",
-      "lastEnd": "2026-12-02T10:52:50Z",
-      "lastTitle": "【DON'T SCREAM TOGETHER】叫んだことないです、イケメンなので。【柚鳥ペケ / 月魅暁りりか/犬養/水上蒼太/ゆにれいど！】",
-      "buckets": {
-        "today": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 41.0,
-          "peakViewers": 41
-        },
-        "week": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 41.0,
-          "peakViewers": 41
-        },
-        "month": {
-          "totalMinutes": 1362.8,
-          "gameMinutes": 0.0,
-          "totalHours": 22.71,
-          "gameHours": 0.0,
-          "sessions": 2,
-          "avgViewers": 38.0,
-          "peakViewers": 41
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-          "name": "水上蒼太",
-          "videoId": "v_sLcJFRH50",
-          "videoUrl": "https://www.youtube.com/watch?v=v_sLcJFRH50",
-          "start": "2026-12-01T12:10:04Z",
-          "end": "2026-12-02T10:52:50Z",
-          "minutes": 1362.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【DON'T SCREAM TOGETHER】叫んだことないです、イケメンなので。【柚鳥ペケ / 月魅暁りりか/犬養/水上蒼太/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 38,
-          "avgViewers": 38.0,
-          "samples": [
-            [
-              "2026-12-01T12:10:04Z",
-              38
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-          "name": "水上蒼太",
-          "videoId": "B-ixheUZwAE",
-          "videoUrl": "https://www.youtube.com/watch?v=B-ixheUZwAE",
-          "start": "2026-11-28T14:01:08Z",
-          "end": "2026-11-28T21:41:31Z",
-          "minutes": 460.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "二周年カウントダウン配信　遂に水上蒼太も三年目に突入【水上蒼太/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 67,
-          "avgViewers": 67.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-          "name": "水上蒼太",
-          "videoId": "Nqt30EmzZxY",
-          "videoUrl": "https://www.youtube.com/watch?v=Nqt30EmzZxY",
-          "start": "2026-11-27T15:27:15Z",
-          "end": "2026-11-27T23:39:26Z",
-          "minutes": 492.2,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "激怖ホラーやっていきます。イケメンなので叫びません。水上蒼太/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 56,
-          "avgViewers": 56.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-          "name": "水上蒼太",
-          "videoId": "mbb5ru3N31A",
-          "videoUrl": "https://www.youtube.com/watch?v=mbb5ru3N31A",
-          "start": "2026-11-22T16:08:44Z",
-          "end": "2026-11-22T17:42:52Z",
-          "minutes": 94.1,
-          "startSource": "youtube",
-          "endSource": "youtube",
-          "title": "頭痛すぎベテランメン限【水上蒼太/ゆにれいど！】",
-          "game": null,
-          "peakViewers": null,
-          "avgViewers": null,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-          "name": "水上蒼太",
-          "videoId": "Mglynfx6kxw",
-          "videoUrl": "https://www.youtube.com/watch?v=Mglynfx6kxw",
-          "start": "2026-11-14T14:29:11Z",
-          "end": "2026-11-14T19:25:30Z",
-          "minutes": 296.3,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【深夜雑談】初見さん大歓迎雑談、土曜の部　とてもいい声【水上蒼太/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 29,
-          "avgViewers": 29.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-          "name": "水上蒼太",
-          "videoId": "cY1rna9nf0o",
-          "videoUrl": "https://www.youtube.com/watch?v=cY1rna9nf0o",
-          "start": "2026-11-07T15:37:54Z",
-          "end": "2026-11-07T19:37:06Z",
-          "minutes": 239.2,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【怪異番号~20✕✕~】ガチおもろホラー、続きをやっていくぞ　恐らくラスト【水上蒼太/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 27,
-          "avgViewers": 27.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-          "name": "水上蒼太",
-          "videoId": "8OQskbaHccI",
-          "videoUrl": "https://www.youtube.com/watch?v=8OQskbaHccI",
-          "start": "2026-10-31T13:30:12Z",
-          "end": "2026-10-31T15:17:27Z",
-          "minutes": 107.2,
-          "startSource": "youtube",
-          "endSource": "youtube",
-          "title": "仮想狂騒曲よかったねメン限【水上蒼太/ゆにれいど！】",
-          "game": null,
-          "peakViewers": null,
-          "avgViewers": null,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-          "name": "水上蒼太",
-          "videoId": "onVa_aNQRlg",
-          "videoUrl": "https://www.youtube.com/watch?v=onVa_aNQRlg",
-          "start": "2026-10-30T06:13:56Z",
-          "end": "2026-10-30T13:09:23Z",
-          "minutes": 415.5,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【雑談】最近寒いよな、わかる【水上蒼太/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 36,
-          "avgViewers": 36.0,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ],
-      "liveViewers": 41,
-      "livePeakViewers": 41,
-      "liveAvgViewers": 41.0,
-      "liveSamples": [
-        [
-          "2026-12-07T11:45:54Z",
-          41
-        ]
-      ],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=n_Jz5MrKRWw"
-    },
     {
       "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
       "name": "心白てと",
@@ -645,13 +56,13 @@
       "lastTitle": "〖 APEX 〗 ネオポルテフルパパパ.ᐟ.ᐟ⭐︎ / ニウたそ、とい →うーちゃん、テンちゃん→シノくん〖 心白てと / ネオポルテ 〗",
       "buckets": {
         "today": {
-          "totalMinutes": 677.3,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 11.29,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 280.5,
-          "peakViewers": 380
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 677.3,
@@ -820,6 +231,199 @@
           "game": null,
           "peakViewers": 484,
           "avgViewers": 484.0,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ]
+    },
+    {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "isLive": false,
+      "liveSince": null,
+      "liveTitle": null,
+      "lastEnd": "2026-12-08T00:49:19Z",
+      "lastTitle": "【スパチャ読み雑談】20万人お祝いスパチャを『ありがとう』の気持ちを込めて読む日！【望月ほぐの/ゆにれいど！】",
+      "buckets": {
+        "today": {
+          "totalMinutes": 589.3,
+          "gameMinutes": 0.0,
+          "totalHours": 9.82,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 225.0,
+          "peakViewers": 225
+        },
+        "week": {
+          "totalMinutes": 1134.5,
+          "gameMinutes": 0.0,
+          "totalHours": 18.91,
+          "gameHours": 0.0,
+          "sessions": 2,
+          "avgViewers": 158.8,
+          "peakViewers": 225
+        },
+        "month": {
+          "totalMinutes": 4084.5,
+          "gameMinutes": 0.0,
+          "totalHours": 68.08,
+          "gameHours": 0.0,
+          "sessions": 6,
+          "avgViewers": 417.9,
+          "peakViewers": 900
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+          "name": "望月ほぐの",
+          "videoId": "hh91kroDfqQ",
+          "videoUrl": "https://www.youtube.com/watch?v=hh91kroDfqQ",
+          "start": "2026-12-07T11:45:54Z",
+          "end": "2026-12-08T00:49:19Z",
+          "minutes": 783.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【スパチャ読み雑談】20万人お祝いスパチャを『ありがとう』の気持ちを込めて読む日！【望月ほぐの/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 225,
+          "avgViewers": 225.0,
+          "samples": [
+            [
+              "2026-12-07T11:45:54Z",
+              225
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+          "name": "望月ほぐの",
+          "videoId": "RfErDe1p7c8",
+          "videoUrl": "https://www.youtube.com/watch?v=RfErDe1p7c8",
+          "start": "2026-12-06T12:29:05Z",
+          "end": "2026-12-06T20:51:07Z",
+          "minutes": 502.0,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【ポケモンチャンピオンズ】スカウトで出た新ポケ使ってランクマ行ってみたい！【望月ほぐの/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 11,
+          "avgViewers": 11.0,
+          "samples": [
+            [
+              "2026-12-06T12:29:05Z",
+              11
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+          "name": "望月ほぐの",
+          "videoId": "6qMiDiE3_uM",
+          "videoUrl": "https://www.youtube.com/watch?v=6qMiDiE3_uM",
+          "start": "2026-12-05T22:36:53Z",
+          "end": "2026-12-06T03:28:52Z",
+          "minutes": 292.0,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【朝活/雑談】#329［2026.12/6］20万人の瞬間を一緒に見届けて欲しい、です！【望月ほぐの/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 782,
+          "avgViewers": 782.0,
+          "samples": [
+            [
+              "2026-12-05T22:36:53Z",
+              782
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+          "name": "望月ほぐの",
+          "videoId": "v1rnoLVYGHY",
+          "videoUrl": "https://www.youtube.com/watch?v=v1rnoLVYGHY",
+          "start": "2026-12-04T23:54:12Z",
+          "end": "2026-12-05T06:21:18Z",
+          "minutes": 387.1,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【朝活/雑談】#328［2026.12/5］土曜日の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 900,
+          "avgViewers": 900.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+          "name": "望月ほぐの",
+          "videoId": "Yh86oKiUr5c",
+          "videoUrl": "https://www.youtube.com/watch?v=Yh86oKiUr5c",
+          "start": "2026-12-01T12:10:04Z",
+          "end": "2026-12-02T10:52:50Z",
+          "minutes": 1362.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【絶対遵守】ルールを破ると即〇の脱出ゲームに挑戦！！【望月ほぐの/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 316,
+          "avgViewers": 316.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+          "name": "望月ほぐの",
+          "videoId": "XCjhmihUcRI",
+          "videoUrl": "https://www.youtube.com/watch?v=XCjhmihUcRI",
+          "start": "2026-11-30T23:32:50Z",
+          "end": "2026-12-01T12:10:04Z",
+          "minutes": 757.2,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【朝活/雑談】#326［2026.12/1］12月最初の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 684,
+          "avgViewers": 684.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+          "name": "望月ほぐの",
+          "videoId": "vhhPaDrUasI",
+          "videoUrl": "https://www.youtube.com/watch?v=vhhPaDrUasI",
+          "start": "2026-11-28T14:01:08Z",
+          "end": "2026-11-28T21:41:31Z",
+          "minutes": 460.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【ほぐラジ #13】今年も残り1ヶ月！やり残してることほぐのに言ってみ？【望月ほぐの/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 504,
+          "avgViewers": 504.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+          "name": "望月ほぐの",
+          "videoId": "HNySO_rxgwU",
+          "videoUrl": "https://www.youtube.com/watch?v=HNySO_rxgwU",
+          "start": "2026-11-27T23:39:26Z",
+          "end": "2026-11-28T04:57:50Z",
+          "minutes": 318.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【朝活/雑談】#325［2026.11/28］土曜日の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 809,
+          "avgViewers": 809.0,
           "samples": [],
           "isTargetGame": false
         }
@@ -1030,13 +634,13 @@
       "lastTitle": "【大建築】23,426個の砂岩でピラミッド建築！？【日裏クロ / ネオポルテ/How They Built the Pyramids】",
       "buckets": {
         "today": {
-          "totalMinutes": 351.1,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 5.85,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 76.0,
-          "peakViewers": 76
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 351.1,
@@ -1223,13 +827,13 @@
       "lastTitle": "朝活作業雑談 | 作業しつつ優雅な朝にしよう #愁子",
       "buckets": {
         "today": {
-          "totalMinutes": 568.6,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 9.48,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 69.0,
-          "peakViewers": 69
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 568.6,
@@ -1416,13 +1020,13 @@
       "lastTitle": "【BOMBANANA!】いつメンでワチャワチャ爆弾解除 /w石狩、カザ【YUMENOS/那和ツムグ】",
       "buckets": {
         "today": {
-          "totalMinutes": 351.1,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 5.85,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 30.0,
-          "peakViewers": 30
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 351.1,
@@ -1695,12 +1299,7 @@
           "game": null,
           "peakViewers": 43,
           "avgViewers": 43.0,
-          "samples": [
-            [
-              "2026-11-30T10:23:03Z",
-              43
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -1785,6 +1384,194 @@
           "game": null,
           "peakViewers": 34,
           "avgViewers": 34.0,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ]
+    },
+    {
+      "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
+      "name": "メーメントヴァニタス",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UCE4W22kKQQVdrA2KTiyZ_cA",
+      "isLive": false,
+      "liveSince": null,
+      "liveTitle": null,
+      "lastEnd": "2026-12-08T00:49:19Z",
+      "lastTitle": "【重大告知】ついにEP「Musicam Captare」の情報解禁✨【 #無原唱レコード / #メーメントヴァニタス 】",
+      "buckets": {
+        "today": {
+          "totalMinutes": 589.3,
+          "gameMinutes": 0.0,
+          "totalHours": 9.82,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 589.0,
+          "peakViewers": 589
+        },
+        "week": {
+          "totalMinutes": 783.4,
+          "gameMinutes": 0.0,
+          "totalHours": 13.06,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 589.0,
+          "peakViewers": 589
+        },
+        "month": {
+          "totalMinutes": 2246.2,
+          "gameMinutes": 0.0,
+          "totalHours": 37.44,
+          "gameHours": 0.0,
+          "sessions": 3,
+          "avgViewers": 561.7,
+          "peakViewers": 589
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
+          "name": "メーメントヴァニタス",
+          "videoId": "JScLCSNIfe0",
+          "videoUrl": "https://www.youtube.com/watch?v=JScLCSNIfe0",
+          "start": "2026-12-07T11:45:54Z",
+          "end": "2026-12-08T00:49:19Z",
+          "minutes": 783.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【重大告知】ついにEP「Musicam Captare」の情報解禁✨【 #無原唱レコード / #メーメントヴァニタス 】",
+          "game": null,
+          "peakViewers": 589,
+          "avgViewers": 589.0,
+          "samples": [
+            [
+              "2026-12-07T11:45:54Z",
+              589
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
+          "name": "メーメントヴァニタス",
+          "videoId": "y7UHO_q1HqQ",
+          "videoUrl": "https://www.youtube.com/watch?v=y7UHO_q1HqQ",
+          "start": "2026-12-06T12:21:18Z",
+          "end": "2026-12-06T14:01:20Z",
+          "minutes": 100.0,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "【メン限】新衣装でナイショのおはなし【 #無原唱レコード / #メーメントヴァニタス 】",
+          "game": null,
+          "peakViewers": null,
+          "avgViewers": null,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
+          "name": "メーメントヴァニタス",
+          "videoId": "WENHr_d1jAg",
+          "videoUrl": "https://www.youtube.com/watch?v=WENHr_d1jAg",
+          "start": "2026-12-01T12:10:04Z",
+          "end": "2026-12-02T10:52:50Z",
+          "minutes": 1362.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【プラネットコースター 2】朕の遊園地をつくってく！🎡【 #無原唱レコード / #メーメントヴァニタス 】",
+          "game": null,
+          "peakViewers": 546,
+          "avgViewers": 546.0,
+          "samples": [
+            [
+              "2026-12-01T12:10:04Z",
+              546
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
+          "name": "メーメントヴァニタス",
+          "videoId": "D7BatsXr6pY",
+          "videoUrl": "https://www.youtube.com/watch?v=D7BatsXr6pY",
+          "start": "2026-11-10T12:58:48Z",
+          "end": "2026-11-10T20:24:37Z",
+          "minutes": 445.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【これって重い？診断シート】メメこまほぐで診断してみた！【 #無原唱レコード / #メーメントヴァニタス 】",
+          "game": null,
+          "peakViewers": 21,
+          "avgViewers": 21.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
+          "name": "メーメントヴァニタス",
+          "videoId": "TjdeyetPICQ",
+          "videoUrl": "https://www.youtube.com/watch?v=TjdeyetPICQ",
+          "start": "2026-11-10T04:37:29Z",
+          "end": "2026-11-10T12:58:48Z",
+          "minutes": 501.3,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【#雑談】こんにちは！へへ #RIOTMUSIC #vtuber #vsinger 【 #無原唱レコード / #メーメントヴァニタス 】",
+          "game": null,
+          "peakViewers": 585,
+          "avgViewers": 585.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
+          "name": "メーメントヴァニタス",
+          "videoId": "WIdMviLUxyU",
+          "videoUrl": "https://www.youtube.com/watch?v=WIdMviLUxyU",
+          "start": "2026-10-30T13:09:23Z",
+          "end": "2026-10-30T18:37:28Z",
+          "minutes": 328.1,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【耐久配信】同接2000人耐久？！達成したら重大告知が…！！！ #歌枠【 #無原唱レコード / #メーメントヴァニタス 】",
+          "game": null,
+          "peakViewers": 16,
+          "avgViewers": 16.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
+          "name": "メーメントヴァニタス",
+          "videoId": "asTEGa1YWSI",
+          "videoUrl": "https://www.youtube.com/watch?v=asTEGa1YWSI",
+          "start": "2026-10-25T04:33:30Z",
+          "end": "2026-10-25T09:23:12Z",
+          "minutes": 289.7,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【雑談】起きて？おしゃべりしよ？【 #無原唱レコード / #メーメントヴァニタス 】",
+          "game": null,
+          "peakViewers": 11,
+          "avgViewers": 11.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
+          "name": "メーメントヴァニタス",
+          "videoId": "TzEInWc5t_Y",
+          "videoUrl": "https://www.youtube.com/watch?v=TzEInWc5t_Y",
+          "start": "2026-10-20T12:51:55Z",
+          "end": "2026-10-20T17:48:01Z",
+          "minutes": 296.1,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【#歌枠/KARAOKE 】たくさん歌いたいきもち #RIOTMUSIC #vtuber #vsinger 【 #無原唱レコード / #メーメントヴァニタス 】",
+          "game": null,
+          "peakViewers": 813,
+          "avgViewers": 813.0,
           "samples": [],
           "isTargetGame": false
         }
@@ -1984,6 +1771,194 @@
       ]
     },
     {
+      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+      "name": "水上蒼太",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UCAS1tKQTTPVw4-TFnKTzvnw",
+      "isLive": false,
+      "liveSince": null,
+      "liveTitle": null,
+      "lastEnd": "2026-12-08T00:49:19Z",
+      "lastTitle": "【歌枠】ゲリラで歌枠【水上蒼太/ゆにれいど！】",
+      "buckets": {
+        "today": {
+          "totalMinutes": 589.3,
+          "gameMinutes": 0.0,
+          "totalHours": 9.82,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 41.0,
+          "peakViewers": 41
+        },
+        "week": {
+          "totalMinutes": 783.4,
+          "gameMinutes": 0.0,
+          "totalHours": 13.06,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 41.0,
+          "peakViewers": 41
+        },
+        "month": {
+          "totalMinutes": 2146.2,
+          "gameMinutes": 0.0,
+          "totalHours": 35.77,
+          "gameHours": 0.0,
+          "sessions": 2,
+          "avgViewers": 39.1,
+          "peakViewers": 41
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+          "name": "水上蒼太",
+          "videoId": "n_Jz5MrKRWw",
+          "videoUrl": "https://www.youtube.com/watch?v=n_Jz5MrKRWw",
+          "start": "2026-12-07T11:45:54Z",
+          "end": "2026-12-08T00:49:19Z",
+          "minutes": 783.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【歌枠】ゲリラで歌枠【水上蒼太/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 41,
+          "avgViewers": 41.0,
+          "samples": [
+            [
+              "2026-12-07T11:45:54Z",
+              41
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+          "name": "水上蒼太",
+          "videoId": "v_sLcJFRH50",
+          "videoUrl": "https://www.youtube.com/watch?v=v_sLcJFRH50",
+          "start": "2026-12-01T12:10:04Z",
+          "end": "2026-12-02T10:52:50Z",
+          "minutes": 1362.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【DON'T SCREAM TOGETHER】叫んだことないです、イケメンなので。【柚鳥ペケ / 月魅暁りりか/犬養/水上蒼太/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 38,
+          "avgViewers": 38.0,
+          "samples": [
+            [
+              "2026-12-01T12:10:04Z",
+              38
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+          "name": "水上蒼太",
+          "videoId": "B-ixheUZwAE",
+          "videoUrl": "https://www.youtube.com/watch?v=B-ixheUZwAE",
+          "start": "2026-11-28T14:01:08Z",
+          "end": "2026-11-28T21:41:31Z",
+          "minutes": 460.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "二周年カウントダウン配信　遂に水上蒼太も三年目に突入【水上蒼太/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 67,
+          "avgViewers": 67.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+          "name": "水上蒼太",
+          "videoId": "Nqt30EmzZxY",
+          "videoUrl": "https://www.youtube.com/watch?v=Nqt30EmzZxY",
+          "start": "2026-11-27T15:27:15Z",
+          "end": "2026-11-27T23:39:26Z",
+          "minutes": 492.2,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "激怖ホラーやっていきます。イケメンなので叫びません。水上蒼太/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 56,
+          "avgViewers": 56.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+          "name": "水上蒼太",
+          "videoId": "mbb5ru3N31A",
+          "videoUrl": "https://www.youtube.com/watch?v=mbb5ru3N31A",
+          "start": "2026-11-22T16:08:44Z",
+          "end": "2026-11-22T17:42:52Z",
+          "minutes": 94.1,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "頭痛すぎベテランメン限【水上蒼太/ゆにれいど！】",
+          "game": null,
+          "peakViewers": null,
+          "avgViewers": null,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+          "name": "水上蒼太",
+          "videoId": "Mglynfx6kxw",
+          "videoUrl": "https://www.youtube.com/watch?v=Mglynfx6kxw",
+          "start": "2026-11-14T14:29:11Z",
+          "end": "2026-11-14T19:25:30Z",
+          "minutes": 296.3,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【深夜雑談】初見さん大歓迎雑談、土曜の部　とてもいい声【水上蒼太/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 29,
+          "avgViewers": 29.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+          "name": "水上蒼太",
+          "videoId": "cY1rna9nf0o",
+          "videoUrl": "https://www.youtube.com/watch?v=cY1rna9nf0o",
+          "start": "2026-11-07T15:37:54Z",
+          "end": "2026-11-07T19:37:06Z",
+          "minutes": 239.2,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【怪異番号~20✕✕~】ガチおもろホラー、続きをやっていくぞ　恐らくラスト【水上蒼太/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 27,
+          "avgViewers": 27.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+          "name": "水上蒼太",
+          "videoId": "8OQskbaHccI",
+          "videoUrl": "https://www.youtube.com/watch?v=8OQskbaHccI",
+          "start": "2026-10-31T13:30:12Z",
+          "end": "2026-10-31T15:17:27Z",
+          "minutes": 107.2,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "仮想狂騒曲よかったねメン限【水上蒼太/ゆにれいど！】",
+          "game": null,
+          "peakViewers": null,
+          "avgViewers": null,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ]
+    },
+    {
       "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
       "name": "火狩夜れんま",
       "registered": true,
@@ -2081,12 +2056,7 @@
           "game": null,
           "peakViewers": 88,
           "avgViewers": 88.0,
-          "samples": [
-            [
-              "2026-11-30T10:23:03Z",
-              88
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -2274,12 +2244,7 @@
           "game": null,
           "peakViewers": 128,
           "avgViewers": 128.0,
-          "samples": [
-            [
-              "2026-11-30T10:23:03Z",
-              128
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -2381,13 +2346,13 @@
       "lastTitle": "【感謝】1周年記念チェキ会する！誰でもどうぞ【#七乃羽すず┆すずみあ】",
       "buckets": {
         "today": {
-          "totalMinutes": 351.1,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 5.85,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 74.0,
-          "peakViewers": 74
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 351.1,
@@ -2757,13 +2722,13 @@
       "lastTitle": "【BOMBANANA】絶対に！成功！できないと思っている！ withいつもの【瀬尾カザリ / ネオポルテ】",
       "buckets": {
         "today": {
-          "totalMinutes": 351.1,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 5.85,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 28.0,
-          "peakViewers": 28
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 351.1,
@@ -2945,13 +2910,13 @@
       "lastTitle": "【ハイシン】部屋紹介Vlog【綾見ユラ/YUMENOS】",
       "buckets": {
         "today": {
-          "totalMinutes": 351.1,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 5.85,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 92.0,
-          "peakViewers": 92
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 351.1,
@@ -4014,6 +3979,54 @@
   ],
   "recentSessions": [
     {
+      "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
+      "name": "メーメントヴァニタス",
+      "videoId": "JScLCSNIfe0",
+      "videoUrl": "https://www.youtube.com/watch?v=JScLCSNIfe0",
+      "start": "2026-12-07T11:45:54Z",
+      "end": "2026-12-08T00:49:19Z",
+      "minutes": 783.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【重大告知】ついにEP「Musicam Captare」の情報解禁✨【 #無原唱レコード / #メーメントヴァニタス 】",
+      "game": null,
+      "peakViewers": 589,
+      "avgViewers": 589.0,
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "hh91kroDfqQ",
+      "videoUrl": "https://www.youtube.com/watch?v=hh91kroDfqQ",
+      "start": "2026-12-07T11:45:54Z",
+      "end": "2026-12-08T00:49:19Z",
+      "minutes": 783.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【スパチャ読み雑談】20万人お祝いスパチャを『ありがとう』の気持ちを込めて読む日！【望月ほぐの/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 225,
+      "avgViewers": 225.0,
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+      "name": "水上蒼太",
+      "videoId": "n_Jz5MrKRWw",
+      "videoUrl": "https://www.youtube.com/watch?v=n_Jz5MrKRWw",
+      "start": "2026-12-07T11:45:54Z",
+      "end": "2026-12-08T00:49:19Z",
+      "minutes": 783.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【歌枠】ゲリラで歌枠【水上蒼太/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 41,
+      "avgViewers": 41.0,
+      "isTargetGame": false
+    },
+    {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
       "name": "愁子",
       "videoId": "AvkjQm_lJhA",
@@ -4923,54 +4936,6 @@
       "game": null,
       "peakViewers": 31,
       "avgViewers": 31.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UCB-aip0wsqKQPcrLW1BBJaw",
-      "name": "綾見ユラ",
-      "videoId": "S_d5WV_tgpc",
-      "videoUrl": "https://www.youtube.com/watch?v=S_d5WV_tgpc",
-      "start": "2026-11-28T14:01:08Z",
-      "end": "2026-11-28T21:41:31Z",
-      "minutes": 460.4,
-      "startSource": "observed",
-      "endSource": "observed",
-      "title": "調子はいかがですか",
-      "game": null,
-      "peakViewers": 93,
-      "avgViewers": 93.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-      "name": "maŸUko",
-      "videoId": "gdTe_ZXsjJM",
-      "videoUrl": "https://www.youtube.com/watch?v=gdTe_ZXsjJM",
-      "start": "2026-11-28T14:01:08Z",
-      "end": "2026-11-28T21:41:31Z",
-      "minutes": 460.4,
-      "startSource": "observed",
-      "endSource": "observed",
-      "title": "🟣11/28【 #GTA5  】＃19 本当に今日はゆるく起きる #リライフ【 maŸUko / #Vtuber 】",
-      "game": null,
-      "peakViewers": 7,
-      "avgViewers": 7.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-      "name": "恋沼ミヤ",
-      "videoId": "FS2_adEwZvk",
-      "videoUrl": "https://www.youtube.com/watch?v=FS2_adEwZvk",
-      "start": "2026-11-28T14:01:08Z",
-      "end": "2026-11-28T21:41:31Z",
-      "minutes": 460.4,
-      "startSource": "observed",
-      "endSource": "observed",
-      "title": "【 Minecraftハードコア 】恋沼ミヤ視点🖤🍷🤍マイクラわからんけどミヤめろなら大丈夫だろ🔥【 #ミヤめろ / 恋沼ミヤ】",
-      "game": null,
-      "peakViewers": 35,
-      "avgViewers": 35.0,
       "isTargetGame": false
     }
   ]
