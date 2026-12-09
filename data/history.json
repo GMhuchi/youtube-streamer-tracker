@@ -2,41 +2,22 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UC7W6gEF88kzL-mN8V_QxzVg": {
-      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
-      "name": "埼凰リンネ",
-      "videoId": "IGJDpSWqiHU",
-      "start": "2026-12-08T22:32:51Z",
+    "UC6FprWVXuULaY9mZOcqTe4A": {
+      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+      "name": "甘音あむ",
+      "videoId": "Tq1ml8hIf6A",
+      "start": "2026-12-09T07:06:46Z",
       "startSource": "observed",
-      "title": "【 朝活 / 雑談 】癒しボイスで朝から健康！☕～作業雑談～初見さん・ROM勢さんも大歓迎ですよ～！【埼凰リンネ / YUMENOS】#新人vtuber",
+      "title": "【お絵かき雑談】昨日の続き✍️可愛い冬のあむをかきかき！※お絵描きの質問OK【甘音あむ / ネオポルテ】",
       "game": null,
-      "peakViewers": 36,
+      "peakViewers": 106,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-08T22:32:51Z",
-      "lastSeenAt": "2026-12-08T22:32:51Z",
+      "firstSeenAt": "2026-12-09T07:06:46Z",
+      "lastSeenAt": "2026-12-09T07:06:46Z",
       "samples": [
         [
-          "2026-12-08T22:32:51Z",
-          36
-        ]
-      ]
-    },
-    "UCADIxr9ho7V60xs9gT9xWhA": {
-      "channelId": "UCADIxr9ho7V60xs9gT9xWhA",
-      "name": "輝 七瀬",
-      "videoId": "zhUUff8w5so",
-      "start": "2026-12-08T22:32:51Z",
-      "startSource": "observed",
-      "title": "【 #朝活  】初見さん大歓迎おはようの会 #shorts #雑談 #新人vtuber 【 #輝七瀬  / RIONECTION】",
-      "game": null,
-      "peakViewers": 7,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-08T22:32:51Z",
-      "lastSeenAt": "2026-12-08T22:32:51Z",
-      "samples": [
-        [
-          "2026-12-08T22:32:51Z",
-          7
+          "2026-12-09T07:06:46Z",
+          106
         ]
       ]
     }
@@ -13163,12 +13144,7 @@
       "game": null,
       "peakViewers": 107,
       "avgViewers": 107.0,
-      "samples": [
-        [
-          "2026-10-25T00:01:40Z",
-          107
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -19976,6 +19952,50 @@
         [
           "2026-12-08T11:22:30Z",
           12
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "IGJDpSWqiHU",
+      "videoUrl": "https://www.youtube.com/watch?v=IGJDpSWqiHU",
+      "start": "2026-12-08T22:32:51Z",
+      "end": "2026-12-09T07:06:46Z",
+      "minutes": 513.9,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 朝活 / 雑談 】癒しボイスで朝から健康！☕～作業雑談～初見さん・ROM勢さんも大歓迎ですよ～！【埼凰リンネ / YUMENOS】#新人vtuber",
+      "game": null,
+      "peakViewers": 36,
+      "avgViewers": 36.0,
+      "samples": [
+        [
+          "2026-12-08T22:32:51Z",
+          36
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCADIxr9ho7V60xs9gT9xWhA",
+      "name": "輝 七瀬",
+      "videoId": "zhUUff8w5so",
+      "videoUrl": "https://www.youtube.com/watch?v=zhUUff8w5so",
+      "start": "2026-12-08T22:32:51Z",
+      "end": "2026-12-09T07:06:46Z",
+      "minutes": 513.9,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 #朝活  】初見さん大歓迎おはようの会 #shorts #雑談 #新人vtuber 【 #輝七瀬  / RIONECTION】",
+      "game": null,
+      "peakViewers": 7,
+      "avgViewers": 7.0,
+      "samples": [
+        [
+          "2026-12-08T22:32:51Z",
+          7
         ]
       ],
       "isTargetGame": false
