@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:06:46Z",
+  "updatedAt": "2026-12-09T22:22:18Z",
   "timezone": "Asia/Seoul (UTC+9)",
   "windows": {
     "today": "오늘 00:00부터",
@@ -16,248 +16,60 @@
   ],
   "totals": {
     "today": {
-      "totalMinutes": 2839.2,
+      "totalMinutes": 442.3,
       "gameMinutes": 0.0,
-      "totalHours": 47.32,
+      "totalHours": 7.37,
       "gameHours": 0.0,
-      "sessions": 7,
-      "avgViewers": 61.7,
-      "peakViewers": 292
+      "sessions": 4,
+      "avgViewers": 106.0,
+      "peakViewers": 513
     },
     "week": {
-      "totalMinutes": 9412.1,
+      "totalMinutes": 10327.6,
       "gameMinutes": 0.0,
-      "totalHours": 156.87,
+      "totalHours": 172.13,
       "gameHours": 0.0,
-      "sessions": 18,
-      "avgViewers": 133.5,
+      "sessions": 21,
+      "avgViewers": 131.1,
       "peakViewers": 589
     },
     "month": {
-      "totalMinutes": 46001.1,
+      "totalMinutes": 46916.7,
       "gameMinutes": 0.0,
-      "totalHours": 766.69,
+      "totalHours": 781.94,
       "gameHours": 0.0,
-      "sessions": 60,
-      "avgViewers": 140.4,
+      "sessions": 63,
+      "avgViewers": 139.7,
       "peakViewers": 900
     }
   },
   "channels": [
     {
-      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-      "name": "甘音あむ",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UC6FprWVXuULaY9mZOcqTe4A",
-      "isLive": true,
-      "liveSince": "2026-12-09T07:06:46Z",
-      "liveTitle": "【お絵かき雑談】昨日の続き✍️可愛い冬のあむをかきかき！※お絵描きの質問OK【甘音あむ / ネオポルテ】",
-      "lastEnd": "2026-11-27T05:20:17Z",
-      "lastTitle": "【朝枠】👍。いい朝だな！【甘音あむ / ネオポルテ】",
-      "buckets": {
-        "today": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 106.0,
-          "peakViewers": 106
-        },
-        "week": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 106.0,
-          "peakViewers": 106
-        },
-        "month": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 106.0,
-          "peakViewers": 106
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-          "name": "甘音あむ",
-          "videoId": "lqChlrwdNhA",
-          "videoUrl": "https://www.youtube.com/watch?v=lqChlrwdNhA",
-          "start": "2026-11-26T23:36:56Z",
-          "end": "2026-11-27T05:20:17Z",
-          "minutes": 343.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【朝枠】👍。いい朝だな！【甘音あむ / ネオポルテ】",
-          "game": null,
-          "peakViewers": 305,
-          "avgViewers": 305.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-          "name": "甘音あむ",
-          "videoId": "1nvfoW29-8M",
-          "videoUrl": "https://www.youtube.com/watch?v=1nvfoW29-8M",
-          "start": "2026-11-19T23:33:10Z",
-          "end": "2026-11-20T04:15:54Z",
-          "minutes": 282.7,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【朝枠】おはよー！の時間ですよ！【甘音あむ / ネオポルテ】",
-          "game": null,
-          "peakViewers": 274,
-          "avgViewers": 274.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-          "name": "甘音あむ",
-          "videoId": "Pjq5jX3ivF0",
-          "videoUrl": "https://www.youtube.com/watch?v=Pjq5jX3ivF0",
-          "start": "2026-11-16T18:47:16Z",
-          "end": "2026-11-17T02:08:24Z",
-          "minutes": 441.1,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "歌うかゲームか飲むか雑談か【甘音あむ / ネオポルテ】",
-          "game": null,
-          "peakViewers": 238,
-          "avgViewers": 238.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-          "name": "甘音あむ",
-          "videoId": "MekczGGahNI",
-          "videoUrl": "https://www.youtube.com/watch?v=MekczGGahNI",
-          "start": "2026-11-13T13:20:25Z",
-          "end": "2026-11-13T20:36:03Z",
-          "minutes": 435.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "ただいま【甘音あむ / ネオポルテ】",
-          "game": null,
-          "peakViewers": 158,
-          "avgViewers": 158.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-          "name": "甘音あむ",
-          "videoId": "QnZMJS81qQM",
-          "videoUrl": "https://www.youtube.com/watch?v=QnZMJS81qQM",
-          "start": "2026-11-05T22:51:17Z",
-          "end": "2026-11-06T03:14:10Z",
-          "minutes": 262.9,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【朝枠】おはよ！おはよ！おはよ！【甘音あむ / ネオポルテ】",
-          "game": null,
-          "peakViewers": 187,
-          "avgViewers": 187.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-          "name": "甘音あむ",
-          "videoId": "puYOK_eT7JI",
-          "videoUrl": "https://www.youtube.com/watch?v=puYOK_eT7JI",
-          "start": "2026-11-01T06:43:31Z",
-          "end": "2026-11-01T13:50:35Z",
-          "minutes": 427.1,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "うたいたいー！！！！！ #歌枠 【甘音あむ / ネオポルテ】",
-          "game": null,
-          "peakViewers": 218,
-          "avgViewers": 218.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-          "name": "甘音あむ",
-          "videoId": "ofTS7uaxG9o",
-          "videoUrl": "https://www.youtube.com/watch?v=ofTS7uaxG9o",
-          "start": "2026-10-31T13:51:54Z",
-          "end": "2026-10-31T18:14:17Z",
-          "minutes": 262.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "˚｡‧˚ASMR┊🎃happy Halloween🍬お菓子をくれないといたずらしちゃうぞー？ 3Dio Whispering【甘音あむ / ネオポルテ】",
-          "game": null,
-          "peakViewers": 423,
-          "avgViewers": 423.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-          "name": "甘音あむ",
-          "videoId": "tDQotJTejR0",
-          "videoUrl": "https://www.youtube.com/watch?v=tDQotJTejR0",
-          "start": "2026-10-30T00:21:24Z",
-          "end": "2026-10-30T06:13:56Z",
-          "minutes": 352.5,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【朝枠】おきたー？おはよするー？【甘音あむ / ネオポルテ】",
-          "game": null,
-          "peakViewers": 286,
-          "avgViewers": 286.0,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ],
-      "liveViewers": 106,
-      "livePeakViewers": 106,
-      "liveAvgViewers": 106.0,
-      "liveSamples": [
-        [
-          "2026-12-09T07:06:46Z",
-          106
-        ]
-      ],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=Tq1ml8hIf6A"
-    },
-    {
       "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
       "name": "心白てと",
       "registered": true,
       "channelUrl": "https://www.youtube.com/channel/UCEtUOMEAuAMz8dor89rt2RA",
-      "isLive": false,
-      "liveSince": null,
-      "liveTitle": null,
+      "isLive": true,
+      "liveSince": "2026-12-09T22:22:18Z",
+      "liveTitle": "〖 てともに╎#13 〗 お祝いの朝を迎える🌞再放送ではない〖 心白てと / ネオポルテ 〗",
       "lastEnd": "2026-12-08T22:32:51Z",
       "lastTitle": "〖 APEX 〗 ダイヤ帯へGOGO.ᐟ.ᐟ⭐︎ / ととち、うーちゃん〖 心白てと / ネオポルテ 〗",
       "buckets": {
         "today": {
-          "totalMinutes": 452.9,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 7.55,
+          "totalHours": 0.0,
           "gameHours": 0.0,
           "sessions": 1,
-          "avgViewers": 292.0,
-          "peakViewers": 292
+          "avgViewers": 189.0,
+          "peakViewers": 189
         },
         "week": {
           "totalMinutes": 1347.7,
           "gameMinutes": 0.0,
           "totalHours": 22.46,
           "gameHours": 0.0,
-          "sessions": 2,
+          "sessions": 3,
           "avgViewers": 286.2,
           "peakViewers": 380
         },
@@ -266,7 +78,7 @@
           "gameMinutes": 0.0,
           "totalHours": 115.31,
           "gameHours": 0.0,
-          "sessions": 8,
+          "sessions": 9,
           "avgViewers": 338.3,
           "peakViewers": 623
         }
@@ -422,45 +234,55 @@
           "samples": [],
           "isTargetGame": false
         }
-      ]
+      ],
+      "liveViewers": 189,
+      "livePeakViewers": 189,
+      "liveAvgViewers": 189.0,
+      "liveSamples": [
+        [
+          "2026-12-09T22:22:18Z",
+          189
+        ]
+      ],
+      "liveVideoUrl": "https://www.youtube.com/watch?v=z3oMg8fojx8"
     },
     {
       "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
       "name": "埼凰リンネ",
       "registered": true,
       "channelUrl": "https://www.youtube.com/channel/UC7W6gEF88kzL-mN8V_QxzVg",
-      "isLive": false,
-      "liveSince": null,
-      "liveTitle": null,
+      "isLive": true,
+      "liveSince": "2026-12-09T22:22:18Z",
+      "liveTitle": "【 朝活 / 雑談 】癒しボイスで朝から健康！☕～作業雑談～初見さん・ROM勢さんも大歓迎ですよ～！【埼凰リンネ / YUMENOS】#新人vtuber",
       "lastEnd": "2026-12-09T07:06:46Z",
       "lastTitle": "【 朝活 / 雑談 】癒しボイスで朝から健康！☕～作業雑談～初見さん・ROM勢さんも大歓迎ですよ～！【埼凰リンネ / YUMENOS】#新人vtuber",
       "buckets": {
         "today": {
-          "totalMinutes": 513.9,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 8.57,
+          "totalHours": 0.0,
           "gameHours": 0.0,
           "sessions": 1,
-          "avgViewers": 36.0,
-          "peakViewers": 36
+          "avgViewers": 42.0,
+          "peakViewers": 42
         },
         "week": {
           "totalMinutes": 513.9,
           "gameMinutes": 0.0,
           "totalHours": 8.57,
           "gameHours": 0.0,
-          "sessions": 1,
+          "sessions": 2,
           "avgViewers": 36.0,
-          "peakViewers": 36
+          "peakViewers": 42
         },
         "month": {
           "totalMinutes": 4188.5,
           "gameMinutes": 0.0,
           "totalHours": 69.81,
           "gameHours": 0.0,
-          "sessions": 5,
+          "sessions": 6,
           "avgViewers": 21.1,
-          "peakViewers": 36
+          "peakViewers": 42
         }
       },
       "recentSessions": [
@@ -615,16 +437,26 @@
           "samples": [],
           "isTargetGame": false
         }
-      ]
+      ],
+      "liveViewers": 42,
+      "livePeakViewers": 42,
+      "liveAvgViewers": 42.0,
+      "liveSamples": [
+        [
+          "2026-12-09T22:22:18Z",
+          42
+        ]
+      ],
+      "liveVideoUrl": "https://www.youtube.com/watch?v=K539hoR2PIY"
     },
     {
       "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
       "name": "望月ほぐの",
       "registered": true,
       "channelUrl": "https://www.youtube.com/channel/UCJWTT5HZQbrkP1NUBwwVEbQ",
-      "isLive": false,
-      "liveSince": null,
-      "liveTitle": null,
+      "isLive": true,
+      "liveSince": "2026-12-09T22:22:18Z",
+      "liveTitle": "【朝活/雑談】#331［2026.12/10］木曜日の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
       "lastEnd": "2026-12-08T00:49:19Z",
       "lastTitle": "【スパチャ読み雑談】20万人お祝いスパチャを『ありがとう』の気持ちを込めて読む日！【望月ほぐの/ゆにれいど！】",
       "buckets": {
@@ -633,25 +465,25 @@
           "gameMinutes": 0.0,
           "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 0,
-          "avgViewers": null,
-          "peakViewers": null
+          "sessions": 1,
+          "avgViewers": 513.0,
+          "peakViewers": 513
         },
         "week": {
           "totalMinutes": 1134.5,
           "gameMinutes": 0.0,
           "totalHours": 18.91,
           "gameHours": 0.0,
-          "sessions": 2,
+          "sessions": 3,
           "avgViewers": 158.8,
-          "peakViewers": 225
+          "peakViewers": 513
         },
         "month": {
           "totalMinutes": 4084.5,
           "gameMinutes": 0.0,
           "totalHours": 68.08,
           "gameHours": 0.0,
-          "sessions": 6,
+          "sessions": 7,
           "avgViewers": 417.9,
           "peakViewers": 900
         }
@@ -808,7 +640,17 @@
           "samples": [],
           "isTargetGame": false
         }
-      ]
+      ],
+      "liveViewers": 513,
+      "livePeakViewers": 513,
+      "liveAvgViewers": 513.0,
+      "liveSamples": [
+        [
+          "2026-12-09T22:22:18Z",
+          513
+        ]
+      ],
+      "liveVideoUrl": "https://www.youtube.com/watch?v=WNGKQ-LBPXs"
     },
     {
       "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
@@ -908,12 +750,7 @@
           "game": null,
           "peakViewers": 32,
           "avgViewers": 32.0,
-          "samples": [
-            [
-              "2026-12-01T12:10:04Z",
-              32
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -1015,13 +852,13 @@
       "lastTitle": "🟣12/8【 #Karnoeffel 】検索可能クイズってものに挑むぞ!! w/バーチャルグソクムシ🔍【 maŸUko / #Vtuber 】",
       "buckets": {
         "today": {
-          "totalMinutes": 452.9,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 7.55,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 12.0,
-          "peakViewers": 12
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 670.4,
@@ -1208,13 +1045,13 @@
       "lastTitle": "マウスで完璧に絵を再現するゲーム！【Sloppy Forgeries 名画のつもり！】【ゆにれいど！/ 火狩夜れんま】",
       "buckets": {
         "today": {
-          "totalMinutes": 452.9,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 7.55,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 26.0,
-          "peakViewers": 26
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 670.4,
@@ -1851,12 +1688,7 @@
           "game": null,
           "peakViewers": 44,
           "avgViewers": 44.0,
-          "samples": [
-            [
-              "2026-12-01T12:10:04Z",
-              44
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -1975,13 +1807,13 @@
       "lastTitle": "【 Sloppy Forgeries 名画のつもり 】名画の模写の完成度を競え！ w/火狩夜れんま 聖ルナティア【グラニット/ゆにれいど！】",
       "buckets": {
         "today": {
-          "totalMinutes": 452.9,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 7.55,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 8.0,
-          "peakViewers": 8
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 670.4,
@@ -2249,12 +2081,7 @@
           "game": null,
           "peakViewers": 546,
           "avgViewers": 546.0,
-          "samples": [
-            [
-              "2026-12-01T12:10:04Z",
-              546
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -2420,12 +2247,7 @@
           "game": null,
           "peakViewers": 38,
           "avgViewers": 38.0,
-          "samples": [
-            [
-              "2026-12-01T12:10:04Z",
-              38
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -2796,12 +2618,7 @@
           "game": null,
           "peakViewers": 81,
           "avgViewers": 81.0,
-          "samples": [
-            [
-              "2026-12-01T12:10:04Z",
-              81
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -3285,6 +3102,189 @@
       ]
     },
     {
+      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+      "name": "甘音あむ",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UC6FprWVXuULaY9mZOcqTe4A",
+      "isLive": false,
+      "liveSince": null,
+      "liveTitle": null,
+      "lastEnd": "2026-12-09T22:22:18Z",
+      "lastTitle": "【お絵かき雑談】昨日の続き✍️可愛い冬のあむをかきかき！※お絵描きの質問OK【甘音あむ / ネオポルテ】",
+      "buckets": {
+        "today": {
+          "totalMinutes": 442.3,
+          "gameMinutes": 0.0,
+          "totalHours": 7.37,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 106.0,
+          "peakViewers": 106
+        },
+        "week": {
+          "totalMinutes": 915.5,
+          "gameMinutes": 0.0,
+          "totalHours": 15.26,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 106.0,
+          "peakViewers": 106
+        },
+        "month": {
+          "totalMinutes": 915.5,
+          "gameMinutes": 0.0,
+          "totalHours": 15.26,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 106.0,
+          "peakViewers": 106
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+          "name": "甘音あむ",
+          "videoId": "Tq1ml8hIf6A",
+          "videoUrl": "https://www.youtube.com/watch?v=Tq1ml8hIf6A",
+          "start": "2026-12-09T07:06:46Z",
+          "end": "2026-12-09T22:22:18Z",
+          "minutes": 915.5,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【お絵かき雑談】昨日の続き✍️可愛い冬のあむをかきかき！※お絵描きの質問OK【甘音あむ / ネオポルテ】",
+          "game": null,
+          "peakViewers": 106,
+          "avgViewers": 106.0,
+          "samples": [
+            [
+              "2026-12-09T07:06:46Z",
+              106
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+          "name": "甘音あむ",
+          "videoId": "lqChlrwdNhA",
+          "videoUrl": "https://www.youtube.com/watch?v=lqChlrwdNhA",
+          "start": "2026-11-26T23:36:56Z",
+          "end": "2026-11-27T05:20:17Z",
+          "minutes": 343.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【朝枠】👍。いい朝だな！【甘音あむ / ネオポルテ】",
+          "game": null,
+          "peakViewers": 305,
+          "avgViewers": 305.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+          "name": "甘音あむ",
+          "videoId": "1nvfoW29-8M",
+          "videoUrl": "https://www.youtube.com/watch?v=1nvfoW29-8M",
+          "start": "2026-11-19T23:33:10Z",
+          "end": "2026-11-20T04:15:54Z",
+          "minutes": 282.7,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【朝枠】おはよー！の時間ですよ！【甘音あむ / ネオポルテ】",
+          "game": null,
+          "peakViewers": 274,
+          "avgViewers": 274.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+          "name": "甘音あむ",
+          "videoId": "Pjq5jX3ivF0",
+          "videoUrl": "https://www.youtube.com/watch?v=Pjq5jX3ivF0",
+          "start": "2026-11-16T18:47:16Z",
+          "end": "2026-11-17T02:08:24Z",
+          "minutes": 441.1,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "歌うかゲームか飲むか雑談か【甘音あむ / ネオポルテ】",
+          "game": null,
+          "peakViewers": 238,
+          "avgViewers": 238.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+          "name": "甘音あむ",
+          "videoId": "MekczGGahNI",
+          "videoUrl": "https://www.youtube.com/watch?v=MekczGGahNI",
+          "start": "2026-11-13T13:20:25Z",
+          "end": "2026-11-13T20:36:03Z",
+          "minutes": 435.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "ただいま【甘音あむ / ネオポルテ】",
+          "game": null,
+          "peakViewers": 158,
+          "avgViewers": 158.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+          "name": "甘音あむ",
+          "videoId": "QnZMJS81qQM",
+          "videoUrl": "https://www.youtube.com/watch?v=QnZMJS81qQM",
+          "start": "2026-11-05T22:51:17Z",
+          "end": "2026-11-06T03:14:10Z",
+          "minutes": 262.9,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【朝枠】おはよ！おはよ！おはよ！【甘音あむ / ネオポルテ】",
+          "game": null,
+          "peakViewers": 187,
+          "avgViewers": 187.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+          "name": "甘音あむ",
+          "videoId": "puYOK_eT7JI",
+          "videoUrl": "https://www.youtube.com/watch?v=puYOK_eT7JI",
+          "start": "2026-11-01T06:43:31Z",
+          "end": "2026-11-01T13:50:35Z",
+          "minutes": 427.1,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "うたいたいー！！！！！ #歌枠 【甘音あむ / ネオポルテ】",
+          "game": null,
+          "peakViewers": 218,
+          "avgViewers": 218.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+          "name": "甘音あむ",
+          "videoId": "ofTS7uaxG9o",
+          "videoUrl": "https://www.youtube.com/watch?v=ofTS7uaxG9o",
+          "start": "2026-10-31T13:51:54Z",
+          "end": "2026-10-31T18:14:17Z",
+          "minutes": 262.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "˚｡‧˚ASMR┊🎃happy Halloween🍬お菓子をくれないといたずらしちゃうぞー？ 3Dio Whispering【甘音あむ / ネオポルテ】",
+          "game": null,
+          "peakViewers": 423,
+          "avgViewers": 423.0,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ]
+    },
+    {
       "channelId": "UCADIxr9ho7V60xs9gT9xWhA",
       "name": "輝 七瀬",
       "registered": true,
@@ -3296,13 +3296,13 @@
       "lastTitle": "【 #朝活  】初見さん大歓迎おはようの会 #shorts #雑談 #新人vtuber 【 #輝七瀬  / RIONECTION】",
       "buckets": {
         "today": {
-          "totalMinutes": 513.9,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 8.57,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 7.0,
-          "peakViewers": 7
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 513.9,
@@ -4003,6 +4003,22 @@
     }
   ],
   "recentSessions": [
+    {
+      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+      "name": "甘音あむ",
+      "videoId": "Tq1ml8hIf6A",
+      "videoUrl": "https://www.youtube.com/watch?v=Tq1ml8hIf6A",
+      "start": "2026-12-09T07:06:46Z",
+      "end": "2026-12-09T22:22:18Z",
+      "minutes": 915.5,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【お絵かき雑談】昨日の続き✍️可愛い冬のあむをかきかき！※お絵描きの質問OK【甘音あむ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 106,
+      "avgViewers": 106.0,
+      "isTargetGame": false
+    },
     {
       "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
       "name": "埼凰リンネ",
@@ -4945,22 +4961,6 @@
       "game": null,
       "peakViewers": 128,
       "avgViewers": 128.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-      "name": "グラニット",
-      "videoId": "pgZIT7M7ki4",
-      "videoUrl": "https://www.youtube.com/watch?v=pgZIT7M7ki4",
-      "start": "2026-11-30T01:26:13Z",
-      "end": "2026-11-30T10:23:03Z",
-      "minutes": 536.8,
-      "startSource": "observed",
-      "endSource": "observed",
-      "title": "【 朝活 】雑談 そうシンプルな雑談【グラニット/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 21,
-      "avgViewers": 21.0,
       "isTargetGame": false
     }
   ]
