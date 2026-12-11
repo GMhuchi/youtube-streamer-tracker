@@ -1,27 +1,7 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {
-    "UCEtUOMEAuAMz8dor89rt2RA": {
-      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-      "name": "心白てと",
-      "videoId": "Uyqv4CBFVbs",
-      "start": "2026-12-11T03:52:08Z",
-      "startSource": "observed",
-      "title": "〖 APEX 〗 眠い朝はフィジ練習〖 心白てと / ネオポルテ 〗",
-      "game": null,
-      "peakViewers": 426,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-11T03:52:08Z",
-      "lastSeenAt": "2026-12-11T03:52:08Z",
-      "samples": [
-        [
-          "2026-12-11T03:52:08Z",
-          426
-        ]
-      ]
-    }
-  },
+  "open": {},
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -13501,12 +13481,7 @@
       "game": null,
       "peakViewers": 358,
       "avgViewers": 358.0,
-      "samples": [
-        [
-          "2026-10-27T06:00:59Z",
-          358
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -13523,12 +13498,7 @@
       "game": null,
       "peakViewers": 67,
       "avgViewers": 67.0,
-      "samples": [
-        [
-          "2026-10-27T06:00:59Z",
-          67
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -13562,12 +13532,7 @@
       "game": null,
       "peakViewers": 28,
       "avgViewers": 28.0,
-      "samples": [
-        [
-          "2026-10-27T12:02:47Z",
-          28
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -13584,12 +13549,7 @@
       "game": null,
       "peakViewers": 14,
       "avgViewers": 14.0,
-      "samples": [
-        [
-          "2026-10-27T12:02:47Z",
-          14
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -13606,12 +13566,7 @@
       "game": null,
       "peakViewers": 94,
       "avgViewers": 94.0,
-      "samples": [
-        [
-          "2026-10-27T12:02:47Z",
-          94
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -13628,12 +13583,7 @@
       "game": null,
       "peakViewers": 22,
       "avgViewers": 22.0,
-      "samples": [
-        [
-          "2026-10-27T12:02:47Z",
-          22
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -13650,12 +13600,7 @@
       "game": null,
       "peakViewers": 6,
       "avgViewers": 6.0,
-      "samples": [
-        [
-          "2026-10-27T12:02:47Z",
-          6
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -13672,12 +13617,7 @@
       "game": null,
       "peakViewers": 7,
       "avgViewers": 7.0,
-      "samples": [
-        [
-          "2026-10-27T12:02:47Z",
-          7
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -20105,6 +20045,28 @@
         [
           "2026-12-10T10:38:45Z",
           164
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "Uyqv4CBFVbs",
+      "videoUrl": "https://www.youtube.com/watch?v=Uyqv4CBFVbs",
+      "start": "2026-12-11T03:52:08Z",
+      "end": "2026-12-11T20:30:23Z",
+      "minutes": 998.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "〖 APEX 〗 眠い朝はフィジ練習〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 426,
+      "avgViewers": 426.0,
+      "samples": [
+        [
+          "2026-12-11T03:52:08Z",
+          426
         ]
       ],
       "isTargetGame": false

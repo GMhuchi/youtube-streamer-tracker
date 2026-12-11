@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:52:08Z",
+  "updatedAt": "2026-12-11T20:30:23Z",
   "timezone": "Asia/Seoul (UTC+9)",
   "windows": {
     "today": "오늘 00:00부터",
@@ -16,30 +16,30 @@
   ],
   "totals": {
     "today": {
-      "totalMinutes": 4632.8,
+      "totalMinutes": 330.4,
       "gameMinutes": 0.0,
-      "totalHours": 77.21,
+      "totalHours": 5.51,
       "gameHours": 0.0,
-      "sessions": 7,
-      "avgViewers": 109.5,
+      "sessions": 1,
+      "avgViewers": 426.0,
       "peakViewers": 426
     },
     "week": {
-      "totalMinutes": 18737.3,
+      "totalMinutes": 19735.5,
       "gameMinutes": 0.0,
-      "totalHours": 312.29,
+      "totalHours": 328.93,
       "gameHours": 0.0,
       "sessions": 28,
-      "avgViewers": 137.7,
+      "avgViewers": 152.3,
       "peakViewers": 589
     },
     "month": {
-      "totalMinutes": 55326.3,
+      "totalMinutes": 56324.5,
       "gameMinutes": 0.0,
-      "totalHours": 922.1,
+      "totalHours": 938.74,
       "gameHours": 0.0,
       "sessions": 70,
-      "avgViewers": 140.7,
+      "avgViewers": 145.7,
       "peakViewers": 900
     }
   },
@@ -49,41 +49,63 @@
       "name": "心白てと",
       "registered": true,
       "channelUrl": "https://www.youtube.com/channel/UCEtUOMEAuAMz8dor89rt2RA",
-      "isLive": true,
-      "liveSince": "2026-12-11T03:52:08Z",
-      "liveTitle": "〖 APEX 〗 眠い朝はフィジ練習〖 心白てと / ネオポルテ 〗",
-      "lastEnd": "2026-12-11T03:52:08Z",
-      "lastTitle": "〖 #心白てと4周年〗 今年もありがとう⁺₊✦お知らせいっぱい〖 心白てと / ネオポルテ 〗",
+      "isLive": false,
+      "liveSince": null,
+      "liveTitle": null,
+      "lastEnd": "2026-12-11T20:30:23Z",
+      "lastTitle": "〖 APEX 〗 眠い朝はフィジ練習〖 心白てと / ネオポルテ 〗",
       "buckets": {
         "today": {
-          "totalMinutes": 772.1,
+          "totalMinutes": 330.4,
           "gameMinutes": 0.0,
-          "totalHours": 12.87,
+          "totalHours": 5.51,
           "gameHours": 0.0,
-          "sessions": 2,
-          "avgViewers": 271.0,
+          "sessions": 1,
+          "avgViewers": 426.0,
           "peakViewers": 426
         },
         "week": {
-          "totalMinutes": 3117.5,
+          "totalMinutes": 4115.7,
           "gameMinutes": 0.0,
-          "totalHours": 51.96,
+          "totalHours": 68.6,
           "gameHours": 0.0,
           "sessions": 5,
-          "avgViewers": 258.2,
+          "avgViewers": 298.9,
           "peakViewers": 426
         },
         "month": {
-          "totalMinutes": 8688.3,
+          "totalMinutes": 9686.5,
           "gameMinutes": 0.0,
-          "totalHours": 144.8,
+          "totalHours": 161.44,
           "gameHours": 0.0,
           "sessions": 11,
-          "avgViewers": 317.0,
+          "avgViewers": 328.5,
           "peakViewers": 623
         }
       },
       "recentSessions": [
+        {
+          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+          "name": "心白てと",
+          "videoId": "Uyqv4CBFVbs",
+          "videoUrl": "https://www.youtube.com/watch?v=Uyqv4CBFVbs",
+          "start": "2026-12-11T03:52:08Z",
+          "end": "2026-12-11T20:30:23Z",
+          "minutes": 998.3,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〖 APEX 〗 眠い朝はフィジ練習〖 心白てと / ネオポルテ 〗",
+          "game": null,
+          "peakViewers": 426,
+          "avgViewers": 426.0,
+          "samples": [
+            [
+              "2026-12-11T03:52:08Z",
+              426
+            ]
+          ],
+          "isTargetGame": false
+        },
         {
           "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
           "name": "心白てと",
@@ -142,12 +164,7 @@
           "game": null,
           "peakViewers": 292,
           "avgViewers": 292.0,
-          "samples": [
-            [
-              "2026-12-08T11:22:30Z",
-              292
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -217,35 +234,8 @@
           "avgViewers": 265.0,
           "samples": [],
           "isTargetGame": false
-        },
-        {
-          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-          "name": "心白てと",
-          "videoId": "jDm_BofQ3_0",
-          "videoUrl": "https://www.youtube.com/watch?v=jDm_BofQ3_0",
-          "start": "2026-12-02T10:52:50Z",
-          "end": "2026-12-03T13:07:47Z",
-          "minutes": 1575.0,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〖 APEX 〗 カタリスト╎壁╎難しいよね〖 心白てと / ネオポルテ 〗",
-          "game": null,
-          "peakViewers": 374,
-          "avgViewers": 374.0,
-          "samples": [],
-          "isTargetGame": false
         }
-      ],
-      "liveViewers": 426,
-      "livePeakViewers": 426,
-      "liveAvgViewers": 426.0,
-      "liveSamples": [
-        [
-          "2026-12-11T03:52:08Z",
-          426
-        ]
-      ],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=Uyqv4CBFVbs"
+      ]
     },
     {
       "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
@@ -645,13 +635,13 @@
       "lastTitle": "【#ストグラ】#ストグラSeason2　ラジオとライブとCDと　～Day44～【YUMENOS/那和ツムグ】",
       "buckets": {
         "today": {
-          "totalMinutes": 772.1,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 12.87,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 58.0,
-          "peakViewers": 58
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 1384.5,
@@ -1021,13 +1011,13 @@
       "lastTitle": "【 ゼルダの伝説 時のオカリナ 】初見！大人になって荒廃した世界を救えるのか【グラニット/ゆにれいど！】",
       "buckets": {
         "today": {
-          "totalMinutes": 772.1,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 12.87,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 18.0,
-          "peakViewers": 18
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 1703.7,
@@ -1214,13 +1204,13 @@
       "lastTitle": "【GTA６】俺の人生がめちゃくちゃすぎて面白すぎる新作🔥　【#恋沼ミヤ】",
       "buckets": {
         "today": {
-          "totalMinutes": 772.1,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 12.87,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 164.0,
-          "peakViewers": 164
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 1033.4,
@@ -1300,12 +1290,7 @@
           "game": null,
           "peakViewers": 14,
           "avgViewers": 14.0,
-          "samples": [
-            [
-              "2026-12-03T13:07:47Z",
-              14
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -1686,12 +1671,7 @@
           "game": null,
           "peakViewers": 33,
           "avgViewers": 33.0,
-          "samples": [
-            [
-              "2026-12-03T13:07:47Z",
-              33
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -1793,13 +1773,13 @@
       "lastTitle": "【league of legends】おいしいたのしい、これがlolさ。【瀬尾カザリ / ネオポルテ】",
       "buckets": {
         "today": {
-          "totalMinutes": 772.1,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 12.87,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 15.0,
-          "peakViewers": 15
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 1384.5,
@@ -1879,12 +1859,7 @@
           "game": null,
           "peakViewers": 23,
           "avgViewers": 23.0,
-          "samples": [
-            [
-              "2026-12-03T13:07:47Z",
-              23
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -2975,12 +2950,7 @@
           "game": null,
           "peakViewers": 68,
           "avgViewers": 68.0,
-          "samples": [
-            [
-              "2026-12-03T13:07:47Z",
-              68
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -3099,13 +3069,13 @@
       "lastTitle": "【 スト6 】新ActをGETしたのでランク回していくぞ！！！！【 すずみあ / 赤彩みあ 】",
       "buckets": {
         "today": {
-          "totalMinutes": 772.1,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 12.87,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 131.0,
-          "peakViewers": 131
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 1033.4,
@@ -3994,6 +3964,22 @@
     }
   ],
   "recentSessions": [
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "Uyqv4CBFVbs",
+      "videoUrl": "https://www.youtube.com/watch?v=Uyqv4CBFVbs",
+      "start": "2026-12-11T03:52:08Z",
+      "end": "2026-12-11T20:30:23Z",
+      "minutes": 998.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "〖 APEX 〗 眠い朝はフィジ練習〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 426,
+      "avgViewers": 426.0,
+      "isTargetGame": false
+    },
     {
       "channelId": "UCNGMMdEgYIUR6rC44v9aZ8w",
       "name": "瀬尾カザリ",
@@ -4936,22 +4922,6 @@
       "game": null,
       "peakViewers": 316,
       "avgViewers": 316.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
-      "name": "七乃羽すず",
-      "videoId": "AYm9pFmpO0k",
-      "videoUrl": "https://www.youtube.com/watch?v=AYm9pFmpO0k",
-      "start": "2026-12-01T12:10:04Z",
-      "end": "2026-12-02T10:52:50Z",
-      "minutes": 1362.8,
-      "startSource": "observed",
-      "endSource": "observed",
-      "title": "【Amazonブラックフライデー】便利ガジェットの掘り出し物をみんなで探す！愛用品も紹介【#七乃羽すず┆すずみあ】",
-      "game": null,
-      "peakViewers": 81,
-      "avgViewers": 81.0,
       "isTargetGame": false
     }
   ]
