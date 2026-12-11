@@ -2,117 +2,22 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UCNGMMdEgYIUR6rC44v9aZ8w": {
-      "channelId": "UCNGMMdEgYIUR6rC44v9aZ8w",
-      "name": "瀬尾カザリ",
-      "videoId": "SnPMVx6ii4Q",
-      "start": "2026-12-10T10:38:45Z",
-      "startSource": "observed",
-      "title": "【league of legends】おいしいたのしい、これがlolさ。【瀬尾カザリ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 15,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-10T10:38:45Z",
-      "lastSeenAt": "2026-12-10T10:38:45Z",
-      "samples": [
-        [
-          "2026-12-10T10:38:45Z",
-          15
-        ]
-      ]
-    },
     "UCEtUOMEAuAMz8dor89rt2RA": {
       "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
       "name": "心白てと",
-      "videoId": "99PCIAVaBYI",
-      "start": "2026-12-10T10:38:45Z",
+      "videoId": "Uyqv4CBFVbs",
+      "start": "2026-12-11T03:52:08Z",
       "startSource": "observed",
-      "title": "〖 #心白てと4周年〗 今年もありがとう⁺₊✦お知らせいっぱい〖 心白てと / ネオポルテ 〗",
+      "title": "〖 APEX 〗 眠い朝はフィジ練習〖 心白てと / ネオポルテ 〗",
       "game": null,
-      "peakViewers": 271,
+      "peakViewers": 426,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-10T10:38:45Z",
-      "lastSeenAt": "2026-12-10T10:38:45Z",
+      "firstSeenAt": "2026-12-11T03:52:08Z",
+      "lastSeenAt": "2026-12-11T03:52:08Z",
       "samples": [
         [
-          "2026-12-10T10:38:45Z",
-          271
-        ]
-      ]
-    },
-    "UC1_HUmjQShLtT_MuZjry3hQ": {
-      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-      "name": "グラニット",
-      "videoId": "vGZezLs_4MA",
-      "start": "2026-12-10T10:38:45Z",
-      "startSource": "observed",
-      "title": "【 ゼルダの伝説 時のオカリナ 】初見！大人になって荒廃した世界を救えるのか【グラニット/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 18,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-10T10:38:45Z",
-      "lastSeenAt": "2026-12-10T10:38:45Z",
-      "samples": [
-        [
-          "2026-12-10T10:38:45Z",
-          18
-        ]
-      ]
-    },
-    "UCeTb2MQrm8UBChlecw7pQOA": {
-      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
-      "name": "赤彩みあ",
-      "videoId": "F7GnTCYoONQ",
-      "start": "2026-12-10T10:38:45Z",
-      "startSource": "observed",
-      "title": "【 スト6 】新ActをGETしたのでランク回していくぞ！！！！【 すずみあ / 赤彩みあ 】",
-      "game": null,
-      "peakViewers": 131,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-10T10:38:45Z",
-      "lastSeenAt": "2026-12-10T10:38:45Z",
-      "samples": [
-        [
-          "2026-12-10T10:38:45Z",
-          131
-        ]
-      ]
-    },
-    "UCRY2TC7xV6N_q9Fsx4Mp2Pw": {
-      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
-      "name": "那和ツムグ",
-      "videoId": "-DqHhB6amt4",
-      "start": "2026-12-10T10:38:45Z",
-      "startSource": "observed",
-      "title": "【#ストグラ】#ストグラSeason2　ラジオとライブとCDと　～Day44～【YUMENOS/那和ツムグ】",
-      "game": null,
-      "peakViewers": 58,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-10T10:38:45Z",
-      "lastSeenAt": "2026-12-10T10:38:45Z",
-      "samples": [
-        [
-          "2026-12-10T10:38:45Z",
-          58
-        ]
-      ]
-    },
-    "UCXUu1nCtDMAbasD0wAK1cdw": {
-      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-      "name": "恋沼ミヤ",
-      "videoId": "J483lahF_w8",
-      "start": "2026-12-10T10:38:45Z",
-      "startSource": "observed",
-      "title": "【GTA６】俺の人生がめちゃくちゃすぎて面白すぎる新作🔥　【#恋沼ミヤ】",
-      "game": null,
-      "peakViewers": 164,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-10T10:38:45Z",
-      "lastSeenAt": "2026-12-10T10:38:45Z",
-      "samples": [
-        [
-          "2026-12-10T10:38:45Z",
-          164
+          "2026-12-11T03:52:08Z",
+          426
         ]
       ]
     }
@@ -13494,12 +13399,7 @@
       "game": null,
       "peakViewers": 39,
       "avgViewers": 39.0,
-      "samples": [
-        [
-          "2026-10-26T11:14:19Z",
-          39
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -13516,12 +13416,7 @@
       "game": null,
       "peakViewers": 10,
       "avgViewers": 10.0,
-      "samples": [
-        [
-          "2026-10-26T11:14:19Z",
-          10
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -13538,16 +13433,7 @@
       "game": null,
       "peakViewers": 124,
       "avgViewers": 116.0,
-      "samples": [
-        [
-          "2026-10-26T11:14:19Z",
-          108
-        ],
-        [
-          "2026-10-26T17:26:19Z",
-          124
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -13564,16 +13450,7 @@
       "game": null,
       "peakViewers": 30,
       "avgViewers": 28.0,
-      "samples": [
-        [
-          "2026-10-26T11:14:19Z",
-          30
-        ],
-        [
-          "2026-10-26T17:26:19Z",
-          26
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -13590,12 +13467,7 @@
       "game": null,
       "peakViewers": 36,
       "avgViewers": 36.0,
-      "samples": [
-        [
-          "2026-10-26T17:26:19Z",
-          36
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -13612,12 +13484,7 @@
       "game": null,
       "peakViewers": 13,
       "avgViewers": 13.0,
-      "samples": [
-        [
-          "2026-10-26T17:26:19Z",
-          13
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -20106,6 +19973,138 @@
         [
           "2026-12-09T22:22:18Z",
           42
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCNGMMdEgYIUR6rC44v9aZ8w",
+      "name": "瀬尾カザリ",
+      "videoId": "SnPMVx6ii4Q",
+      "videoUrl": "https://www.youtube.com/watch?v=SnPMVx6ii4Q",
+      "start": "2026-12-10T10:38:45Z",
+      "end": "2026-12-11T03:52:08Z",
+      "minutes": 1033.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【league of legends】おいしいたのしい、これがlolさ。【瀬尾カザリ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 15,
+      "avgViewers": 15.0,
+      "samples": [
+        [
+          "2026-12-10T10:38:45Z",
+          15
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "99PCIAVaBYI",
+      "videoUrl": "https://www.youtube.com/watch?v=99PCIAVaBYI",
+      "start": "2026-12-10T10:38:45Z",
+      "end": "2026-12-11T03:52:08Z",
+      "minutes": 1033.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "〖 #心白てと4周年〗 今年もありがとう⁺₊✦お知らせいっぱい〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 271,
+      "avgViewers": 271.0,
+      "samples": [
+        [
+          "2026-12-10T10:38:45Z",
+          271
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "vGZezLs_4MA",
+      "videoUrl": "https://www.youtube.com/watch?v=vGZezLs_4MA",
+      "start": "2026-12-10T10:38:45Z",
+      "end": "2026-12-11T03:52:08Z",
+      "minutes": 1033.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 ゼルダの伝説 時のオカリナ 】初見！大人になって荒廃した世界を救えるのか【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 18,
+      "avgViewers": 18.0,
+      "samples": [
+        [
+          "2026-12-10T10:38:45Z",
+          18
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
+      "name": "赤彩みあ",
+      "videoId": "F7GnTCYoONQ",
+      "videoUrl": "https://www.youtube.com/watch?v=F7GnTCYoONQ",
+      "start": "2026-12-10T10:38:45Z",
+      "end": "2026-12-11T03:52:08Z",
+      "minutes": 1033.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 スト6 】新ActをGETしたのでランク回していくぞ！！！！【 すずみあ / 赤彩みあ 】",
+      "game": null,
+      "peakViewers": 131,
+      "avgViewers": 131.0,
+      "samples": [
+        [
+          "2026-12-10T10:38:45Z",
+          131
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
+      "name": "那和ツムグ",
+      "videoId": "-DqHhB6amt4",
+      "videoUrl": "https://www.youtube.com/watch?v=-DqHhB6amt4",
+      "start": "2026-12-10T10:38:45Z",
+      "end": "2026-12-11T03:52:08Z",
+      "minutes": 1033.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#ストグラ】#ストグラSeason2　ラジオとライブとCDと　～Day44～【YUMENOS/那和ツムグ】",
+      "game": null,
+      "peakViewers": 58,
+      "avgViewers": 58.0,
+      "samples": [
+        [
+          "2026-12-10T10:38:45Z",
+          58
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+      "name": "恋沼ミヤ",
+      "videoId": "J483lahF_w8",
+      "videoUrl": "https://www.youtube.com/watch?v=J483lahF_w8",
+      "start": "2026-12-10T10:38:45Z",
+      "end": "2026-12-11T03:52:08Z",
+      "minutes": 1033.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【GTA６】俺の人生がめちゃくちゃすぎて面白すぎる新作🔥　【#恋沼ミヤ】",
+      "game": null,
+      "peakViewers": 164,
+      "avgViewers": 164.0,
+      "samples": [
+        [
+          "2026-12-10T10:38:45Z",
+          164
         ]
       ],
       "isTargetGame": false
