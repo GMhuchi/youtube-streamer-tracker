@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:30:23Z",
+  "updatedAt": "2026-12-12T10:43:46Z",
   "timezone": "Asia/Seoul (UTC+9)",
   "windows": {
     "today": "오늘 00:00부터",
@@ -20,7 +20,7 @@
       "gameMinutes": 0.0,
       "totalHours": 5.51,
       "gameHours": 0.0,
-      "sessions": 1,
+      "sessions": 4,
       "avgViewers": 426.0,
       "peakViewers": 426
     },
@@ -29,21 +29,610 @@
       "gameMinutes": 0.0,
       "totalHours": 328.93,
       "gameHours": 0.0,
-      "sessions": 28,
+      "sessions": 31,
       "avgViewers": 152.3,
       "peakViewers": 589
     },
     "month": {
-      "totalMinutes": 56324.5,
+      "totalMinutes": 56324.6,
       "gameMinutes": 0.0,
       "totalHours": 938.74,
       "gameHours": 0.0,
-      "sessions": 70,
+      "sessions": 73,
       "avgViewers": 145.7,
       "peakViewers": 900
     }
   },
   "channels": [
+    {
+      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+      "name": "恋沼ミヤ",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UCXUu1nCtDMAbasD0wAK1cdw",
+      "isLive": true,
+      "liveSince": "2026-12-12T10:43:46Z",
+      "liveTitle": "【#PR】何も知らない初心者が初めて「VRChatの世界」へ飛び込むぞ🔥ﾜｸﾜｸっ！！　 #恋沼ミヤ",
+      "lastEnd": "2026-12-11T03:52:08Z",
+      "lastTitle": "【GTA６】俺の人生がめちゃくちゃすぎて面白すぎる新作🔥　【#恋沼ミヤ】",
+      "buckets": {
+        "today": {
+          "totalMinutes": 0.0,
+          "gameMinutes": 0.0,
+          "totalHours": 0.0,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 28.0,
+          "peakViewers": 28
+        },
+        "week": {
+          "totalMinutes": 1033.4,
+          "gameMinutes": 0.0,
+          "totalHours": 17.22,
+          "gameHours": 0.0,
+          "sessions": 2,
+          "avgViewers": 164.0,
+          "peakViewers": 164
+        },
+        "month": {
+          "totalMinutes": 2919.3,
+          "gameMinutes": 0.0,
+          "totalHours": 48.66,
+          "gameHours": 0.0,
+          "sessions": 5,
+          "avgViewers": 90.1,
+          "peakViewers": 164
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+          "name": "恋沼ミヤ",
+          "videoId": "J483lahF_w8",
+          "videoUrl": "https://www.youtube.com/watch?v=J483lahF_w8",
+          "start": "2026-12-10T10:38:45Z",
+          "end": "2026-12-11T03:52:08Z",
+          "minutes": 1033.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【GTA６】俺の人生がめちゃくちゃすぎて面白すぎる新作🔥　【#恋沼ミヤ】",
+          "game": null,
+          "peakViewers": 164,
+          "avgViewers": 164.0,
+          "samples": [
+            [
+              "2026-12-10T10:38:45Z",
+              164
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+          "name": "恋沼ミヤ",
+          "videoId": "U334aF9p5II",
+          "videoUrl": "https://www.youtube.com/watch?v=U334aF9p5II",
+          "start": "2026-12-06T03:19:30Z",
+          "end": "2026-12-06T07:03:03Z",
+          "minutes": 223.6,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "【雑談】初めてグラコロ初めて食べる🍔絶対おいしいぞこれ　 #恋沼ミヤ",
+          "game": null,
+          "peakViewers": 53,
+          "avgViewers": 53.0,
+          "samples": [
+            [
+              "2026-12-06T03:28:52Z",
+              53
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+          "name": "恋沼ミヤ",
+          "videoId": "RW0mpBxIHts",
+          "videoUrl": "https://www.youtube.com/watch?v=RW0mpBxIHts",
+          "start": "2026-12-03T13:07:47Z",
+          "end": "2026-12-04T08:17:21Z",
+          "minutes": 1149.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【空の軌跡 the 2nd】#１０　完全初見　あっとゆうまに３章へ突入🔥　　#恋沼ミヤ",
+          "game": null,
+          "peakViewers": 14,
+          "avgViewers": 14.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+          "name": "恋沼ミヤ",
+          "videoId": "fPoE9olnPjs",
+          "videoUrl": "https://www.youtube.com/watch?v=fPoE9olnPjs",
+          "start": "2026-11-30T10:23:03Z",
+          "end": "2026-11-30T23:32:50Z",
+          "minutes": 789.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【GTA６】新作でたのでやってみたいと思います…🔥　【#恋沼ミヤ】",
+          "game": null,
+          "peakViewers": 128,
+          "avgViewers": 128.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+          "name": "恋沼ミヤ",
+          "videoId": "FS2_adEwZvk",
+          "videoUrl": "https://www.youtube.com/watch?v=FS2_adEwZvk",
+          "start": "2026-11-28T14:01:08Z",
+          "end": "2026-11-28T21:41:31Z",
+          "minutes": 460.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 Minecraftハードコア 】恋沼ミヤ視点🖤🍷🤍マイクラわからんけどミヤめろなら大丈夫だろ🔥【 #ミヤめろ / 恋沼ミヤ】",
+          "game": null,
+          "peakViewers": 35,
+          "avgViewers": 35.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+          "name": "恋沼ミヤ",
+          "videoId": "V3i1hjE1Pww",
+          "videoUrl": "https://www.youtube.com/watch?v=V3i1hjE1Pww",
+          "start": "2026-11-27T15:27:15Z",
+          "end": "2026-11-27T23:39:26Z",
+          "minutes": 492.2,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【歌枠/Singing】冬の歌⛄歌ってもいい季節…　【 #恋沼ミヤ】",
+          "game": null,
+          "peakViewers": 52,
+          "avgViewers": 52.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+          "name": "恋沼ミヤ",
+          "videoId": "7RD8ifz3GKw",
+          "videoUrl": "https://www.youtube.com/watch?v=7RD8ifz3GKw",
+          "start": "2026-11-26T14:56:51Z",
+          "end": "2026-11-26T23:36:56Z",
+          "minutes": 520.1,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【浮気した夫に全部吐かせる】は？なんで浮気した？　 #恋沼ミヤ",
+          "game": null,
+          "peakViewers": 28,
+          "avgViewers": 28.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+          "name": "恋沼ミヤ",
+          "videoId": "JMgEdQsTmqo",
+          "videoUrl": "https://www.youtube.com/watch?v=JMgEdQsTmqo",
+          "start": "2026-11-25T14:06:20Z",
+          "end": "2026-11-25T23:03:33Z",
+          "minutes": 537.2,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【空の軌跡 the 2nd】#８　完全初見　2章へ突入🔥メインストーリー進めるぞ！　　#恋沼ミヤ",
+          "game": null,
+          "peakViewers": 24,
+          "avgViewers": 24.0,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ],
+      "liveViewers": 28,
+      "livePeakViewers": 28,
+      "liveAvgViewers": 28.0,
+      "liveSamples": [
+        [
+          "2026-12-12T10:43:46Z",
+          28
+        ]
+      ],
+      "liveVideoUrl": "https://www.youtube.com/watch?v=onqUtomz83w"
+    },
+    {
+      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+      "name": "maŸUko",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UCE0ETB-j-qiXQiKPIG-0tCA",
+      "isLive": true,
+      "liveSince": "2026-12-12T10:43:46Z",
+      "liveTitle": "🟣12/12【 #GTA5  】＃2 情報屋もしつつの悪の道 #LosGatorCity【 maŸUko / #Vtuber 】",
+      "lastEnd": "2026-12-08T22:32:51Z",
+      "lastTitle": "🟣12/8【 #Karnoeffel 】検索可能クイズってものに挑むぞ!! w/バーチャルグソクムシ🔍【 maŸUko / #Vtuber 】",
+      "buckets": {
+        "today": {
+          "totalMinutes": 0.0,
+          "gameMinutes": 0.0,
+          "totalHours": 0.0,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 5.0,
+          "peakViewers": 5
+        },
+        "week": {
+          "totalMinutes": 670.4,
+          "gameMinutes": 0.0,
+          "totalHours": 11.17,
+          "gameHours": 0.0,
+          "sessions": 2,
+          "avgViewers": 12.0,
+          "peakViewers": 12
+        },
+        "month": {
+          "totalMinutes": 2843.9,
+          "gameMinutes": 0.0,
+          "totalHours": 47.4,
+          "gameHours": 0.0,
+          "sessions": 5,
+          "avgViewers": 9.1,
+          "peakViewers": 12
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+          "name": "maŸUko",
+          "videoId": "h-YmP_2U_u0",
+          "videoUrl": "https://www.youtube.com/watch?v=h-YmP_2U_u0",
+          "start": "2026-12-08T11:22:30Z",
+          "end": "2026-12-08T22:32:51Z",
+          "minutes": 670.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "🟣12/8【 #Karnoeffel 】検索可能クイズってものに挑むぞ!! w/バーチャルグソクムシ🔍【 maŸUko / #Vtuber 】",
+          "game": null,
+          "peakViewers": 12,
+          "avgViewers": 12.0,
+          "samples": [
+            [
+              "2026-12-08T11:22:30Z",
+              12
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+          "name": "maŸUko",
+          "videoId": "dTUTcYLnDqU",
+          "videoUrl": "https://www.youtube.com/watch?v=dTUTcYLnDqU",
+          "start": "2026-12-05T15:51:52Z",
+          "end": "2026-12-05T22:36:53Z",
+          "minutes": 405.0,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "🟣12/5【 #マーダーミステリー 】この恋文は届かない。　橙堂律希役：maŸUko視点",
+          "game": null,
+          "peakViewers": 11,
+          "avgViewers": 11.0,
+          "samples": [
+            [
+              "2026-12-05T15:51:52Z",
+              11
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+          "name": "maŸUko",
+          "videoId": "hysTGMTipt8",
+          "videoUrl": "https://www.youtube.com/watch?v=hysTGMTipt8",
+          "start": "2026-12-04T17:08:27Z",
+          "end": "2026-12-04T23:54:12Z",
+          "minutes": 405.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "🟣12/4【 #GTA5  】＃23.5 館から帰還のおそばーーん！！！ #リライフ【 maŸUko / #Vtuber 】",
+          "game": null,
+          "peakViewers": 3,
+          "avgViewers": 3.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+          "name": "maŸUko",
+          "videoId": "4g56uFeGoMM",
+          "videoUrl": "https://www.youtube.com/watch?v=4g56uFeGoMM",
+          "start": "2026-12-01T12:10:04Z",
+          "end": "2026-12-02T10:52:50Z",
+          "minutes": 1362.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "🟣12/1【 #GTA5  】＃22 え？12月もう始まるんですか？？ #リライフ【 maŸUko / #Vtuber 】",
+          "game": null,
+          "peakViewers": 9,
+          "avgViewers": 9.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+          "name": "maŸUko",
+          "videoId": "S4yGoJC-g_s",
+          "videoUrl": "https://www.youtube.com/watch?v=S4yGoJC-g_s",
+          "start": "2026-11-29T11:03:41Z",
+          "end": "2026-11-29T19:11:26Z",
+          "minutes": 487.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "🟣11/29【 #GTA5  】＃20 肉の日 #リライフ【 maŸUko / #Vtuber 】",
+          "game": null,
+          "peakViewers": 9,
+          "avgViewers": 9.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+          "name": "maŸUko",
+          "videoId": "gdTe_ZXsjJM",
+          "videoUrl": "https://www.youtube.com/watch?v=gdTe_ZXsjJM",
+          "start": "2026-11-28T14:01:08Z",
+          "end": "2026-11-28T21:41:31Z",
+          "minutes": 460.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "🟣11/28【 #GTA5  】＃19 本当に今日はゆるく起きる #リライフ【 maŸUko / #Vtuber 】",
+          "game": null,
+          "peakViewers": 7,
+          "avgViewers": 7.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+          "name": "maŸUko",
+          "videoId": "sCkttg7cWJ4",
+          "videoUrl": "https://www.youtube.com/watch?v=sCkttg7cWJ4",
+          "start": "2026-11-24T10:49:19Z",
+          "end": "2026-11-24T20:53:52Z",
+          "minutes": 604.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "🟣11/24【 #GTA5  】＃18 しばらく早番の民になる #リライフ【 maŸUko / #Vtuber 】",
+          "game": null,
+          "peakViewers": 12,
+          "avgViewers": 12.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+          "name": "maŸUko",
+          "videoId": "5JNhQo-kCcs",
+          "videoUrl": "https://www.youtube.com/watch?v=5JNhQo-kCcs",
+          "start": "2026-11-21T16:59:08Z",
+          "end": "2026-11-21T22:07:39Z",
+          "minutes": 308.5,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "🟣11/21【 #GTA5  】＃17 ひっそり起きる #リライフ【 maŸUko / #Vtuber 】",
+          "game": null,
+          "peakViewers": 3,
+          "avgViewers": 3.0,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ],
+      "liveViewers": 5,
+      "livePeakViewers": 5,
+      "liveAvgViewers": 5.0,
+      "liveSamples": [
+        [
+          "2026-12-12T10:43:46Z",
+          5
+        ]
+      ],
+      "liveVideoUrl": "https://www.youtube.com/watch?v=efjwjqpQiPA"
+    },
+    {
+      "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
+      "name": "甘成じゅい",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UC3Wxd3RwdF-3gwt-Bud0oEQ",
+      "isLive": true,
+      "liveSince": "2026-12-12T10:43:46Z",
+      "liveTitle": "〚 DBD〛初心者すぎるが発電機爆破はもう卒業したと思うんですよね！！〚 甘成じゅい/ゆにれいど！ 〛〚 Dead by Daylight〛",
+      "lastEnd": "2026-12-05T15:51:52Z",
+      "lastTitle": "〚 ゼルダの伝説 時のオカリナ〛コキリの村をでてオカリナを掲げていきてゆく#2〚 甘成じゅい/ゆにれいど！ 〛",
+      "buckets": {
+        "today": {
+          "totalMinutes": 0.0,
+          "gameMinutes": 0.0,
+          "totalHours": 0.0,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 51.0,
+          "peakViewers": 51
+        },
+        "week": {
+          "totalMinutes": 0.0,
+          "gameMinutes": 0.0,
+          "totalHours": 0.0,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 51.0,
+          "peakViewers": 51
+        },
+        "month": {
+          "totalMinutes": 2446.2,
+          "gameMinutes": 0.0,
+          "totalHours": 40.77,
+          "gameHours": 0.0,
+          "sessions": 4,
+          "avgViewers": 41.5,
+          "peakViewers": 51
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
+          "name": "甘成じゅい",
+          "videoId": "T0wCt8cqJJE",
+          "videoUrl": "https://www.youtube.com/watch?v=T0wCt8cqJJE",
+          "start": "2026-12-05T06:21:18Z",
+          "end": "2026-12-05T15:51:52Z",
+          "minutes": 570.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〚 ゼルダの伝説 時のオカリナ〛コキリの村をでてオカリナを掲げていきてゆく#2〚 甘成じゅい/ゆにれいど！ 〛",
+          "game": null,
+          "peakViewers": 34,
+          "avgViewers": 34.0,
+          "samples": [
+            [
+              "2026-12-05T06:21:18Z",
+              34
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
+          "name": "甘成じゅい",
+          "videoId": "inKI0XojwWQ",
+          "videoUrl": "https://www.youtube.com/watch?v=inKI0XojwWQ",
+          "start": "2026-12-01T12:10:04Z",
+          "end": "2026-12-02T10:52:50Z",
+          "minutes": 1362.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〚Japanese Ramen Simulator 〛無事開店できるよね？！三ツ星の激うまの予定です！w/群青ロマン、卯埜らび〚 甘成じゅい/ゆにれいど！ 〛",
+          "game": null,
+          "peakViewers": 44,
+          "avgViewers": 44.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
+          "name": "甘成じゅい",
+          "videoId": "zrLd-o0LShY",
+          "videoUrl": "https://www.youtube.com/watch?v=zrLd-o0LShY",
+          "start": "2026-11-30T10:23:03Z",
+          "end": "2026-11-30T23:32:50Z",
+          "minutes": 789.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〚 2周年記念配信〛まだ新人ですよねぇ？2年祝して皆でお祝うぞって！！ﾔｰ!!〚 甘成じゅい/ゆにれいど！ 〛",
+          "game": null,
+          "peakViewers": 43,
+          "avgViewers": 43.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
+          "name": "甘成じゅい",
+          "videoId": "q1vdvmeH9Hc",
+          "videoUrl": "https://www.youtube.com/watch?v=q1vdvmeH9Hc",
+          "start": "2026-11-24T10:49:19Z",
+          "end": "2026-11-24T20:53:52Z",
+          "minutes": 604.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〚 DBD〛完全初見だがしかし、教えて！群ロマせんせーー！！ｗ/群青ロマン〚 甘成じゅい/ゆにれいど！ 〛〚 Dead by Daylight〛",
+          "game": null,
+          "peakViewers": 60,
+          "avgViewers": 60.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
+          "name": "甘成じゅい",
+          "videoId": "15KCyolI73w",
+          "videoUrl": "https://www.youtube.com/watch?v=15KCyolI73w",
+          "start": "2026-11-19T17:05:53Z",
+          "end": "2026-11-19T23:33:10Z",
+          "minutes": 387.3,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〚Probably Stolen 〛皆沼ると噂の高評価ゲーム！深夜にチルく世界を回していく〚 甘成じゅい/ゆにれいど！ 〛",
+          "game": null,
+          "peakViewers": 51,
+          "avgViewers": 51.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
+          "name": "甘成じゅい",
+          "videoId": "5ABHqJDoTF8",
+          "videoUrl": "https://www.youtube.com/watch?v=5ABHqJDoTF8",
+          "start": "2026-11-17T10:41:39Z",
+          "end": "2026-11-17T19:26:12Z",
+          "minutes": 524.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〚Probably Stolen 〛皆沼ると噂の高評価ゲーム！裏社会で何が欲しいってんだい！売るよ！！〚 甘成じゅい/ゆにれいど！ 〛",
+          "game": null,
+          "peakViewers": 55,
+          "avgViewers": 55.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
+          "name": "甘成じゅい",
+          "videoId": "BbCbPX4WZ88",
+          "videoUrl": "https://www.youtube.com/watch?v=BbCbPX4WZ88",
+          "start": "2026-11-15T16:56:39Z",
+          "end": "2026-11-15T21:32:31Z",
+          "minutes": 275.9,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〚BOMBANANA!  〛仲良い３人ならぶちぎれることもなく爆弾解除できますよね？？w/群青ロマン、卯埜らび〚 甘成じゅい/ゆにれいど！ 〛",
+          "game": null,
+          "peakViewers": 40,
+          "avgViewers": 40.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
+          "name": "甘成じゅい",
+          "videoId": "XT_pJaRGG9Q",
+          "videoUrl": "https://www.youtube.com/watch?v=XT_pJaRGG9Q",
+          "start": "2026-11-01T22:28:14Z",
+          "end": "2026-11-02T01:44:50Z",
+          "minutes": 196.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〚朝活 〛数億年ぶりの朝活！昨日は皆あったかくて楽しかったねｲｪ 〚甘成じゅい/ゆにれいど！ 〛",
+          "game": null,
+          "peakViewers": 34,
+          "avgViewers": 34.0,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ],
+      "liveViewers": 51,
+      "livePeakViewers": 51,
+      "liveAvgViewers": 51.0,
+      "liveSamples": [
+        [
+          "2026-12-12T10:43:46Z",
+          51
+        ]
+      ],
+      "liveVideoUrl": "https://www.youtube.com/watch?v=V69dN1iZxa4"
+    },
     {
       "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
       "name": "心白てと",
@@ -1193,387 +1782,6 @@
       ]
     },
     {
-      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-      "name": "恋沼ミヤ",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UCXUu1nCtDMAbasD0wAK1cdw",
-      "isLive": false,
-      "liveSince": null,
-      "liveTitle": null,
-      "lastEnd": "2026-12-11T03:52:08Z",
-      "lastTitle": "【GTA６】俺の人生がめちゃくちゃすぎて面白すぎる新作🔥　【#恋沼ミヤ】",
-      "buckets": {
-        "today": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 0,
-          "avgViewers": null,
-          "peakViewers": null
-        },
-        "week": {
-          "totalMinutes": 1033.4,
-          "gameMinutes": 0.0,
-          "totalHours": 17.22,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 164.0,
-          "peakViewers": 164
-        },
-        "month": {
-          "totalMinutes": 2919.3,
-          "gameMinutes": 0.0,
-          "totalHours": 48.66,
-          "gameHours": 0.0,
-          "sessions": 4,
-          "avgViewers": 90.1,
-          "peakViewers": 164
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-          "name": "恋沼ミヤ",
-          "videoId": "J483lahF_w8",
-          "videoUrl": "https://www.youtube.com/watch?v=J483lahF_w8",
-          "start": "2026-12-10T10:38:45Z",
-          "end": "2026-12-11T03:52:08Z",
-          "minutes": 1033.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【GTA６】俺の人生がめちゃくちゃすぎて面白すぎる新作🔥　【#恋沼ミヤ】",
-          "game": null,
-          "peakViewers": 164,
-          "avgViewers": 164.0,
-          "samples": [
-            [
-              "2026-12-10T10:38:45Z",
-              164
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-          "name": "恋沼ミヤ",
-          "videoId": "U334aF9p5II",
-          "videoUrl": "https://www.youtube.com/watch?v=U334aF9p5II",
-          "start": "2026-12-06T03:19:30Z",
-          "end": "2026-12-06T07:03:03Z",
-          "minutes": 223.6,
-          "startSource": "youtube",
-          "endSource": "youtube",
-          "title": "【雑談】初めてグラコロ初めて食べる🍔絶対おいしいぞこれ　 #恋沼ミヤ",
-          "game": null,
-          "peakViewers": 53,
-          "avgViewers": 53.0,
-          "samples": [
-            [
-              "2026-12-06T03:28:52Z",
-              53
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-          "name": "恋沼ミヤ",
-          "videoId": "RW0mpBxIHts",
-          "videoUrl": "https://www.youtube.com/watch?v=RW0mpBxIHts",
-          "start": "2026-12-03T13:07:47Z",
-          "end": "2026-12-04T08:17:21Z",
-          "minutes": 1149.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【空の軌跡 the 2nd】#１０　完全初見　あっとゆうまに３章へ突入🔥　　#恋沼ミヤ",
-          "game": null,
-          "peakViewers": 14,
-          "avgViewers": 14.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-          "name": "恋沼ミヤ",
-          "videoId": "fPoE9olnPjs",
-          "videoUrl": "https://www.youtube.com/watch?v=fPoE9olnPjs",
-          "start": "2026-11-30T10:23:03Z",
-          "end": "2026-11-30T23:32:50Z",
-          "minutes": 789.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【GTA６】新作でたのでやってみたいと思います…🔥　【#恋沼ミヤ】",
-          "game": null,
-          "peakViewers": 128,
-          "avgViewers": 128.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-          "name": "恋沼ミヤ",
-          "videoId": "FS2_adEwZvk",
-          "videoUrl": "https://www.youtube.com/watch?v=FS2_adEwZvk",
-          "start": "2026-11-28T14:01:08Z",
-          "end": "2026-11-28T21:41:31Z",
-          "minutes": 460.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 Minecraftハードコア 】恋沼ミヤ視点🖤🍷🤍マイクラわからんけどミヤめろなら大丈夫だろ🔥【 #ミヤめろ / 恋沼ミヤ】",
-          "game": null,
-          "peakViewers": 35,
-          "avgViewers": 35.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-          "name": "恋沼ミヤ",
-          "videoId": "V3i1hjE1Pww",
-          "videoUrl": "https://www.youtube.com/watch?v=V3i1hjE1Pww",
-          "start": "2026-11-27T15:27:15Z",
-          "end": "2026-11-27T23:39:26Z",
-          "minutes": 492.2,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【歌枠/Singing】冬の歌⛄歌ってもいい季節…　【 #恋沼ミヤ】",
-          "game": null,
-          "peakViewers": 52,
-          "avgViewers": 52.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-          "name": "恋沼ミヤ",
-          "videoId": "7RD8ifz3GKw",
-          "videoUrl": "https://www.youtube.com/watch?v=7RD8ifz3GKw",
-          "start": "2026-11-26T14:56:51Z",
-          "end": "2026-11-26T23:36:56Z",
-          "minutes": 520.1,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【浮気した夫に全部吐かせる】は？なんで浮気した？　 #恋沼ミヤ",
-          "game": null,
-          "peakViewers": 28,
-          "avgViewers": 28.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-          "name": "恋沼ミヤ",
-          "videoId": "JMgEdQsTmqo",
-          "videoUrl": "https://www.youtube.com/watch?v=JMgEdQsTmqo",
-          "start": "2026-11-25T14:06:20Z",
-          "end": "2026-11-25T23:03:33Z",
-          "minutes": 537.2,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【空の軌跡 the 2nd】#８　完全初見　2章へ突入🔥メインストーリー進めるぞ！　　#恋沼ミヤ",
-          "game": null,
-          "peakViewers": 24,
-          "avgViewers": 24.0,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ]
-    },
-    {
-      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-      "name": "maŸUko",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UCE0ETB-j-qiXQiKPIG-0tCA",
-      "isLive": false,
-      "liveSince": null,
-      "liveTitle": null,
-      "lastEnd": "2026-12-08T22:32:51Z",
-      "lastTitle": "🟣12/8【 #Karnoeffel 】検索可能クイズってものに挑むぞ!! w/バーチャルグソクムシ🔍【 maŸUko / #Vtuber 】",
-      "buckets": {
-        "today": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 0,
-          "avgViewers": null,
-          "peakViewers": null
-        },
-        "week": {
-          "totalMinutes": 670.4,
-          "gameMinutes": 0.0,
-          "totalHours": 11.17,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 12.0,
-          "peakViewers": 12
-        },
-        "month": {
-          "totalMinutes": 2843.9,
-          "gameMinutes": 0.0,
-          "totalHours": 47.4,
-          "gameHours": 0.0,
-          "sessions": 4,
-          "avgViewers": 9.1,
-          "peakViewers": 12
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-          "name": "maŸUko",
-          "videoId": "h-YmP_2U_u0",
-          "videoUrl": "https://www.youtube.com/watch?v=h-YmP_2U_u0",
-          "start": "2026-12-08T11:22:30Z",
-          "end": "2026-12-08T22:32:51Z",
-          "minutes": 670.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "🟣12/8【 #Karnoeffel 】検索可能クイズってものに挑むぞ!! w/バーチャルグソクムシ🔍【 maŸUko / #Vtuber 】",
-          "game": null,
-          "peakViewers": 12,
-          "avgViewers": 12.0,
-          "samples": [
-            [
-              "2026-12-08T11:22:30Z",
-              12
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-          "name": "maŸUko",
-          "videoId": "dTUTcYLnDqU",
-          "videoUrl": "https://www.youtube.com/watch?v=dTUTcYLnDqU",
-          "start": "2026-12-05T15:51:52Z",
-          "end": "2026-12-05T22:36:53Z",
-          "minutes": 405.0,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "🟣12/5【 #マーダーミステリー 】この恋文は届かない。　橙堂律希役：maŸUko視点",
-          "game": null,
-          "peakViewers": 11,
-          "avgViewers": 11.0,
-          "samples": [
-            [
-              "2026-12-05T15:51:52Z",
-              11
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-          "name": "maŸUko",
-          "videoId": "hysTGMTipt8",
-          "videoUrl": "https://www.youtube.com/watch?v=hysTGMTipt8",
-          "start": "2026-12-04T17:08:27Z",
-          "end": "2026-12-04T23:54:12Z",
-          "minutes": 405.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "🟣12/4【 #GTA5  】＃23.5 館から帰還のおそばーーん！！！ #リライフ【 maŸUko / #Vtuber 】",
-          "game": null,
-          "peakViewers": 3,
-          "avgViewers": 3.0,
-          "samples": [
-            [
-              "2026-12-04T17:08:27Z",
-              3
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-          "name": "maŸUko",
-          "videoId": "4g56uFeGoMM",
-          "videoUrl": "https://www.youtube.com/watch?v=4g56uFeGoMM",
-          "start": "2026-12-01T12:10:04Z",
-          "end": "2026-12-02T10:52:50Z",
-          "minutes": 1362.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "🟣12/1【 #GTA5  】＃22 え？12月もう始まるんですか？？ #リライフ【 maŸUko / #Vtuber 】",
-          "game": null,
-          "peakViewers": 9,
-          "avgViewers": 9.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-          "name": "maŸUko",
-          "videoId": "S4yGoJC-g_s",
-          "videoUrl": "https://www.youtube.com/watch?v=S4yGoJC-g_s",
-          "start": "2026-11-29T11:03:41Z",
-          "end": "2026-11-29T19:11:26Z",
-          "minutes": 487.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "🟣11/29【 #GTA5  】＃20 肉の日 #リライフ【 maŸUko / #Vtuber 】",
-          "game": null,
-          "peakViewers": 9,
-          "avgViewers": 9.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-          "name": "maŸUko",
-          "videoId": "gdTe_ZXsjJM",
-          "videoUrl": "https://www.youtube.com/watch?v=gdTe_ZXsjJM",
-          "start": "2026-11-28T14:01:08Z",
-          "end": "2026-11-28T21:41:31Z",
-          "minutes": 460.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "🟣11/28【 #GTA5  】＃19 本当に今日はゆるく起きる #リライフ【 maŸUko / #Vtuber 】",
-          "game": null,
-          "peakViewers": 7,
-          "avgViewers": 7.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-          "name": "maŸUko",
-          "videoId": "sCkttg7cWJ4",
-          "videoUrl": "https://www.youtube.com/watch?v=sCkttg7cWJ4",
-          "start": "2026-11-24T10:49:19Z",
-          "end": "2026-11-24T20:53:52Z",
-          "minutes": 604.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "🟣11/24【 #GTA5  】＃18 しばらく早番の民になる #リライフ【 maŸUko / #Vtuber 】",
-          "game": null,
-          "peakViewers": 12,
-          "avgViewers": 12.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-          "name": "maŸUko",
-          "videoId": "5JNhQo-kCcs",
-          "videoUrl": "https://www.youtube.com/watch?v=5JNhQo-kCcs",
-          "start": "2026-11-21T16:59:08Z",
-          "end": "2026-11-21T22:07:39Z",
-          "minutes": 308.5,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "🟣11/21【 #GTA5  】＃17 ひっそり起きる #リライフ【 maŸUko / #Vtuber 】",
-          "game": null,
-          "peakViewers": 3,
-          "avgViewers": 3.0,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ]
-    },
-    {
       "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
       "name": "火狩夜れんま",
       "registered": true,
@@ -2047,12 +2255,7 @@
           "game": null,
           "peakViewers": 21,
           "avgViewers": 21.0,
-          "samples": [
-            [
-              "2026-12-04T17:08:27Z",
-              21
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -2137,189 +2340,6 @@
           "game": null,
           "peakViewers": 66,
           "avgViewers": 66.0,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ]
-    },
-    {
-      "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
-      "name": "甘成じゅい",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UC3Wxd3RwdF-3gwt-Bud0oEQ",
-      "isLive": false,
-      "liveSince": null,
-      "liveTitle": null,
-      "lastEnd": "2026-12-05T15:51:52Z",
-      "lastTitle": "〚 ゼルダの伝説 時のオカリナ〛コキリの村をでてオカリナを掲げていきてゆく#2〚 甘成じゅい/ゆにれいど！ 〛",
-      "buckets": {
-        "today": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 0,
-          "avgViewers": null,
-          "peakViewers": null
-        },
-        "week": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 0,
-          "avgViewers": null,
-          "peakViewers": null
-        },
-        "month": {
-          "totalMinutes": 2446.2,
-          "gameMinutes": 0.0,
-          "totalHours": 40.77,
-          "gameHours": 0.0,
-          "sessions": 3,
-          "avgViewers": 41.5,
-          "peakViewers": 44
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
-          "name": "甘成じゅい",
-          "videoId": "T0wCt8cqJJE",
-          "videoUrl": "https://www.youtube.com/watch?v=T0wCt8cqJJE",
-          "start": "2026-12-05T06:21:18Z",
-          "end": "2026-12-05T15:51:52Z",
-          "minutes": 570.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〚 ゼルダの伝説 時のオカリナ〛コキリの村をでてオカリナを掲げていきてゆく#2〚 甘成じゅい/ゆにれいど！ 〛",
-          "game": null,
-          "peakViewers": 34,
-          "avgViewers": 34.0,
-          "samples": [
-            [
-              "2026-12-05T06:21:18Z",
-              34
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
-          "name": "甘成じゅい",
-          "videoId": "inKI0XojwWQ",
-          "videoUrl": "https://www.youtube.com/watch?v=inKI0XojwWQ",
-          "start": "2026-12-01T12:10:04Z",
-          "end": "2026-12-02T10:52:50Z",
-          "minutes": 1362.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〚Japanese Ramen Simulator 〛無事開店できるよね？！三ツ星の激うまの予定です！w/群青ロマン、卯埜らび〚 甘成じゅい/ゆにれいど！ 〛",
-          "game": null,
-          "peakViewers": 44,
-          "avgViewers": 44.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
-          "name": "甘成じゅい",
-          "videoId": "zrLd-o0LShY",
-          "videoUrl": "https://www.youtube.com/watch?v=zrLd-o0LShY",
-          "start": "2026-11-30T10:23:03Z",
-          "end": "2026-11-30T23:32:50Z",
-          "minutes": 789.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〚 2周年記念配信〛まだ新人ですよねぇ？2年祝して皆でお祝うぞって！！ﾔｰ!!〚 甘成じゅい/ゆにれいど！ 〛",
-          "game": null,
-          "peakViewers": 43,
-          "avgViewers": 43.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
-          "name": "甘成じゅい",
-          "videoId": "q1vdvmeH9Hc",
-          "videoUrl": "https://www.youtube.com/watch?v=q1vdvmeH9Hc",
-          "start": "2026-11-24T10:49:19Z",
-          "end": "2026-11-24T20:53:52Z",
-          "minutes": 604.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〚 DBD〛完全初見だがしかし、教えて！群ロマせんせーー！！ｗ/群青ロマン〚 甘成じゅい/ゆにれいど！ 〛〚 Dead by Daylight〛",
-          "game": null,
-          "peakViewers": 60,
-          "avgViewers": 60.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
-          "name": "甘成じゅい",
-          "videoId": "15KCyolI73w",
-          "videoUrl": "https://www.youtube.com/watch?v=15KCyolI73w",
-          "start": "2026-11-19T17:05:53Z",
-          "end": "2026-11-19T23:33:10Z",
-          "minutes": 387.3,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〚Probably Stolen 〛皆沼ると噂の高評価ゲーム！深夜にチルく世界を回していく〚 甘成じゅい/ゆにれいど！ 〛",
-          "game": null,
-          "peakViewers": 51,
-          "avgViewers": 51.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
-          "name": "甘成じゅい",
-          "videoId": "5ABHqJDoTF8",
-          "videoUrl": "https://www.youtube.com/watch?v=5ABHqJDoTF8",
-          "start": "2026-11-17T10:41:39Z",
-          "end": "2026-11-17T19:26:12Z",
-          "minutes": 524.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〚Probably Stolen 〛皆沼ると噂の高評価ゲーム！裏社会で何が欲しいってんだい！売るよ！！〚 甘成じゅい/ゆにれいど！ 〛",
-          "game": null,
-          "peakViewers": 55,
-          "avgViewers": 55.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
-          "name": "甘成じゅい",
-          "videoId": "BbCbPX4WZ88",
-          "videoUrl": "https://www.youtube.com/watch?v=BbCbPX4WZ88",
-          "start": "2026-11-15T16:56:39Z",
-          "end": "2026-11-15T21:32:31Z",
-          "minutes": 275.9,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〚BOMBANANA!  〛仲良い３人ならぶちぎれることもなく爆弾解除できますよね？？w/群青ロマン、卯埜らび〚 甘成じゅい/ゆにれいど！ 〛",
-          "game": null,
-          "peakViewers": 40,
-          "avgViewers": 40.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
-          "name": "甘成じゅい",
-          "videoId": "XT_pJaRGG9Q",
-          "videoUrl": "https://www.youtube.com/watch?v=XT_pJaRGG9Q",
-          "start": "2026-11-01T22:28:14Z",
-          "end": "2026-11-02T01:44:50Z",
-          "minutes": 196.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〚朝活 〛数億年ぶりの朝活！昨日は皆あったかくて楽しかったねｲｪ 〚甘成じゅい/ゆにれいど！ 〛",
-          "game": null,
-          "peakViewers": 34,
-          "avgViewers": 34.0,
           "samples": [],
           "isTargetGame": false
         }
