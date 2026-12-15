@@ -1,7 +1,46 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {},
+  "open": {
+    "UC1_HUmjQShLtT_MuZjry3hQ": {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "WqAOj8zYd-8",
+      "start": "2026-12-15T02:46:27Z",
+      "startSource": "observed",
+      "title": "【 ゼルダの伝説 時のオカリナ 】初見！世界を救う…？俺に任せとけ【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 10,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-15T02:46:27Z",
+      "lastSeenAt": "2026-12-15T02:46:27Z",
+      "samples": [
+        [
+          "2026-12-15T02:46:27Z",
+          10
+        ]
+      ]
+    },
+    "UCb8nGgTFAL6B5zOm060Ff3Q": {
+      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+      "name": "愁子",
+      "videoId": "-GQarXolTdg",
+      "start": "2026-12-15T02:46:27Z",
+      "startSource": "observed",
+      "title": "ダンガンロンパ  希望の学園と絶望の高校生 | #10 ダウナーお姉さんのちるロンパ🐻チャプター5後半？から #愁子",
+      "game": null,
+      "peakViewers": 30,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-15T02:46:27Z",
+      "lastSeenAt": "2026-12-15T02:46:27Z",
+      "samples": [
+        [
+          "2026-12-15T02:46:27Z",
+          30
+        ]
+      ]
+    }
+  },
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -13991,12 +14030,7 @@
       "game": null,
       "peakViewers": 130,
       "avgViewers": 130.0,
-      "samples": [
-        [
-          "2026-10-30T06:13:56Z",
-          130
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -14013,12 +14047,7 @@
       "game": null,
       "peakViewers": 36,
       "avgViewers": 36.0,
-      "samples": [
-        [
-          "2026-10-30T06:13:56Z",
-          36
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -14035,12 +14064,7 @@
       "game": null,
       "peakViewers": 12,
       "avgViewers": 12.0,
-      "samples": [
-        [
-          "2026-10-30T13:09:23Z",
-          12
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -14057,12 +14081,7 @@
       "game": null,
       "peakViewers": 16,
       "avgViewers": 16.0,
-      "samples": [
-        [
-          "2026-10-30T13:09:23Z",
-          16
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -14079,12 +14098,7 @@
       "game": null,
       "peakViewers": 98,
       "avgViewers": 98.0,
-      "samples": [
-        [
-          "2026-10-30T13:09:23Z",
-          98
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -14101,12 +14115,7 @@
       "game": null,
       "peakViewers": 104,
       "avgViewers": 104.0,
-      "samples": [
-        [
-          "2026-10-30T13:09:23Z",
-          104
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -14123,12 +14132,7 @@
       "game": null,
       "peakViewers": 19,
       "avgViewers": 19.0,
-      "samples": [
-        [
-          "2026-10-30T13:09:23Z",
-          19
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -14145,12 +14149,7 @@
       "game": null,
       "peakViewers": 1,
       "avgViewers": 1.0,
-      "samples": [
-        [
-          "2026-10-30T13:09:23Z",
-          1
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -14167,12 +14166,7 @@
       "game": null,
       "peakViewers": 51,
       "avgViewers": 51.0,
-      "samples": [
-        [
-          "2026-10-30T13:09:23Z",
-          51
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -14189,20 +14183,7 @@
       "game": null,
       "peakViewers": 86,
       "avgViewers": 68.6,
-      "samples": [
-        [
-          "2026-10-30T13:09:23Z",
-          65
-        ],
-        [
-          "2026-10-30T18:37:28Z",
-          53
-        ],
-        [
-          "2026-10-30T22:38:55Z",
-          86
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -14219,16 +14200,7 @@
       "game": null,
       "peakViewers": 883,
       "avgViewers": 802.0,
-      "samples": [
-        [
-          "2026-10-30T18:37:28Z",
-          883
-        ],
-        [
-          "2026-10-30T22:38:55Z",
-          721
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
