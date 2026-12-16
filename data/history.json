@@ -1,27 +1,7 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {
-    "UC7W6gEF88kzL-mN8V_QxzVg": {
-      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
-      "name": "埼凰リンネ",
-      "videoId": "aner8XUt85c",
-      "start": "2026-12-15T22:14:09Z",
-      "startSource": "observed",
-      "title": "【 #プチプラネット 】#6 🌳完全初見の超癒し系！チル～く金策＆星づくり雑談🌳【埼凰リンネ / YUMENOS】 #新人vtuber",
-      "game": null,
-      "peakViewers": 84,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-15T22:14:09Z",
-      "lastSeenAt": "2026-12-15T22:14:09Z",
-      "samples": [
-        [
-          "2026-12-15T22:14:09Z",
-          84
-        ]
-      ]
-    }
-  },
+  "open": {},
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -14402,16 +14382,7 @@
       "game": null,
       "peakViewers": 899,
       "avgViewers": 773.5,
-      "samples": [
-        [
-          "2026-10-31T18:14:17Z",
-          648
-        ],
-        [
-          "2026-10-31T21:43:20Z",
-          899
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -20180,6 +20151,28 @@
         [
           "2026-12-15T02:46:27Z",
           30
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "aner8XUt85c",
+      "videoUrl": "https://www.youtube.com/watch?v=aner8XUt85c",
+      "start": "2026-12-15T12:00:49Z",
+      "end": "2026-12-15T23:58:33Z",
+      "minutes": 717.7,
+      "startSource": "youtube",
+      "endSource": "youtube",
+      "title": "【 #プチプラネット 】#6 🌳完全初見の超癒し系！チル～く金策＆星づくり雑談🌳【埼凰リンネ / YUMENOS】 #新人vtuber",
+      "game": null,
+      "peakViewers": 84,
+      "avgViewers": 84.0,
+      "samples": [
+        [
+          "2026-12-15T22:14:09Z",
+          84
         ]
       ],
       "isTargetGame": false
