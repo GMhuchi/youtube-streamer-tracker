@@ -2,25 +2,6 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UCNGMMdEgYIUR6rC44v9aZ8w": {
-      "channelId": "UCNGMMdEgYIUR6rC44v9aZ8w",
-      "name": "瀬尾カザリ",
-      "videoId": "SJO329XJrTg",
-      "start": "2026-12-17T14:28:00Z",
-      "startSource": "observed",
-      "title": "【VCR STORY】＃５　客船もく、くる　【瀬尾カザリ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 30,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-17T14:28:00Z",
-      "lastSeenAt": "2026-12-17T14:28:00Z",
-      "samples": [
-        [
-          "2026-12-17T14:28:00Z",
-          30
-        ]
-      ]
-    },
     "UCElYE3bfzjjmJ9xwjvro9Yw": {
       "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
       "name": "日裏クロ",
@@ -32,11 +13,15 @@
       "peakViewers": 46,
       "isTargetGame": false,
       "firstSeenAt": "2026-12-17T14:28:00Z",
-      "lastSeenAt": "2026-12-17T14:28:00Z",
+      "lastSeenAt": "2026-12-17T19:13:49Z",
       "samples": [
         [
           "2026-12-17T14:28:00Z",
           46
+        ],
+        [
+          "2026-12-17T19:13:49Z",
+          24
         ]
       ]
     },
@@ -48,147 +33,18 @@
       "startSource": "observed",
       "title": "【#VCRSTORY】Day5：『お叱り』、良心の呵責。【望月ほぐの/ゆにれいど！】",
       "game": null,
-      "peakViewers": 647,
+      "peakViewers": 757,
       "isTargetGame": false,
       "firstSeenAt": "2026-12-17T14:28:00Z",
-      "lastSeenAt": "2026-12-17T14:28:00Z",
+      "lastSeenAt": "2026-12-17T19:13:49Z",
       "samples": [
         [
           "2026-12-17T14:28:00Z",
           647
-        ]
-      ]
-    },
-    "UC_mXkuKyIkO1hYjSeMvbt5g": {
-      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
-      "name": "火狩夜れんま",
-      "videoId": "1bo0Uh-rQbs",
-      "start": "2026-12-17T14:28:00Z",
-      "startSource": "observed",
-      "title": "【 VCR STORY : #4  】戦うコックいくぜ！【ゆにれいど！/ 火狩夜れんま】",
-      "game": null,
-      "peakViewers": 119,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-17T14:28:00Z",
-      "lastSeenAt": "2026-12-17T14:28:00Z",
-      "samples": [
+        ],
         [
-          "2026-12-17T14:28:00Z",
-          119
-        ]
-      ]
-    },
-    "UCeTb2MQrm8UBChlecw7pQOA": {
-      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
-      "name": "赤彩みあ",
-      "videoId": "8vkksVL8h54",
-      "start": "2026-12-17T14:28:00Z",
-      "startSource": "observed",
-      "title": "【 #VCRSTORY ￤5日目 】お金がほしくて仕方ないんだよおおおおお！！🚨【 すずみあ / 赤彩みあ 】",
-      "game": null,
-      "peakViewers": 334,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-17T14:28:00Z",
-      "lastSeenAt": "2026-12-17T14:28:00Z",
-      "samples": [
-        [
-          "2026-12-17T14:28:00Z",
-          334
-        ]
-      ]
-    },
-    "UCB-aip0wsqKQPcrLW1BBJaw": {
-      "channelId": "UCB-aip0wsqKQPcrLW1BBJaw",
-      "name": "綾見ユラ",
-      "videoId": "wZkWFPz1o-g",
-      "start": "2026-12-17T14:28:00Z",
-      "startSource": "observed",
-      "title": "【VCR STORY】稼いで参る #3【綾見ユラ/YUMENOS】",
-      "game": null,
-      "peakViewers": 102,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-17T14:28:00Z",
-      "lastSeenAt": "2026-12-17T14:28:00Z",
-      "samples": [
-        [
-          "2026-12-17T14:28:00Z",
-          102
-        ]
-      ]
-    },
-    "UCRY2TC7xV6N_q9Fsx4Mp2Pw": {
-      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
-      "name": "那和ツムグ",
-      "videoId": "l0eXswsWM9I",
-      "start": "2026-12-17T14:28:00Z",
-      "startSource": "observed",
-      "title": "【#VCRSTORY】Day５おふざけしたっていいよねぇ？？？【YUMENOS/那和ツムグ】",
-      "game": null,
-      "peakViewers": 84,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-17T14:28:00Z",
-      "lastSeenAt": "2026-12-17T14:28:00Z",
-      "samples": [
-        [
-          "2026-12-17T14:28:00Z",
-          84
-        ]
-      ]
-    },
-    "UC7W6gEF88kzL-mN8V_QxzVg": {
-      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
-      "name": "埼凰リンネ",
-      "videoId": "OTAuH7M3s-k",
-      "start": "2026-12-17T14:28:00Z",
-      "startSource": "observed",
-      "title": "【 #プチプラネット 】#9 🌳完全初見の超癒し系！チル～く金策！星の入り口どうしよう？【埼凰リンネ / YUMENOS】 #新人vtuber",
-      "game": null,
-      "peakViewers": 19,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-17T14:28:00Z",
-      "lastSeenAt": "2026-12-17T14:28:00Z",
-      "samples": [
-        [
-          "2026-12-17T14:28:00Z",
-          19
-        ]
-      ]
-    },
-    "UCb8nGgTFAL6B5zOm060Ff3Q": {
-      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-      "name": "愁子",
-      "videoId": "wC7Iq0xzD50",
-      "start": "2026-12-17T14:28:00Z",
-      "startSource": "observed",
-      "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.19 寒くとも寒くとも #愁子",
-      "game": null,
-      "peakViewers": 32,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-17T14:28:00Z",
-      "lastSeenAt": "2026-12-17T14:28:00Z",
-      "samples": [
-        [
-          "2026-12-17T14:28:00Z",
-          32
-        ]
-      ]
-    },
-    "UCE0ETB-j-qiXQiKPIG-0tCA": {
-      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-      "name": "maŸUko",
-      "videoId": "oN6V_3P5eIY",
-      "start": "2026-12-17T14:28:00Z",
-      "startSource": "observed",
-      "title": "🟣12/17【 #マーダーミステリー 】王子たちの継承争い GM：maŸUko視点　#男女逆転継承争い",
-      "game": null,
-      "peakViewers": 7,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-17T14:28:00Z",
-      "lastSeenAt": "2026-12-17T14:28:00Z",
-      "samples": [
-        [
-          "2026-12-17T14:28:00Z",
-          7
+          "2026-12-17T19:13:49Z",
+          757
         ]
       ]
     },
@@ -200,33 +56,18 @@
       "startSource": "observed",
       "title": "【雑談】休みまくってました！ただいまだぜ～～～～🔥　 #恋沼ミヤ",
       "game": null,
-      "peakViewers": 34,
+      "peakViewers": 39,
       "isTargetGame": false,
       "firstSeenAt": "2026-12-17T14:28:00Z",
-      "lastSeenAt": "2026-12-17T14:28:00Z",
+      "lastSeenAt": "2026-12-17T19:13:49Z",
       "samples": [
         [
           "2026-12-17T14:28:00Z",
           34
-        ]
-      ]
-    },
-    "UCAS1tKQTTPVw4-TFnKTzvnw": {
-      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-      "name": "水上蒼太",
-      "videoId": "1kiiddwWGJk",
-      "start": "2026-12-17T14:28:00Z",
-      "startSource": "observed",
-      "title": "【VCR STORY】Day4  ふわ☆りぃむ営業開始！！！！！　車欲しいねそろそろ　【水上蒼太/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 80,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-17T14:28:00Z",
-      "lastSeenAt": "2026-12-17T14:28:00Z",
-      "samples": [
+        ],
         [
-          "2026-12-17T14:28:00Z",
-          80
+          "2026-12-17T19:13:49Z",
+          39
         ]
       ]
     }
@@ -20374,6 +20215,204 @@
         [
           "2026-12-17T07:15:43Z",
           67
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCNGMMdEgYIUR6rC44v9aZ8w",
+      "name": "瀬尾カザリ",
+      "videoId": "SJO329XJrTg",
+      "videoUrl": "https://www.youtube.com/watch?v=SJO329XJrTg",
+      "start": "2026-12-17T14:28:00Z",
+      "end": "2026-12-17T19:13:49Z",
+      "minutes": 285.8,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【VCR STORY】＃５　客船もく、くる　【瀬尾カザリ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 30,
+      "avgViewers": 30.0,
+      "samples": [
+        [
+          "2026-12-17T14:28:00Z",
+          30
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
+      "name": "火狩夜れんま",
+      "videoId": "1bo0Uh-rQbs",
+      "videoUrl": "https://www.youtube.com/watch?v=1bo0Uh-rQbs",
+      "start": "2026-12-17T14:28:00Z",
+      "end": "2026-12-17T19:13:49Z",
+      "minutes": 285.8,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 VCR STORY : #4  】戦うコックいくぜ！【ゆにれいど！/ 火狩夜れんま】",
+      "game": null,
+      "peakViewers": 119,
+      "avgViewers": 119.0,
+      "samples": [
+        [
+          "2026-12-17T14:28:00Z",
+          119
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
+      "name": "赤彩みあ",
+      "videoId": "8vkksVL8h54",
+      "videoUrl": "https://www.youtube.com/watch?v=8vkksVL8h54",
+      "start": "2026-12-17T14:28:00Z",
+      "end": "2026-12-17T19:13:49Z",
+      "minutes": 285.8,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 #VCRSTORY ￤5日目 】お金がほしくて仕方ないんだよおおおおお！！🚨【 すずみあ / 赤彩みあ 】",
+      "game": null,
+      "peakViewers": 334,
+      "avgViewers": 334.0,
+      "samples": [
+        [
+          "2026-12-17T14:28:00Z",
+          334
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCB-aip0wsqKQPcrLW1BBJaw",
+      "name": "綾見ユラ",
+      "videoId": "wZkWFPz1o-g",
+      "videoUrl": "https://www.youtube.com/watch?v=wZkWFPz1o-g",
+      "start": "2026-12-17T14:28:00Z",
+      "end": "2026-12-17T19:13:49Z",
+      "minutes": 285.8,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【VCR STORY】稼いで参る #3【綾見ユラ/YUMENOS】",
+      "game": null,
+      "peakViewers": 102,
+      "avgViewers": 102.0,
+      "samples": [
+        [
+          "2026-12-17T14:28:00Z",
+          102
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
+      "name": "那和ツムグ",
+      "videoId": "l0eXswsWM9I",
+      "videoUrl": "https://www.youtube.com/watch?v=l0eXswsWM9I",
+      "start": "2026-12-17T14:28:00Z",
+      "end": "2026-12-17T19:13:49Z",
+      "minutes": 285.8,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#VCRSTORY】Day５おふざけしたっていいよねぇ？？？【YUMENOS/那和ツムグ】",
+      "game": null,
+      "peakViewers": 84,
+      "avgViewers": 84.0,
+      "samples": [
+        [
+          "2026-12-17T14:28:00Z",
+          84
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "OTAuH7M3s-k",
+      "videoUrl": "https://www.youtube.com/watch?v=OTAuH7M3s-k",
+      "start": "2026-12-17T14:28:00Z",
+      "end": "2026-12-17T19:13:49Z",
+      "minutes": 285.8,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 #プチプラネット 】#9 🌳完全初見の超癒し系！チル～く金策！星の入り口どうしよう？【埼凰リンネ / YUMENOS】 #新人vtuber",
+      "game": null,
+      "peakViewers": 19,
+      "avgViewers": 19.0,
+      "samples": [
+        [
+          "2026-12-17T14:28:00Z",
+          19
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+      "name": "愁子",
+      "videoId": "wC7Iq0xzD50",
+      "videoUrl": "https://www.youtube.com/watch?v=wC7Iq0xzD50",
+      "start": "2026-12-17T14:28:00Z",
+      "end": "2026-12-17T19:13:49Z",
+      "minutes": 285.8,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.19 寒くとも寒くとも #愁子",
+      "game": null,
+      "peakViewers": 32,
+      "avgViewers": 32.0,
+      "samples": [
+        [
+          "2026-12-17T14:28:00Z",
+          32
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+      "name": "maŸUko",
+      "videoId": "oN6V_3P5eIY",
+      "videoUrl": "https://www.youtube.com/watch?v=oN6V_3P5eIY",
+      "start": "2026-12-17T14:28:00Z",
+      "end": "2026-12-17T19:13:49Z",
+      "minutes": 285.8,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "🟣12/17【 #マーダーミステリー 】王子たちの継承争い GM：maŸUko視点　#男女逆転継承争い",
+      "game": null,
+      "peakViewers": 7,
+      "avgViewers": 7.0,
+      "samples": [
+        [
+          "2026-12-17T14:28:00Z",
+          7
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+      "name": "水上蒼太",
+      "videoId": "1kiiddwWGJk",
+      "videoUrl": "https://www.youtube.com/watch?v=1kiiddwWGJk",
+      "start": "2026-12-17T14:28:00Z",
+      "end": "2026-12-17T19:13:49Z",
+      "minutes": 285.8,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【VCR STORY】Day4  ふわ☆りぃむ営業開始！！！！！　車欲しいねそろそろ　【水上蒼太/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 80,
+      "avgViewers": 80.0,
+      "samples": [
+        [
+          "2026-12-17T14:28:00Z",
+          80
         ]
       ],
       "isTargetGame": false
