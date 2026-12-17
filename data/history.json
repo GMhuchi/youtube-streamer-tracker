@@ -1,7 +1,27 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {},
+  "open": {
+    "UC7W6gEF88kzL-mN8V_QxzVg": {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "GWdRhM-rn88",
+      "start": "2026-12-17T07:15:43Z",
+      "startSource": "observed",
+      "title": "【 #プチプラネット 】#8 🌳完全初見の超癒し系！チル～く金策！お昼雑談～【埼凰リンネ / YUMENOS】 #新人vtuber",
+      "game": null,
+      "peakViewers": 67,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-17T07:15:43Z",
+      "lastSeenAt": "2026-12-17T07:15:43Z",
+      "samples": [
+        [
+          "2026-12-17T07:15:43Z",
+          67
+        ]
+      ]
+    }
+  },
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -14518,12 +14538,7 @@
       "game": null,
       "peakViewers": 34,
       "avgViewers": 34.0,
-      "samples": [
-        [
-          "2026-11-01T22:28:14Z",
-          34
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -14540,12 +14555,7 @@
       "game": null,
       "peakViewers": 21,
       "avgViewers": 21.0,
-      "samples": [
-        [
-          "2026-11-01T22:28:14Z",
-          21
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
