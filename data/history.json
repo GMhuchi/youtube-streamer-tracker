@@ -1,46 +1,7 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {
-    "UC6FprWVXuULaY9mZOcqTe4A": {
-      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-      "name": "甘音あむ",
-      "videoId": "wJrplIVqTyA",
-      "start": "2026-12-17T22:53:07Z",
-      "startSource": "observed",
-      "title": "【朝枠】新衣装公開の前はあさあむなんだ。【甘音あむ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 107,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-17T22:53:07Z",
-      "lastSeenAt": "2026-12-17T22:53:07Z",
-      "samples": [
-        [
-          "2026-12-17T22:53:07Z",
-          107
-        ]
-      ]
-    },
-    "UC7W6gEF88kzL-mN8V_QxzVg": {
-      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
-      "name": "埼凰リンネ",
-      "videoId": "kZWPy9Wjt7s",
-      "start": "2026-12-17T22:53:07Z",
-      "startSource": "observed",
-      "title": "【 朝活 / 雑談 】癒しボイスで朝から健康！☕～作業雑談～初見さん・ROM勢さんも大歓迎ですよ～！【埼凰リンネ / YUMENOS】#新人vtuber",
-      "game": null,
-      "peakViewers": 42,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-17T22:53:07Z",
-      "lastSeenAt": "2026-12-17T22:53:07Z",
-      "samples": [
-        [
-          "2026-12-17T22:53:07Z",
-          42
-        ]
-      ]
-    }
-  },
+  "open": {},
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -20460,6 +20421,50 @@
         [
           "2026-12-17T19:13:49Z",
           39
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+      "name": "甘音あむ",
+      "videoId": "wJrplIVqTyA",
+      "videoUrl": "https://www.youtube.com/watch?v=wJrplIVqTyA",
+      "start": "2026-12-17T22:53:07Z",
+      "end": "2026-12-18T01:57:22Z",
+      "minutes": 184.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【朝枠】新衣装公開の前はあさあむなんだ。【甘音あむ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 107,
+      "avgViewers": 107.0,
+      "samples": [
+        [
+          "2026-12-17T22:53:07Z",
+          107
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "kZWPy9Wjt7s",
+      "videoUrl": "https://www.youtube.com/watch?v=kZWPy9Wjt7s",
+      "start": "2026-12-17T22:53:07Z",
+      "end": "2026-12-18T01:57:22Z",
+      "minutes": 184.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 朝活 / 雑談 】癒しボイスで朝から健康！☕～作業雑談～初見さん・ROM勢さんも大歓迎ですよ～！【埼凰リンネ / YUMENOS】#新人vtuber",
+      "game": null,
+      "peakViewers": 42,
+      "avgViewers": 42.0,
+      "samples": [
+        [
+          "2026-12-17T22:53:07Z",
+          42
         ]
       ],
       "isTargetGame": false
