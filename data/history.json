@@ -1,169 +1,7 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {
-    "UCElYE3bfzjjmJ9xwjvro9Yw": {
-      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
-      "name": "日裏クロ",
-      "videoId": "XGHdC9vD_IM",
-      "start": "2026-12-19T13:33:45Z",
-      "startSource": "observed",
-      "title": "【 VCRSTORY 】今日は犯罪者を許さない警察官になります！Day7【日裏クロ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 35,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T17:53:02Z",
-      "samples": [
-        [
-          "2026-12-19T13:33:45Z",
-          32
-        ],
-        [
-          "2026-12-19T17:53:02Z",
-          35
-        ]
-      ]
-    },
-    "UCJWTT5HZQbrkP1NUBwwVEbQ": {
-      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-      "name": "望月ほぐの",
-      "videoId": "IhVsNe-acW8",
-      "start": "2026-12-19T13:33:45Z",
-      "startSource": "observed",
-      "title": "【#VCRSTORY】Day7：『オーナー』の在り方。【望月ほぐの/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 715,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T17:53:02Z",
-      "samples": [
-        [
-          "2026-12-19T13:33:45Z",
-          654
-        ],
-        [
-          "2026-12-19T17:53:02Z",
-          715
-        ]
-      ]
-    },
-    "UC_mXkuKyIkO1hYjSeMvbt5g": {
-      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
-      "name": "火狩夜れんま",
-      "videoId": "5WsM_N_lkx4",
-      "start": "2026-12-19T13:33:45Z",
-      "startSource": "observed",
-      "title": "【 VCR STORY : #6 】ヘリ買うぞ！！【ゆにれいど！/ 火狩夜れんま】",
-      "game": null,
-      "peakViewers": 97,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T17:53:02Z",
-      "samples": [
-        [
-          "2026-12-19T13:33:45Z",
-          97
-        ],
-        [
-          "2026-12-19T17:53:02Z",
-          77
-        ]
-      ]
-    },
-    "UCeTb2MQrm8UBChlecw7pQOA": {
-      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
-      "name": "赤彩みあ",
-      "videoId": "9u8yHQSyS5k",
-      "start": "2026-12-19T13:33:45Z",
-      "startSource": "observed",
-      "title": "【 #VCRSTORY ￤7日目 】ウチらってチームだから！今日もたくさん逮捕するぞ！🚨【 すずみあ / 赤彩みあ 】",
-      "game": null,
-      "peakViewers": 397,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T17:53:02Z",
-      "samples": [
-        [
-          "2026-12-19T13:33:45Z",
-          397
-        ],
-        [
-          "2026-12-19T17:53:02Z",
-          288
-        ]
-      ]
-    },
-    "UCB-aip0wsqKQPcrLW1BBJaw": {
-      "channelId": "UCB-aip0wsqKQPcrLW1BBJaw",
-      "name": "綾見ユラ",
-      "videoId": "8BiUm6exJTQ",
-      "start": "2026-12-19T13:33:45Z",
-      "startSource": "observed",
-      "title": "【VCR STORY】さあやっていきましょう #4【綾見ユラ/YUMENOS】",
-      "game": null,
-      "peakViewers": 75,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T17:53:02Z",
-      "samples": [
-        [
-          "2026-12-19T13:33:45Z",
-          67
-        ],
-        [
-          "2026-12-19T17:53:02Z",
-          75
-        ]
-      ]
-    },
-    "UCRY2TC7xV6N_q9Fsx4Mp2Pw": {
-      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
-      "name": "那和ツムグ",
-      "videoId": "ztyABZmjmT8",
-      "start": "2026-12-19T13:33:45Z",
-      "startSource": "observed",
-      "title": "【#VCRSTORY】Day７パオ！！！！！【YUMENOS/那和ツムグ】",
-      "game": null,
-      "peakViewers": 66,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T17:53:02Z",
-      "samples": [
-        [
-          "2026-12-19T13:33:45Z",
-          66
-        ],
-        [
-          "2026-12-19T17:53:02Z",
-          49
-        ]
-      ]
-    },
-    "UCE0ETB-j-qiXQiKPIG-0tCA": {
-      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-      "name": "maŸUko",
-      "videoId": "2cISqyQXapA",
-      "start": "2026-12-19T13:33:45Z",
-      "startSource": "observed",
-      "title": "🟣12/19【 #GTA5  】＃7 青ギャングは今日も元気 #LosGatorCity【 maŸUko / #Vtuber 】",
-      "game": null,
-      "peakViewers": 4,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T17:53:02Z",
-      "samples": [
-        [
-          "2026-12-19T13:33:45Z",
-          4
-        ],
-        [
-          "2026-12-19T17:53:02Z",
-          4
-        ]
-      ]
-    }
-  },
+  "open": {},
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -21093,6 +20931,188 @@
         [
           "2026-12-19T13:33:45Z",
           80
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
+      "name": "日裏クロ",
+      "videoId": "XGHdC9vD_IM",
+      "videoUrl": "https://www.youtube.com/watch?v=XGHdC9vD_IM",
+      "start": "2026-12-19T13:33:45Z",
+      "end": "2026-12-19T20:55:56Z",
+      "minutes": 442.2,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 VCRSTORY 】今日は犯罪者を許さない警察官になります！Day7【日裏クロ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 35,
+      "avgViewers": 33.5,
+      "samples": [
+        [
+          "2026-12-19T13:33:45Z",
+          32
+        ],
+        [
+          "2026-12-19T17:53:02Z",
+          35
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "IhVsNe-acW8",
+      "videoUrl": "https://www.youtube.com/watch?v=IhVsNe-acW8",
+      "start": "2026-12-19T13:33:45Z",
+      "end": "2026-12-19T20:55:56Z",
+      "minutes": 442.2,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#VCRSTORY】Day7：『オーナー』の在り方。【望月ほぐの/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 715,
+      "avgViewers": 684.5,
+      "samples": [
+        [
+          "2026-12-19T13:33:45Z",
+          654
+        ],
+        [
+          "2026-12-19T17:53:02Z",
+          715
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
+      "name": "火狩夜れんま",
+      "videoId": "5WsM_N_lkx4",
+      "videoUrl": "https://www.youtube.com/watch?v=5WsM_N_lkx4",
+      "start": "2026-12-19T13:33:45Z",
+      "end": "2026-12-19T20:55:56Z",
+      "minutes": 442.2,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 VCR STORY : #6 】ヘリ買うぞ！！【ゆにれいど！/ 火狩夜れんま】",
+      "game": null,
+      "peakViewers": 97,
+      "avgViewers": 87.0,
+      "samples": [
+        [
+          "2026-12-19T13:33:45Z",
+          97
+        ],
+        [
+          "2026-12-19T17:53:02Z",
+          77
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
+      "name": "赤彩みあ",
+      "videoId": "9u8yHQSyS5k",
+      "videoUrl": "https://www.youtube.com/watch?v=9u8yHQSyS5k",
+      "start": "2026-12-19T13:33:45Z",
+      "end": "2026-12-19T20:55:56Z",
+      "minutes": 442.2,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 #VCRSTORY ￤7日目 】ウチらってチームだから！今日もたくさん逮捕するぞ！🚨【 すずみあ / 赤彩みあ 】",
+      "game": null,
+      "peakViewers": 397,
+      "avgViewers": 342.5,
+      "samples": [
+        [
+          "2026-12-19T13:33:45Z",
+          397
+        ],
+        [
+          "2026-12-19T17:53:02Z",
+          288
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCB-aip0wsqKQPcrLW1BBJaw",
+      "name": "綾見ユラ",
+      "videoId": "8BiUm6exJTQ",
+      "videoUrl": "https://www.youtube.com/watch?v=8BiUm6exJTQ",
+      "start": "2026-12-19T13:33:45Z",
+      "end": "2026-12-19T20:55:56Z",
+      "minutes": 442.2,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【VCR STORY】さあやっていきましょう #4【綾見ユラ/YUMENOS】",
+      "game": null,
+      "peakViewers": 75,
+      "avgViewers": 71.0,
+      "samples": [
+        [
+          "2026-12-19T13:33:45Z",
+          67
+        ],
+        [
+          "2026-12-19T17:53:02Z",
+          75
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
+      "name": "那和ツムグ",
+      "videoId": "ztyABZmjmT8",
+      "videoUrl": "https://www.youtube.com/watch?v=ztyABZmjmT8",
+      "start": "2026-12-19T13:33:45Z",
+      "end": "2026-12-19T20:55:56Z",
+      "minutes": 442.2,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#VCRSTORY】Day７パオ！！！！！【YUMENOS/那和ツムグ】",
+      "game": null,
+      "peakViewers": 66,
+      "avgViewers": 57.5,
+      "samples": [
+        [
+          "2026-12-19T13:33:45Z",
+          66
+        ],
+        [
+          "2026-12-19T17:53:02Z",
+          49
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+      "name": "maŸUko",
+      "videoId": "2cISqyQXapA",
+      "videoUrl": "https://www.youtube.com/watch?v=2cISqyQXapA",
+      "start": "2026-12-19T13:33:45Z",
+      "end": "2026-12-19T20:55:56Z",
+      "minutes": 442.2,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "🟣12/19【 #GTA5  】＃7 青ギャングは今日も元気 #LosGatorCity【 maŸUko / #Vtuber 】",
+      "game": null,
+      "peakViewers": 4,
+      "avgViewers": 4.0,
+      "samples": [
+        [
+          "2026-12-19T13:33:45Z",
+          4
+        ],
+        [
+          "2026-12-19T17:53:02Z",
+          4
         ]
       ],
       "isTargetGame": false
