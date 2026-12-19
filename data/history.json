@@ -2,25 +2,6 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UC1_HUmjQShLtT_MuZjry3hQ": {
-      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-      "name": "グラニット",
-      "videoId": "gyDNExiiCqU",
-      "start": "2026-12-19T01:55:03Z",
-      "startSource": "observed",
-      "title": "【 ゼルダの伝説 時のオカリナ 】初見！倒すぜガノンドロフ！【グラニット/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 10,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-19T01:55:03Z",
-      "lastSeenAt": "2026-12-19T01:55:03Z",
-      "samples": [
-        [
-          "2026-12-19T01:55:03Z",
-          10
-        ]
-      ]
-    },
     "UC7W6gEF88kzL-mN8V_QxzVg": {
       "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
       "name": "埼凰リンネ",
@@ -29,33 +10,37 @@
       "startSource": "observed",
       "title": "【 #プチプラネット 】#11 🌳完全初見の超癒し系！チル～く金策＆家具がもっと欲しいっ！【埼凰リンネ / YUMENOS】 #新人vtuber",
       "game": null,
-      "peakViewers": 46,
+      "peakViewers": 68,
       "isTargetGame": false,
       "firstSeenAt": "2026-12-19T01:55:03Z",
-      "lastSeenAt": "2026-12-19T01:55:03Z",
+      "lastSeenAt": "2026-12-19T07:30:24Z",
       "samples": [
         [
           "2026-12-19T01:55:03Z",
           46
+        ],
+        [
+          "2026-12-19T07:30:24Z",
+          68
         ]
       ]
     },
-    "UCb8nGgTFAL6B5zOm060Ff3Q": {
-      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-      "name": "愁子",
-      "videoId": "S-I6HqRtI2s",
-      "start": "2026-12-19T01:55:03Z",
+    "UCo3zRhsnXIieauvm6c-xwkA": {
+      "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
+      "name": "七乃羽すず",
+      "videoId": "XevP0990lUw",
+      "start": "2026-12-19T07:30:24Z",
       "startSource": "observed",
-      "title": "朝活 | 土曜の朝、言うまでもなく低音女子…お姉さんと雑談 #愁子",
+      "title": "【Forza Horizon6】 無免許爆走シーズンイベント！トライアルまで行けるのか！？#67【#七乃羽すず┆すずみあ】",
       "game": null,
-      "peakViewers": 148,
+      "peakViewers": 103,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-19T01:55:03Z",
-      "lastSeenAt": "2026-12-19T01:55:03Z",
+      "firstSeenAt": "2026-12-19T07:30:24Z",
+      "lastSeenAt": "2026-12-19T07:30:24Z",
       "samples": [
         [
-          "2026-12-19T01:55:03Z",
-          148
+          "2026-12-19T07:30:24Z",
+          103
         ]
       ]
     }
@@ -20775,6 +20760,50 @@
         [
           "2026-12-18T19:19:38Z",
           2
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "gyDNExiiCqU",
+      "videoUrl": "https://www.youtube.com/watch?v=gyDNExiiCqU",
+      "start": "2026-12-19T01:55:03Z",
+      "end": "2026-12-19T07:30:24Z",
+      "minutes": 335.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 ゼルダの伝説 時のオカリナ 】初見！倒すぜガノンドロフ！【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 10,
+      "avgViewers": 10.0,
+      "samples": [
+        [
+          "2026-12-19T01:55:03Z",
+          10
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+      "name": "愁子",
+      "videoId": "S-I6HqRtI2s",
+      "videoUrl": "https://www.youtube.com/watch?v=S-I6HqRtI2s",
+      "start": "2026-12-19T01:55:03Z",
+      "end": "2026-12-19T07:30:24Z",
+      "minutes": 335.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "朝活 | 土曜の朝、言うまでもなく低音女子…お姉さんと雑談 #愁子",
+      "game": null,
+      "peakViewers": 148,
+      "avgViewers": 148.0,
+      "samples": [
+        [
+          "2026-12-19T01:55:03Z",
+          148
         ]
       ],
       "isTargetGame": false
