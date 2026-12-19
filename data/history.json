@@ -2,44 +2,6 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UCNGMMdEgYIUR6rC44v9aZ8w": {
-      "channelId": "UCNGMMdEgYIUR6rC44v9aZ8w",
-      "name": "瀬尾カザリ",
-      "videoId": "jwxxfrh4r9k",
-      "start": "2026-12-19T13:33:45Z",
-      "startSource": "observed",
-      "title": "【VCR STORY】＃６　そろそろイグナスください　【瀬尾カザリ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 18,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T13:33:45Z",
-      "samples": [
-        [
-          "2026-12-19T13:33:45Z",
-          18
-        ]
-      ]
-    },
-    "UCEtUOMEAuAMz8dor89rt2RA": {
-      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-      "name": "心白てと",
-      "videoId": "wGpg3q6uVtM",
-      "start": "2026-12-19T13:33:45Z",
-      "startSource": "observed",
-      "title": "〖 APEX 〗 Peace祭.ᐟ.ᐟ⭐︎FINALに進むためにがんばるぞお / えでのあてと！〖 心白てと / ネオポルテ 〗",
-      "game": null,
-      "peakViewers": 171,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T13:33:45Z",
-      "samples": [
-        [
-          "2026-12-19T13:33:45Z",
-          171
-        ]
-      ]
-    },
     "UCElYE3bfzjjmJ9xwjvro9Yw": {
       "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
       "name": "日裏クロ",
@@ -48,52 +10,18 @@
       "startSource": "observed",
       "title": "【 VCRSTORY 】今日は犯罪者を許さない警察官になります！Day7【日裏クロ / ネオポルテ】",
       "game": null,
-      "peakViewers": 32,
+      "peakViewers": 35,
       "isTargetGame": false,
       "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T13:33:45Z",
+      "lastSeenAt": "2026-12-19T17:53:02Z",
       "samples": [
         [
           "2026-12-19T13:33:45Z",
           32
-        ]
-      ]
-    },
-    "UC6FprWVXuULaY9mZOcqTe4A": {
-      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-      "name": "甘音あむ",
-      "videoId": "o0CoFdrS2Ys",
-      "start": "2026-12-19T13:33:45Z",
-      "startSource": "observed",
-      "title": "【 GTA5 #VCRSTORY 】# ④ 二日酔いでも、あむは働くぞ🍆🍆🍆【甘音あむ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 132,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T13:33:45Z",
-      "samples": [
+        ],
         [
-          "2026-12-19T13:33:45Z",
-          132
-        ]
-      ]
-    },
-    "UCE4W22kKQQVdrA2KTiyZ_cA": {
-      "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
-      "name": "メーメントヴァニタス",
-      "videoId": "R-P7vLphwmk",
-      "start": "2026-12-19T13:33:45Z",
-      "startSource": "observed",
-      "title": "【#VCRSTORY】ep.6 音楽ライブしたくない？！【 #無原唱レコード / #メーメントヴァニタス 】",
-      "game": null,
-      "peakViewers": 642,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T13:33:45Z",
-      "samples": [
-        [
-          "2026-12-19T13:33:45Z",
-          642
+          "2026-12-19T17:53:02Z",
+          35
         ]
       ]
     },
@@ -105,14 +33,18 @@
       "startSource": "observed",
       "title": "【#VCRSTORY】Day7：『オーナー』の在り方。【望月ほぐの/ゆにれいど！】",
       "game": null,
-      "peakViewers": 654,
+      "peakViewers": 715,
       "isTargetGame": false,
       "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T13:33:45Z",
+      "lastSeenAt": "2026-12-19T17:53:02Z",
       "samples": [
         [
           "2026-12-19T13:33:45Z",
           654
+        ],
+        [
+          "2026-12-19T17:53:02Z",
+          715
         ]
       ]
     },
@@ -127,11 +59,15 @@
       "peakViewers": 97,
       "isTargetGame": false,
       "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T13:33:45Z",
+      "lastSeenAt": "2026-12-19T17:53:02Z",
       "samples": [
         [
           "2026-12-19T13:33:45Z",
           97
+        ],
+        [
+          "2026-12-19T17:53:02Z",
+          77
         ]
       ]
     },
@@ -146,11 +82,15 @@
       "peakViewers": 397,
       "isTargetGame": false,
       "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T13:33:45Z",
+      "lastSeenAt": "2026-12-19T17:53:02Z",
       "samples": [
         [
           "2026-12-19T13:33:45Z",
           397
+        ],
+        [
+          "2026-12-19T17:53:02Z",
+          288
         ]
       ]
     },
@@ -162,14 +102,18 @@
       "startSource": "observed",
       "title": "【VCR STORY】さあやっていきましょう #4【綾見ユラ/YUMENOS】",
       "game": null,
-      "peakViewers": 67,
+      "peakViewers": 75,
       "isTargetGame": false,
       "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T13:33:45Z",
+      "lastSeenAt": "2026-12-19T17:53:02Z",
       "samples": [
         [
           "2026-12-19T13:33:45Z",
           67
+        ],
+        [
+          "2026-12-19T17:53:02Z",
+          75
         ]
       ]
     },
@@ -184,11 +128,15 @@
       "peakViewers": 66,
       "isTargetGame": false,
       "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T13:33:45Z",
+      "lastSeenAt": "2026-12-19T17:53:02Z",
       "samples": [
         [
           "2026-12-19T13:33:45Z",
           66
+        ],
+        [
+          "2026-12-19T17:53:02Z",
+          49
         ]
       ]
     },
@@ -203,49 +151,15 @@
       "peakViewers": 4,
       "isTargetGame": false,
       "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T13:33:45Z",
+      "lastSeenAt": "2026-12-19T17:53:02Z",
       "samples": [
         [
           "2026-12-19T13:33:45Z",
           4
-        ]
-      ]
-    },
-    "UC9jM73Rqa_4Ec4PknBHG9pQ": {
-      "channelId": "UC9jM73Rqa_4Ec4PknBHG9pQ",
-      "name": "十神仁",
-      "videoId": "MdDoxHgfBtw",
-      "start": "2026-12-19T13:33:45Z",
-      "startSource": "observed",
-      "title": "【GTA6】 今日も悪いことをしていくぞー 【十神仁/ YUMENOS】",
-      "game": null,
-      "peakViewers": 7,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T13:33:45Z",
-      "samples": [
+        ],
         [
-          "2026-12-19T13:33:45Z",
-          7
-        ]
-      ]
-    },
-    "UCe5mbpYA9Yym4lZTdj06G6Q": {
-      "channelId": "UCe5mbpYA9Yym4lZTdj06G6Q",
-      "name": "氷乃渚",
-      "videoId": "exudoV5ypJw",
-      "start": "2026-12-19T13:33:45Z",
-      "startSource": "observed",
-      "title": "【歌枠】初見さん歓迎！もうすぐ誕生日じゃんっていう【氷乃渚 / ゆにれいど！】",
-      "game": null,
-      "peakViewers": 80,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-19T13:33:45Z",
-      "lastSeenAt": "2026-12-19T13:33:45Z",
-      "samples": [
-        [
-          "2026-12-19T13:33:45Z",
-          80
+          "2026-12-19T17:53:02Z",
+          4
         ]
       ]
     }
@@ -14885,12 +14799,7 @@
       "game": null,
       "peakViewers": 38,
       "avgViewers": 38.0,
-      "samples": [
-        [
-          "2026-11-04T08:07:52Z",
-          38
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -14907,12 +14816,7 @@
       "game": null,
       "peakViewers": 21,
       "avgViewers": 21.0,
-      "samples": [
-        [
-          "2026-11-04T08:07:52Z",
-          21
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -21057,6 +20961,138 @@
         [
           "2026-12-19T07:30:24Z",
           103
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCNGMMdEgYIUR6rC44v9aZ8w",
+      "name": "瀬尾カザリ",
+      "videoId": "jwxxfrh4r9k",
+      "videoUrl": "https://www.youtube.com/watch?v=jwxxfrh4r9k",
+      "start": "2026-12-19T13:33:45Z",
+      "end": "2026-12-19T17:53:02Z",
+      "minutes": 259.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【VCR STORY】＃６　そろそろイグナスください　【瀬尾カザリ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 18,
+      "avgViewers": 18.0,
+      "samples": [
+        [
+          "2026-12-19T13:33:45Z",
+          18
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "wGpg3q6uVtM",
+      "videoUrl": "https://www.youtube.com/watch?v=wGpg3q6uVtM",
+      "start": "2026-12-19T13:33:45Z",
+      "end": "2026-12-19T17:53:02Z",
+      "minutes": 259.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "〖 APEX 〗 Peace祭.ᐟ.ᐟ⭐︎FINALに進むためにがんばるぞお / えでのあてと！〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 171,
+      "avgViewers": 171.0,
+      "samples": [
+        [
+          "2026-12-19T13:33:45Z",
+          171
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+      "name": "甘音あむ",
+      "videoId": "o0CoFdrS2Ys",
+      "videoUrl": "https://www.youtube.com/watch?v=o0CoFdrS2Ys",
+      "start": "2026-12-19T13:33:45Z",
+      "end": "2026-12-19T17:53:02Z",
+      "minutes": 259.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 GTA5 #VCRSTORY 】# ④ 二日酔いでも、あむは働くぞ🍆🍆🍆【甘音あむ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 132,
+      "avgViewers": 132.0,
+      "samples": [
+        [
+          "2026-12-19T13:33:45Z",
+          132
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
+      "name": "メーメントヴァニタス",
+      "videoId": "R-P7vLphwmk",
+      "videoUrl": "https://www.youtube.com/watch?v=R-P7vLphwmk",
+      "start": "2026-12-19T13:33:45Z",
+      "end": "2026-12-19T17:53:02Z",
+      "minutes": 259.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#VCRSTORY】ep.6 音楽ライブしたくない？！【 #無原唱レコード / #メーメントヴァニタス 】",
+      "game": null,
+      "peakViewers": 642,
+      "avgViewers": 642.0,
+      "samples": [
+        [
+          "2026-12-19T13:33:45Z",
+          642
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC9jM73Rqa_4Ec4PknBHG9pQ",
+      "name": "十神仁",
+      "videoId": "MdDoxHgfBtw",
+      "videoUrl": "https://www.youtube.com/watch?v=MdDoxHgfBtw",
+      "start": "2026-12-19T13:33:45Z",
+      "end": "2026-12-19T17:53:02Z",
+      "minutes": 259.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【GTA6】 今日も悪いことをしていくぞー 【十神仁/ YUMENOS】",
+      "game": null,
+      "peakViewers": 7,
+      "avgViewers": 7.0,
+      "samples": [
+        [
+          "2026-12-19T13:33:45Z",
+          7
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCe5mbpYA9Yym4lZTdj06G6Q",
+      "name": "氷乃渚",
+      "videoId": "exudoV5ypJw",
+      "videoUrl": "https://www.youtube.com/watch?v=exudoV5ypJw",
+      "start": "2026-12-19T13:33:45Z",
+      "end": "2026-12-19T17:53:02Z",
+      "minutes": 259.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【歌枠】初見さん歓迎！もうすぐ誕生日じゃんっていう【氷乃渚 / ゆにれいど！】",
+      "game": null,
+      "peakViewers": 80,
+      "avgViewers": 80.0,
+      "samples": [
+        [
+          "2026-12-19T13:33:45Z",
+          80
         ]
       ],
       "isTargetGame": false
