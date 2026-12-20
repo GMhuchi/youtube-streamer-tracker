@@ -2,26 +2,22 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UC6FprWVXuULaY9mZOcqTe4A": {
-      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-      "name": "甘音あむ",
-      "videoId": "ez8SphRW6Pw",
-      "start": "2026-12-20T14:49:40Z",
+    "UC7W6gEF88kzL-mN8V_QxzVg": {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "0MIyHFqd0R0",
+      "start": "2026-12-20T22:10:53Z",
       "startSource": "observed",
-      "title": "【 GTA5 #VCRSTORY 】# ⑤ 🍆今日はなにする？街に行くぞー！【甘音あむ / ネオポルテ】",
+      "title": "【 朝活 / 雑談 】癒しボイスで朝から健康！☕～作業雑談～初見さん・ROM勢さんも大歓迎ですよ～！【埼凰リンネ / YUMENOS】#新人vtuber",
       "game": null,
-      "peakViewers": 141,
+      "peakViewers": 34,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-20T14:49:40Z",
-      "lastSeenAt": "2026-12-20T18:56:05Z",
+      "firstSeenAt": "2026-12-20T22:10:53Z",
+      "lastSeenAt": "2026-12-20T22:10:53Z",
       "samples": [
         [
-          "2026-12-20T14:49:40Z",
-          92
-        ],
-        [
-          "2026-12-20T18:56:05Z",
-          141
+          "2026-12-20T22:10:53Z",
+          34
         ]
       ]
     }
@@ -21460,6 +21456,32 @@
         [
           "2026-12-20T14:49:40Z",
           112
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+      "name": "甘音あむ",
+      "videoId": "ez8SphRW6Pw",
+      "videoUrl": "https://www.youtube.com/watch?v=ez8SphRW6Pw",
+      "start": "2026-12-20T14:49:40Z",
+      "end": "2026-12-20T22:10:53Z",
+      "minutes": 441.2,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 GTA5 #VCRSTORY 】# ⑤ 🍆今日はなにする？街に行くぞー！【甘音あむ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 141,
+      "avgViewers": 116.5,
+      "samples": [
+        [
+          "2026-12-20T14:49:40Z",
+          92
+        ],
+        [
+          "2026-12-20T18:56:05Z",
+          141
         ]
       ],
       "isTargetGame": false
