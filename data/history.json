@@ -2,24 +2,19 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UCXUu1nCtDMAbasD0wAK1cdw": {
-      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-      "name": "恋沼ミヤ",
-      "videoId": "ac_QGNEqr_0",
-      "start": "2026-12-21T07:40:14Z",
+    "UCJWTT5HZQbrkP1NUBwwVEbQ": {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "UyZc9DvPP-Q",
+      "start": "2026-12-21T17:15:45Z",
       "startSource": "observed",
-      "title": "【雑談】ひょこ。雑談っ！　 #恋沼ミヤ",
+      "title": "【作業雑談】11月にスパチャ・メンギフくれたみんなのお名前書きます！【望月ほぐの/ゆにれいど！】",
       "game": null,
-      "peakViewers": 46,
+      "peakViewers": null,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-21T07:40:14Z",
-      "lastSeenAt": "2026-12-21T07:40:14Z",
-      "samples": [
-        [
-          "2026-12-21T07:40:14Z",
-          46
-        ]
-      ]
+      "firstSeenAt": "2026-12-21T17:15:45Z",
+      "lastSeenAt": "2026-12-21T17:15:45Z",
+      "samples": []
     }
   },
   "sessions": [
@@ -21501,6 +21496,28 @@
         [
           "2026-12-21T01:20:59Z",
           71
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+      "name": "恋沼ミヤ",
+      "videoId": "ac_QGNEqr_0",
+      "videoUrl": "https://www.youtube.com/watch?v=ac_QGNEqr_0",
+      "start": "2026-12-21T07:40:14Z",
+      "end": "2026-12-21T17:15:45Z",
+      "minutes": 575.5,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【雑談】ひょこ。雑談っ！　 #恋沼ミヤ",
+      "game": null,
+      "peakViewers": 46,
+      "avgViewers": 46.0,
+      "samples": [
+        [
+          "2026-12-21T07:40:14Z",
+          46
         ]
       ],
       "isTargetGame": false
