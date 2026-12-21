@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:15:45Z",
+  "updatedAt": "2026-12-21T23:39:09Z",
   "timezone": "Asia/Seoul (UTC+9)",
   "windows": {
     "today": "오늘 00:00부터",
@@ -16,29 +16,29 @@
   ],
   "totals": {
     "today": {
-      "totalMinutes": 135.8,
+      "totalMinutes": 276.8,
       "gameMinutes": 0.0,
-      "totalHours": 2.26,
+      "totalHours": 4.61,
       "gameHours": 0.0,
-      "sessions": 2,
+      "sessions": 3,
       "avgViewers": 46.0,
-      "peakViewers": 46
+      "peakViewers": 863
     },
     "week": {
-      "totalMinutes": 4172.7,
+      "totalMinutes": 4461.0,
       "gameMinutes": 0.0,
-      "totalHours": 69.54,
+      "totalHours": 74.35,
       "gameHours": 0.0,
-      "sessions": 16,
+      "sessions": 17,
       "avgViewers": 137.1,
       "peakViewers": 977
     },
     "month": {
-      "totalMinutes": 91289.6,
+      "totalMinutes": 91577.9,
       "gameMinutes": 0.0,
-      "totalHours": 1521.49,
+      "totalHours": 1526.3,
       "gameHours": 0.0,
-      "sessions": 149,
+      "sessions": 150,
       "avgViewers": 145.9,
       "peakViewers": 977
     }
@@ -50,40 +50,57 @@
       "registered": true,
       "channelUrl": "https://www.youtube.com/channel/UCJWTT5HZQbrkP1NUBwwVEbQ",
       "isLive": true,
-      "liveSince": "2026-12-21T17:15:45Z",
-      "liveTitle": "【作業雑談】11月にスパチャ・メンギフくれたみんなのお名前書きます！【望月ほぐの/ゆにれいど！】",
-      "lastEnd": "2026-12-20T18:56:05Z",
-      "lastTitle": "【#VCRSTORY】Day8：生きる。【望月ほぐの/ゆにれいど！】",
+      "liveSince": "2026-12-21T23:39:09Z",
+      "liveTitle": "【朝活/雑談】#332［2026.12/22］火曜日の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
+      "lastEnd": "2026-12-21T17:21:04Z",
+      "lastTitle": "【作業雑談】11月にスパチャ・メンギフくれたみんなのお名前書きます！【望月ほぐの/ゆにれいど！】",
       "buckets": {
         "today": {
-          "totalMinutes": 0.0,
+          "totalMinutes": 141.1,
           "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": null,
-          "peakViewers": null
-        },
-        "week": {
-          "totalMinutes": 236.1,
-          "gameMinutes": 0.0,
-          "totalHours": 3.93,
+          "totalHours": 2.35,
           "gameHours": 0.0,
           "sessions": 2,
+          "avgViewers": 863.0,
+          "peakViewers": 863
+        },
+        "week": {
+          "totalMinutes": 524.4,
+          "gameMinutes": 0.0,
+          "totalHours": 8.74,
+          "gameHours": 0.0,
+          "sessions": 3,
           "avgViewers": 977.0,
           "peakViewers": 977
         },
         "month": {
-          "totalMinutes": 7139.8,
+          "totalMinutes": 7428.2,
           "gameMinutes": 0.0,
-          "totalHours": 119.0,
+          "totalHours": 123.8,
           "gameHours": 0.0,
-          "sessions": 13,
+          "sessions": 14,
           "avgViewers": 524.4,
           "peakViewers": 977
         }
       },
       "recentSessions": [
+        {
+          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+          "name": "望月ほぐの",
+          "videoId": "UyZc9DvPP-Q",
+          "videoUrl": "https://www.youtube.com/watch?v=UyZc9DvPP-Q",
+          "start": "2026-12-21T12:32:43Z",
+          "end": "2026-12-21T17:21:04Z",
+          "minutes": 288.4,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "【作業雑談】11月にスパチャ・メンギフくれたみんなのお名前書きます！【望月ほぐの/ゆにれいど！】",
+          "game": null,
+          "peakViewers": null,
+          "avgViewers": null,
+          "samples": [],
+          "isTargetGame": false
+        },
         {
           "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
           "name": "望月ほぐの",
@@ -146,12 +163,7 @@
           "game": null,
           "peakViewers": 712,
           "avgViewers": 712.0,
-          "samples": [
-            [
-              "2026-12-18T14:47:04Z",
-              712
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -221,30 +233,18 @@
           "avgViewers": 225.0,
           "samples": [],
           "isTargetGame": false
-        },
-        {
-          "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-          "name": "望月ほぐの",
-          "videoId": "RfErDe1p7c8",
-          "videoUrl": "https://www.youtube.com/watch?v=RfErDe1p7c8",
-          "start": "2026-12-06T12:29:05Z",
-          "end": "2026-12-06T20:51:07Z",
-          "minutes": 502.0,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【ポケモンチャンピオンズ】スカウトで出た新ポケ使ってランクマ行ってみたい！【望月ほぐの/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 11,
-          "avgViewers": 11.0,
-          "samples": [],
-          "isTargetGame": false
         }
       ],
-      "liveViewers": null,
-      "livePeakViewers": null,
-      "liveAvgViewers": null,
-      "liveSamples": [],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=UyZc9DvPP-Q"
+      "liveViewers": 863,
+      "livePeakViewers": 863,
+      "liveAvgViewers": 863.0,
+      "liveSamples": [
+        [
+          "2026-12-21T23:39:09Z",
+          863
+        ]
+      ],
+      "liveVideoUrl": "https://www.youtube.com/watch?v=yluzrHFfy5o"
     },
     {
       "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
@@ -4097,6 +4097,22 @@
   ],
   "recentSessions": [
     {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "UyZc9DvPP-Q",
+      "videoUrl": "https://www.youtube.com/watch?v=UyZc9DvPP-Q",
+      "start": "2026-12-21T12:32:43Z",
+      "end": "2026-12-21T17:21:04Z",
+      "minutes": 288.4,
+      "startSource": "youtube",
+      "endSource": "youtube",
+      "title": "【作業雑談】11月にスパチャ・メンギフくれたみんなのお名前書きます！【望月ほぐの/ゆにれいど！】",
+      "game": null,
+      "peakViewers": null,
+      "avgViewers": null,
+      "isTargetGame": false
+    },
+    {
       "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
       "name": "恋沼ミヤ",
       "videoId": "ac_QGNEqr_0",
@@ -5038,22 +5054,6 @@
       "game": null,
       "peakViewers": 80,
       "avgViewers": 80.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
-      "name": "日裏クロ",
-      "videoId": "oMemIOMj5RE",
-      "videoUrl": "https://www.youtube.com/watch?v=oMemIOMj5RE",
-      "start": "2026-12-17T14:28:00Z",
-      "end": "2026-12-17T22:53:07Z",
-      "minutes": 505.1,
-      "startSource": "observed",
-      "endSource": "observed",
-      "title": "【 VCRSTORY 】今日こそ犯罪まみれなんじゃないか！？Day5【日裏クロ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 46,
-      "avgViewers": 35.0,
       "isTargetGame": false
     }
   ]
