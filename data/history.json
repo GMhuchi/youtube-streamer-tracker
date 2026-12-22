@@ -1,7 +1,46 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {},
+  "open": {
+    "UC1_HUmjQShLtT_MuZjry3hQ": {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "j08ND2lIDSA",
+      "start": "2026-12-22T23:21:48Z",
+      "startSource": "observed",
+      "title": "【 poe2 】本日はのんびりHCでactの序盤を走っていく【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 18,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-22T23:21:48Z",
+      "lastSeenAt": "2026-12-22T23:21:48Z",
+      "samples": [
+        [
+          "2026-12-22T23:21:48Z",
+          18
+        ]
+      ]
+    },
+    "UC7W6gEF88kzL-mN8V_QxzVg": {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "peiDrDvZE7g",
+      "start": "2026-12-22T23:21:48Z",
+      "startSource": "observed",
+      "title": "【 朝活 / 雑談 】癒しボイスで朝から健康！☕～作業雑談～初見さん・ROM勢さんも大歓迎ですよ～！【埼凰リンネ / YUMENOS】#新人vtuber",
+      "game": null,
+      "peakViewers": 26,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-22T23:21:48Z",
+      "lastSeenAt": "2026-12-22T23:21:48Z",
+      "samples": [
+        [
+          "2026-12-22T23:21:48Z",
+          26
+        ]
+      ]
+    }
+  },
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -14977,12 +15016,7 @@
       "game": null,
       "peakViewers": 56,
       "avgViewers": 56.0,
-      "samples": [
-        [
-          "2026-11-07T15:37:54Z",
-          56
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -14999,12 +15033,7 @@
       "game": null,
       "peakViewers": 89,
       "avgViewers": 89.0,
-      "samples": [
-        [
-          "2026-11-07T15:37:54Z",
-          89
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15021,12 +15050,7 @@
       "game": null,
       "peakViewers": 68,
       "avgViewers": 68.0,
-      "samples": [
-        [
-          "2026-11-07T15:37:54Z",
-          68
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15043,12 +15067,7 @@
       "game": null,
       "peakViewers": 11,
       "avgViewers": 11.0,
-      "samples": [
-        [
-          "2026-11-07T15:37:54Z",
-          11
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15065,12 +15084,7 @@
       "game": null,
       "peakViewers": 52,
       "avgViewers": 52.0,
-      "samples": [
-        [
-          "2026-11-07T15:37:54Z",
-          52
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15087,12 +15101,7 @@
       "game": null,
       "peakViewers": 27,
       "avgViewers": 27.0,
-      "samples": [
-        [
-          "2026-11-07T15:37:54Z",
-          27
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15109,12 +15118,7 @@
       "game": null,
       "peakViewers": 6,
       "avgViewers": 6.0,
-      "samples": [
-        [
-          "2026-11-07T15:37:54Z",
-          6
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
