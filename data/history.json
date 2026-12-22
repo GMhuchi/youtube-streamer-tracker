@@ -2,22 +2,36 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UCJWTT5HZQbrkP1NUBwwVEbQ": {
-      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-      "name": "望月ほぐの",
-      "videoId": "yluzrHFfy5o",
-      "start": "2026-12-21T23:39:09Z",
+    "UC7W6gEF88kzL-mN8V_QxzVg": {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "VkLjqdtAsic",
+      "start": "2026-12-22T04:15:07Z",
       "startSource": "observed",
-      "title": "【朝活/雑談】#332［2026.12/22］火曜日の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
+      "title": "【 #プチプラネット 】#14 🌳完全初見の超癒し系！チル～く金策＆温泉街へようこそ！♨【埼凰リンネ / YUMENOS】 #新人vtuber",
       "game": null,
-      "peakViewers": 863,
+      "peakViewers": null,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-21T23:39:09Z",
-      "lastSeenAt": "2026-12-21T23:39:09Z",
+      "firstSeenAt": "2026-12-22T04:15:07Z",
+      "lastSeenAt": "2026-12-22T04:15:07Z",
+      "samples": []
+    },
+    "UCb8nGgTFAL6B5zOm060Ff3Q": {
+      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+      "name": "愁子",
+      "videoId": "ZHljFPy3rII",
+      "start": "2026-12-22T04:15:07Z",
+      "startSource": "observed",
+      "title": "Stray Children | ダウナーお姉さんがコドモたちの国へ…※ネタバレ注意 #愁子",
+      "game": null,
+      "peakViewers": 65,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-22T04:15:07Z",
+      "lastSeenAt": "2026-12-22T04:15:07Z",
       "samples": [
         [
-          "2026-12-21T23:39:09Z",
-          863
+          "2026-12-22T04:15:07Z",
+          65
         ]
       ]
     }
@@ -14946,12 +14960,7 @@
       "game": null,
       "peakViewers": 738,
       "avgViewers": 738.0,
-      "samples": [
-        [
-          "2026-11-06T22:49:11Z",
-          738
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -21507,6 +21516,28 @@
       "peakViewers": null,
       "avgViewers": null,
       "samples": [],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "yluzrHFfy5o",
+      "videoUrl": "https://www.youtube.com/watch?v=yluzrHFfy5o",
+      "start": "2026-12-21T23:39:09Z",
+      "end": "2026-12-22T04:15:07Z",
+      "minutes": 276.0,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【朝活/雑談】#332［2026.12/22］火曜日の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 863,
+      "avgViewers": 863.0,
+      "samples": [
+        [
+          "2026-12-21T23:39:09Z",
+          863
+        ]
+      ],
       "isTargetGame": false
     }
   ]
