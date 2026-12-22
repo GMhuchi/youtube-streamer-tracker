@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:46:01Z",
+  "updatedAt": "2026-12-22T18:19:34Z",
   "timezone": "Asia/Seoul (UTC+9)",
   "windows": {
     "today": "오늘 00:00부터",
@@ -16,30 +16,30 @@
   ],
   "totals": {
     "today": {
-      "totalMinutes": 1454.6,
+      "totalMinutes": 199.6,
       "gameMinutes": 0.0,
-      "totalHours": 24.24,
+      "totalHours": 3.33,
       "gameHours": 0.0,
-      "sessions": 6,
-      "avgViewers": 317.3,
-      "peakViewers": 863
+      "sessions": 1,
+      "avgViewers": 125.0,
+      "peakViewers": 125
     },
     "week": {
-      "totalMinutes": 5638.8,
+      "totalMinutes": 6032.3,
       "gameMinutes": 0.0,
-      "totalHours": 93.98,
+      "totalHours": 100.54,
       "gameHours": 0.0,
       "sessions": 20,
-      "avgViewers": 171.4,
+      "avgViewers": 167.9,
       "peakViewers": 977
     },
     "month": {
-      "totalMinutes": 92755.7,
+      "totalMinutes": 93149.3,
       "gameMinutes": 0.0,
-      "totalHours": 1545.93,
+      "totalHours": 1552.49,
       "gameHours": 0.0,
       "sessions": 153,
-      "avgViewers": 147.6,
+      "avgViewers": 147.5,
       "peakViewers": 977
     }
   },
@@ -49,41 +49,63 @@
       "name": "心白てと",
       "registered": true,
       "channelUrl": "https://www.youtube.com/channel/UCEtUOMEAuAMz8dor89rt2RA",
-      "isLive": true,
-      "liveSince": "2026-12-22T11:46:01Z",
-      "liveTitle": "〖 World of Warships 〗 視聴者参加型.ᐟ.ᐟ⭐︎みんなでやろう⁺₊✦〖 心白てと / ネオポルテ 〗",
-      "lastEnd": "2026-12-20T14:49:40Z",
-      "lastTitle": "〖 APEX 〗 Peace祭.ᐟ.ᐟ決勝にいって優勝するぞおお / えでのあてと！〖 心白てと / ネオポルテ 〗",
+      "isLive": false,
+      "liveSince": null,
+      "liveTitle": null,
+      "lastEnd": "2026-12-22T18:19:34Z",
+      "lastTitle": "〖 World of Warships 〗 視聴者参加型.ᐟ.ᐟ⭐︎みんなでやろう⁺₊✦〖 心白てと / ネオポルテ 〗",
       "buckets": {
         "today": {
-          "totalMinutes": 0.0,
+          "totalMinutes": 199.6,
           "gameMinutes": 0.0,
-          "totalHours": 0.0,
+          "totalHours": 3.33,
           "gameHours": 0.0,
           "sessions": 1,
           "avgViewers": 125.0,
           "peakViewers": 125
         },
         "week": {
-          "totalMinutes": 0.0,
+          "totalMinutes": 393.6,
           "gameMinutes": 0.0,
-          "totalHours": 0.0,
+          "totalHours": 6.56,
           "gameHours": 0.0,
           "sessions": 1,
           "avgViewers": 125.0,
           "peakViewers": 125
         },
         "month": {
-          "totalMinutes": 11442.8,
+          "totalMinutes": 11836.4,
           "gameMinutes": 0.0,
-          "totalHours": 190.71,
+          "totalHours": 197.27,
           "gameHours": 0.0,
           "sessions": 16,
-          "avgViewers": 303.7,
+          "avgViewers": 297.6,
           "peakViewers": 623
         }
       },
       "recentSessions": [
+        {
+          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+          "name": "心白てと",
+          "videoId": "QvRS0uoQ4Rw",
+          "videoUrl": "https://www.youtube.com/watch?v=QvRS0uoQ4Rw",
+          "start": "2026-12-22T11:46:01Z",
+          "end": "2026-12-22T18:19:34Z",
+          "minutes": 393.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〖 World of Warships 〗 視聴者参加型.ᐟ.ᐟ⭐︎みんなでやろう⁺₊✦〖 心白てと / ネオポルテ 〗",
+          "game": null,
+          "peakViewers": 125,
+          "avgViewers": 125.0,
+          "samples": [
+            [
+              "2026-12-22T11:46:01Z",
+              125
+            ]
+          ],
+          "isTargetGame": false
+        },
         {
           "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
           "name": "心白てと",
@@ -142,12 +164,7 @@
           "game": null,
           "peakViewers": 264,
           "avgViewers": 264.0,
-          "samples": [
-            [
-              "2026-12-18T14:47:04Z",
-              264
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -217,35 +234,8 @@
           "avgViewers": 189.0,
           "samples": [],
           "isTargetGame": false
-        },
-        {
-          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-          "name": "心白てと",
-          "videoId": "m8T5RMgjCEA",
-          "videoUrl": "https://www.youtube.com/watch?v=m8T5RMgjCEA",
-          "start": "2026-12-08T11:22:30Z",
-          "end": "2026-12-08T22:32:51Z",
-          "minutes": 670.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〖 APEX 〗 ダイヤ帯へGOGO.ᐟ.ᐟ⭐︎ / ととち、うーちゃん〖 心白てと / ネオポルテ 〗",
-          "game": null,
-          "peakViewers": 292,
-          "avgViewers": 292.0,
-          "samples": [],
-          "isTargetGame": false
         }
-      ],
-      "liveViewers": 125,
-      "livePeakViewers": 125,
-      "liveAvgViewers": 125.0,
-      "liveSamples": [
-        [
-          "2026-12-22T11:46:01Z",
-          125
-        ]
-      ],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=QvRS0uoQ4Rw"
+      ]
     },
     {
       "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
@@ -259,11 +249,11 @@
       "lastTitle": "【 #プチプラネット 】#14 🌳完全初見の超癒し系！チル～く金策＆温泉街へようこそ！♨【埼凰リンネ / YUMENOS】 #新人vtuber",
       "buckets": {
         "today": {
-          "totalMinutes": 450.9,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 7.51,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
+          "sessions": 0,
           "avgViewers": null,
           "peakViewers": null
         },
@@ -447,13 +437,13 @@
       "lastTitle": "【朝活/雑談】#332［2026.12/22］火曜日の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
       "buckets": {
         "today": {
-          "totalMinutes": 417.0,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 6.95,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 2,
-          "avgViewers": 863.0,
-          "peakViewers": 863
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 800.4,
@@ -1230,13 +1220,13 @@
       "lastTitle": "Stray Children | ダウナーお姉さんがコドモたちの国へ…※ネタバレ注意 #愁子",
       "buckets": {
         "today": {
-          "totalMinutes": 450.9,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 7.51,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 65.0,
-          "peakViewers": 65
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 830.1,
@@ -1616,13 +1606,13 @@
       "lastTitle": "【雑談】ひょこ。雑談っ！　 #恋沼ミヤ",
       "buckets": {
         "today": {
-          "totalMinutes": 135.8,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 2.26,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 46.0,
-          "peakViewers": 46
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 575.5,
@@ -4080,6 +4070,22 @@
   ],
   "recentSessions": [
     {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "QvRS0uoQ4Rw",
+      "videoUrl": "https://www.youtube.com/watch?v=QvRS0uoQ4Rw",
+      "start": "2026-12-22T11:46:01Z",
+      "end": "2026-12-22T18:19:34Z",
+      "minutes": 393.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "〖 World of Warships 〗 視聴者参加型.ᐟ.ᐟ⭐︎みんなでやろう⁺₊✦〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 125,
+      "avgViewers": 125.0,
+      "isTargetGame": false
+    },
+    {
       "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
       "name": "埼凰リンネ",
       "videoId": "VkLjqdtAsic",
@@ -5021,22 +5027,6 @@
       "game": null,
       "peakViewers": 84,
       "avgViewers": 84.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
-      "name": "埼凰リンネ",
-      "videoId": "OTAuH7M3s-k",
-      "videoUrl": "https://www.youtube.com/watch?v=OTAuH7M3s-k",
-      "start": "2026-12-17T14:28:00Z",
-      "end": "2026-12-17T19:13:49Z",
-      "minutes": 285.8,
-      "startSource": "observed",
-      "endSource": "observed",
-      "title": "【 #プチプラネット 】#9 🌳完全初見の超癒し系！チル～く金策！星の入り口どうしよう？【埼凰リンネ / YUMENOS】 #新人vtuber",
-      "game": null,
-      "peakViewers": 19,
-      "avgViewers": 19.0,
       "isTargetGame": false
     }
   ]

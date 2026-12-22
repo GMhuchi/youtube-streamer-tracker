@@ -1,27 +1,7 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {
-    "UCEtUOMEAuAMz8dor89rt2RA": {
-      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-      "name": "心白てと",
-      "videoId": "QvRS0uoQ4Rw",
-      "start": "2026-12-22T11:46:01Z",
-      "startSource": "observed",
-      "title": "〖 World of Warships 〗 視聴者参加型.ᐟ.ᐟ⭐︎みんなでやろう⁺₊✦〖 心白てと / ネオポルテ 〗",
-      "game": null,
-      "peakViewers": 125,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-22T11:46:01Z",
-      "lastSeenAt": "2026-12-22T11:46:01Z",
-      "samples": [
-        [
-          "2026-12-22T11:46:01Z",
-          125
-        ]
-      ]
-    }
-  },
+  "open": {},
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -14963,12 +14943,7 @@
       "game": null,
       "peakViewers": 23,
       "avgViewers": 23.0,
-      "samples": [
-        [
-          "2026-11-07T09:03:40Z",
-          23
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -14985,12 +14960,7 @@
       "game": null,
       "peakViewers": 8,
       "avgViewers": 8.0,
-      "samples": [
-        [
-          "2026-11-07T09:03:40Z",
-          8
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -21561,6 +21531,28 @@
         [
           "2026-12-22T04:15:07Z",
           65
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "QvRS0uoQ4Rw",
+      "videoUrl": "https://www.youtube.com/watch?v=QvRS0uoQ4Rw",
+      "start": "2026-12-22T11:46:01Z",
+      "end": "2026-12-22T18:19:34Z",
+      "minutes": 393.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "〖 World of Warships 〗 視聴者参加型.ᐟ.ᐟ⭐︎みんなでやろう⁺₊✦〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 125,
+      "avgViewers": 125.0,
+      "samples": [
+        [
+          "2026-12-22T11:46:01Z",
+          125
         ]
       ],
       "isTargetGame": false
