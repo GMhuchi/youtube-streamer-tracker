@@ -2,182 +2,6 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UCElYE3bfzjjmJ9xwjvro9Yw": {
-      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
-      "name": "日裏クロ",
-      "videoId": "jzRzSquA_6s",
-      "start": "2026-12-23T10:51:57Z",
-      "startSource": "observed",
-      "title": "【 VCRSTORY 】折り返し来たしギャング捕まえますか！！Day9【日裏クロ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 33,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-23T10:51:57Z",
-      "lastSeenAt": "2026-12-23T17:44:53Z",
-      "samples": [
-        [
-          "2026-12-23T10:51:57Z",
-          33
-        ],
-        [
-          "2026-12-23T17:44:53Z",
-          26
-        ]
-      ]
-    },
-    "UCJWTT5HZQbrkP1NUBwwVEbQ": {
-      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-      "name": "望月ほぐの",
-      "videoId": "NCUPPN4Yz9w",
-      "start": "2026-12-23T10:51:57Z",
-      "startSource": "observed",
-      "title": "【#VCRSTORY】Day9：サーバーお休み明けの街へ。【望月ほぐの/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 723,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-23T10:51:57Z",
-      "lastSeenAt": "2026-12-23T17:44:53Z",
-      "samples": [
-        [
-          "2026-12-23T10:51:57Z",
-          723
-        ],
-        [
-          "2026-12-23T17:44:53Z",
-          635
-        ]
-      ]
-    },
-    "UC_mXkuKyIkO1hYjSeMvbt5g": {
-      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
-      "name": "火狩夜れんま",
-      "videoId": "uK4aKf0ddas",
-      "start": "2026-12-23T10:51:57Z",
-      "startSource": "observed",
-      "title": "【 VCR STORY : #8 】目指せ半グレ勝利＆６億【ゆにれいど！/ 火狩夜れんま】",
-      "game": null,
-      "peakViewers": 149,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-23T10:51:57Z",
-      "lastSeenAt": "2026-12-23T17:44:53Z",
-      "samples": [
-        [
-          "2026-12-23T10:51:57Z",
-          149
-        ],
-        [
-          "2026-12-23T17:44:53Z",
-          101
-        ]
-      ]
-    },
-    "UCeTb2MQrm8UBChlecw7pQOA": {
-      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
-      "name": "赤彩みあ",
-      "videoId": "cza2VND2s9Q",
-      "start": "2026-12-23T10:51:57Z",
-      "startSource": "observed",
-      "title": "【 #VCRSTORY ￤9日目 】休み明けのあかいろポリス出勤～！🚔タイホするぞ～！【 すずみあ / 赤彩みあ 】",
-      "game": null,
-      "peakViewers": 467,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-23T10:51:57Z",
-      "lastSeenAt": "2026-12-23T17:44:53Z",
-      "samples": [
-        [
-          "2026-12-23T10:51:57Z",
-          467
-        ],
-        [
-          "2026-12-23T17:44:53Z",
-          239
-        ]
-      ]
-    },
-    "UCRY2TC7xV6N_q9Fsx4Mp2Pw": {
-      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
-      "name": "那和ツムグ",
-      "videoId": "upg1m7q_5do",
-      "start": "2026-12-23T10:51:57Z",
-      "startSource": "observed",
-      "title": "【#VCRSTORY】Day9 後半戦だぜHeeHee【YUMENOS/那和ツムグ】",
-      "game": null,
-      "peakViewers": 109,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-23T10:51:57Z",
-      "lastSeenAt": "2026-12-23T17:44:53Z",
-      "samples": [
-        [
-          "2026-12-23T10:51:57Z",
-          73
-        ],
-        [
-          "2026-12-23T17:44:53Z",
-          109
-        ]
-      ]
-    },
-    "UCXUu1nCtDMAbasD0wAK1cdw": {
-      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-      "name": "恋沼ミヤ",
-      "videoId": "y35Vhx9aTpU",
-      "start": "2026-12-23T10:51:57Z",
-      "startSource": "observed",
-      "title": "【歌枠/Singing】高評価500頑張って気持ちよくお知らせしたい👼　【 #恋沼ミヤ】",
-      "game": null,
-      "peakViewers": 36,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-23T10:51:57Z",
-      "lastSeenAt": "2026-12-23T17:44:53Z",
-      "samples": [
-        [
-          "2026-12-23T10:51:57Z",
-          29
-        ],
-        [
-          "2026-12-23T17:44:53Z",
-          36
-        ]
-      ]
-    },
-    "UCEtUOMEAuAMz8dor89rt2RA": {
-      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-      "name": "心白てと",
-      "videoId": "k_kVQzPOEKk",
-      "start": "2026-12-23T17:44:53Z",
-      "startSource": "observed",
-      "title": "〖 Valorant 〗 久々ヴァロ！ソロからの22時半頃からフルパだよ⁺₊✦〖 心白てと / ネオポルテ 〗",
-      "game": null,
-      "peakViewers": 218,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-23T17:44:53Z",
-      "lastSeenAt": "2026-12-23T17:44:53Z",
-      "samples": [
-        [
-          "2026-12-23T17:44:53Z",
-          218
-        ]
-      ]
-    },
-    "UC6FprWVXuULaY9mZOcqTe4A": {
-      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-      "name": "甘音あむ",
-      "videoId": "MJAMkykP5dQ",
-      "start": "2026-12-23T17:44:53Z",
-      "startSource": "observed",
-      "title": "ゆっくりしていってね【甘音あむ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 156,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-23T17:44:53Z",
-      "lastSeenAt": "2026-12-23T17:44:53Z",
-      "samples": [
-        [
-          "2026-12-23T17:44:53Z",
-          156
-        ]
-      ]
-    },
     "UC7W6gEF88kzL-mN8V_QxzVg": {
       "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
       "name": "埼凰リンネ",
@@ -186,33 +10,56 @@
       "startSource": "observed",
       "title": "【 #プチプラネット 】#16  🌳完全初見の超癒し系！雪見シーズンイベントの続き❄【埼凰リンネ / YUMENOS】 #新人vtuber",
       "game": null,
-      "peakViewers": 54,
+      "peakViewers": 64,
       "isTargetGame": false,
       "firstSeenAt": "2026-12-23T17:44:53Z",
-      "lastSeenAt": "2026-12-23T17:44:53Z",
+      "lastSeenAt": "2026-12-23T22:16:41Z",
       "samples": [
         [
           "2026-12-23T17:44:53Z",
           54
+        ],
+        [
+          "2026-12-23T22:16:41Z",
+          64
         ]
       ]
     },
-    "UCAS1tKQTTPVw4-TFnKTzvnw": {
-      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-      "name": "水上蒼太",
-      "videoId": "1VFYJOVaopg",
-      "start": "2026-12-23T17:44:53Z",
+    "UCEtUOMEAuAMz8dor89rt2RA": {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "2oNdaGkmaT0",
+      "start": "2026-12-23T22:16:41Z",
       "startSource": "observed",
-      "title": "【VCR STORY】Day7 休み明け、ふわ☆りぃむどうなっちまうんだ　【水上蒼太/ゆにれいど！】",
+      "title": "〖 てともに╎#14 〗 メリークリスマスイヴ🎵みんなクリスマスは何するの～！〖 心白てと / ネオポルテ 〗",
       "game": null,
-      "peakViewers": 45,
+      "peakViewers": 251,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-23T17:44:53Z",
-      "lastSeenAt": "2026-12-23T17:44:53Z",
+      "firstSeenAt": "2026-12-23T22:16:41Z",
+      "lastSeenAt": "2026-12-23T22:16:41Z",
       "samples": [
         [
-          "2026-12-23T17:44:53Z",
-          45
+          "2026-12-23T22:16:41Z",
+          251
+        ]
+      ]
+    },
+    "UC1_HUmjQShLtT_MuZjry3hQ": {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "hHhMpZKeKP0",
+      "start": "2026-12-23T22:16:41Z",
+      "startSource": "observed",
+      "title": "【 poe2 】act3~4 まで頑張る HC！【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 14,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-23T22:16:41Z",
+      "lastSeenAt": "2026-12-23T22:16:41Z",
+      "samples": [
+        [
+          "2026-12-23T22:16:41Z",
+          14
         ]
       ]
     }
@@ -15362,12 +15209,7 @@
       "game": null,
       "peakViewers": 35,
       "avgViewers": 35.0,
-      "samples": [
-        [
-          "2026-11-08T16:03:43Z",
-          35
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -21820,6 +21662,228 @@
         [
           "2026-12-23T10:51:57Z",
           838
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
+      "name": "日裏クロ",
+      "videoId": "jzRzSquA_6s",
+      "videoUrl": "https://www.youtube.com/watch?v=jzRzSquA_6s",
+      "start": "2026-12-23T10:51:57Z",
+      "end": "2026-12-23T22:16:41Z",
+      "minutes": 684.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 VCRSTORY 】折り返し来たしギャング捕まえますか！！Day9【日裏クロ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 33,
+      "avgViewers": 29.5,
+      "samples": [
+        [
+          "2026-12-23T10:51:57Z",
+          33
+        ],
+        [
+          "2026-12-23T17:44:53Z",
+          26
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "NCUPPN4Yz9w",
+      "videoUrl": "https://www.youtube.com/watch?v=NCUPPN4Yz9w",
+      "start": "2026-12-23T10:51:57Z",
+      "end": "2026-12-23T22:16:41Z",
+      "minutes": 684.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#VCRSTORY】Day9：サーバーお休み明けの街へ。【望月ほぐの/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 723,
+      "avgViewers": 679.0,
+      "samples": [
+        [
+          "2026-12-23T10:51:57Z",
+          723
+        ],
+        [
+          "2026-12-23T17:44:53Z",
+          635
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
+      "name": "火狩夜れんま",
+      "videoId": "uK4aKf0ddas",
+      "videoUrl": "https://www.youtube.com/watch?v=uK4aKf0ddas",
+      "start": "2026-12-23T10:51:57Z",
+      "end": "2026-12-23T22:16:41Z",
+      "minutes": 684.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 VCR STORY : #8 】目指せ半グレ勝利＆６億【ゆにれいど！/ 火狩夜れんま】",
+      "game": null,
+      "peakViewers": 149,
+      "avgViewers": 125.0,
+      "samples": [
+        [
+          "2026-12-23T10:51:57Z",
+          149
+        ],
+        [
+          "2026-12-23T17:44:53Z",
+          101
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
+      "name": "赤彩みあ",
+      "videoId": "cza2VND2s9Q",
+      "videoUrl": "https://www.youtube.com/watch?v=cza2VND2s9Q",
+      "start": "2026-12-23T10:51:57Z",
+      "end": "2026-12-23T22:16:41Z",
+      "minutes": 684.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 #VCRSTORY ￤9日目 】休み明けのあかいろポリス出勤～！🚔タイホするぞ～！【 すずみあ / 赤彩みあ 】",
+      "game": null,
+      "peakViewers": 467,
+      "avgViewers": 353.0,
+      "samples": [
+        [
+          "2026-12-23T10:51:57Z",
+          467
+        ],
+        [
+          "2026-12-23T17:44:53Z",
+          239
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
+      "name": "那和ツムグ",
+      "videoId": "upg1m7q_5do",
+      "videoUrl": "https://www.youtube.com/watch?v=upg1m7q_5do",
+      "start": "2026-12-23T10:51:57Z",
+      "end": "2026-12-23T22:16:41Z",
+      "minutes": 684.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#VCRSTORY】Day9 後半戦だぜHeeHee【YUMENOS/那和ツムグ】",
+      "game": null,
+      "peakViewers": 109,
+      "avgViewers": 91.0,
+      "samples": [
+        [
+          "2026-12-23T10:51:57Z",
+          73
+        ],
+        [
+          "2026-12-23T17:44:53Z",
+          109
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+      "name": "恋沼ミヤ",
+      "videoId": "y35Vhx9aTpU",
+      "videoUrl": "https://www.youtube.com/watch?v=y35Vhx9aTpU",
+      "start": "2026-12-23T10:51:57Z",
+      "end": "2026-12-23T22:16:41Z",
+      "minutes": 684.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【歌枠/Singing】高評価500頑張って気持ちよくお知らせしたい👼　【 #恋沼ミヤ】",
+      "game": null,
+      "peakViewers": 36,
+      "avgViewers": 32.5,
+      "samples": [
+        [
+          "2026-12-23T10:51:57Z",
+          29
+        ],
+        [
+          "2026-12-23T17:44:53Z",
+          36
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "k_kVQzPOEKk",
+      "videoUrl": "https://www.youtube.com/watch?v=k_kVQzPOEKk",
+      "start": "2026-12-23T17:44:53Z",
+      "end": "2026-12-23T22:16:41Z",
+      "minutes": 271.8,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "〖 Valorant 〗 久々ヴァロ！ソロからの22時半頃からフルパだよ⁺₊✦〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 218,
+      "avgViewers": 218.0,
+      "samples": [
+        [
+          "2026-12-23T17:44:53Z",
+          218
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+      "name": "甘音あむ",
+      "videoId": "MJAMkykP5dQ",
+      "videoUrl": "https://www.youtube.com/watch?v=MJAMkykP5dQ",
+      "start": "2026-12-23T17:44:53Z",
+      "end": "2026-12-23T22:16:41Z",
+      "minutes": 271.8,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "ゆっくりしていってね【甘音あむ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 156,
+      "avgViewers": 156.0,
+      "samples": [
+        [
+          "2026-12-23T17:44:53Z",
+          156
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+      "name": "水上蒼太",
+      "videoId": "1VFYJOVaopg",
+      "videoUrl": "https://www.youtube.com/watch?v=1VFYJOVaopg",
+      "start": "2026-12-23T17:44:53Z",
+      "end": "2026-12-23T22:16:41Z",
+      "minutes": 271.8,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【VCR STORY】Day7 休み明け、ふわ☆りぃむどうなっちまうんだ　【水上蒼太/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 45,
+      "avgViewers": 45.0,
+      "samples": [
+        [
+          "2026-12-23T17:44:53Z",
+          45
         ]
       ],
       "isTargetGame": false
