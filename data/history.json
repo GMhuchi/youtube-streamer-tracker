@@ -1,7 +1,84 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {},
+  "open": {
+    "UCJWTT5HZQbrkP1NUBwwVEbQ": {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "3q3ze0XCVMM",
+      "start": "2026-12-24T09:29:35Z",
+      "startSource": "observed",
+      "title": "【#VCRSTORY】Day10：メリークリスマスイブ。【望月ほぐの/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 812,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-24T09:29:35Z",
+      "lastSeenAt": "2026-12-24T09:29:35Z",
+      "samples": [
+        [
+          "2026-12-24T09:29:35Z",
+          812
+        ]
+      ]
+    },
+    "UCeTb2MQrm8UBChlecw7pQOA": {
+      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
+      "name": "赤彩みあ",
+      "videoId": "cnz33IEqWzA",
+      "start": "2026-12-24T09:29:35Z",
+      "startSource": "observed",
+      "title": "【 #VCRSTORY ￤10日目 】今日はラークと打ち合いを頑張ってみよう☝🏻🚨【 すずみあ / 赤彩みあ 】",
+      "game": null,
+      "peakViewers": 144,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-24T09:29:35Z",
+      "lastSeenAt": "2026-12-24T09:29:35Z",
+      "samples": [
+        [
+          "2026-12-24T09:29:35Z",
+          144
+        ]
+      ]
+    },
+    "UC7W6gEF88kzL-mN8V_QxzVg": {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "h3WynESFuHc",
+      "start": "2026-12-24T09:29:35Z",
+      "startSource": "observed",
+      "title": "【 #プチプラネット 】#17  🌳完全初見の超癒し系！あと2万で完全新築完成！貯めきるぞ💰【埼凰リンネ / YUMENOS】 #新人vtuber",
+      "game": null,
+      "peakViewers": 64,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-24T09:29:35Z",
+      "lastSeenAt": "2026-12-24T09:29:35Z",
+      "samples": [
+        [
+          "2026-12-24T09:29:35Z",
+          64
+        ]
+      ]
+    },
+    "UCXUu1nCtDMAbasD0wAK1cdw": {
+      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+      "name": "恋沼ミヤ",
+      "videoId": "GdR9Ai8gkAo",
+      "start": "2026-12-24T09:29:35Z",
+      "startSource": "observed",
+      "title": "【GTA６】第3章突入！躊躇なく悪いことしちゃう👿✌面白すぎる新作🔥　【#恋沼ミヤ】",
+      "game": null,
+      "peakViewers": 51,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-24T09:29:35Z",
+      "lastSeenAt": "2026-12-24T09:29:35Z",
+      "samples": [
+        [
+          "2026-12-24T09:29:35Z",
+          51
+        ]
+      ]
+    }
+  },
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
