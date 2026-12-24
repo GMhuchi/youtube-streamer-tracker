@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:16:41Z",
+  "updatedAt": "2026-12-24T02:45:38Z",
   "timezone": "Asia/Seoul (UTC+9)",
   "windows": {
     "today": "오늘 00:00부터",
@@ -16,30 +16,30 @@
   ],
   "totals": {
     "today": {
-      "totalMinutes": 4037.1,
+      "totalMinutes": 4946.8,
       "gameMinutes": 0.0,
-      "totalHours": 67.29,
+      "totalHours": 82.45,
       "gameHours": 0.0,
       "sessions": 14,
-      "avgViewers": 208.4,
+      "avgViewers": 187.3,
       "peakViewers": 838
     },
     "week": {
-      "totalMinutes": 12992.9,
+      "totalMinutes": 13961.8,
       "gameMinutes": 0.0,
-      "totalHours": 216.55,
+      "totalHours": 232.7,
       "gameHours": 0.0,
       "sessions": 36,
-      "avgViewers": 186.2,
+      "avgViewers": 179.3,
       "peakViewers": 977
     },
     "month": {
-      "totalMinutes": 100109.8,
+      "totalMinutes": 101078.7,
       "gameMinutes": 0.0,
-      "totalHours": 1668.5,
+      "totalHours": 1684.65,
       "gameHours": 0.0,
       "sessions": 169,
-      "avgViewers": 151.2,
+      "avgViewers": 150.6,
       "peakViewers": 977
     }
   },
@@ -49,41 +49,63 @@
       "name": "心白てと",
       "registered": true,
       "channelUrl": "https://www.youtube.com/channel/UCEtUOMEAuAMz8dor89rt2RA",
-      "isLive": true,
-      "liveSince": "2026-12-23T22:16:41Z",
-      "liveTitle": "〖 てともに╎#14 〗 メリークリスマスイヴ🎵みんなクリスマスは何するの～！〖 心白てと / ネオポルテ 〗",
-      "lastEnd": "2026-12-23T22:16:41Z",
-      "lastTitle": "〖 Valorant 〗 久々ヴァロ！ソロからの22時半頃からフルパだよ⁺₊✦〖 心白てと / ネオポルテ 〗",
+      "isLive": false,
+      "liveSince": null,
+      "liveTitle": null,
+      "lastEnd": "2026-12-24T01:51:50Z",
+      "lastTitle": "〖 てともに╎#14 〗 メリークリスマスイヴ🎵みんなクリスマスは何するの～！〖 心白てと / ネオポルテ 〗",
       "buckets": {
         "today": {
-          "totalMinutes": 271.8,
+          "totalMinutes": 532.6,
           "gameMinutes": 0.0,
-          "totalHours": 4.53,
+          "totalHours": 8.88,
           "gameHours": 0.0,
           "sessions": 2,
-          "avgViewers": 218.0,
+          "avgViewers": 234.2,
           "peakViewers": 251
         },
         "week": {
-          "totalMinutes": 665.4,
+          "totalMinutes": 926.2,
           "gameMinutes": 0.0,
-          "totalHours": 11.09,
+          "totalHours": 15.44,
           "gameHours": 0.0,
           "sessions": 3,
-          "avgViewers": 163.0,
+          "avgViewers": 187.8,
           "peakViewers": 251
         },
         "month": {
-          "totalMinutes": 12108.2,
+          "totalMinutes": 12369.0,
           "gameMinutes": 0.0,
-          "totalHours": 201.8,
+          "totalHours": 206.15,
           "gameHours": 0.0,
           "sessions": 18,
-          "avgViewers": 295.8,
+          "avgViewers": 294.8,
           "peakViewers": 623
         }
       },
       "recentSessions": [
+        {
+          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+          "name": "心白てと",
+          "videoId": "2oNdaGkmaT0",
+          "videoUrl": "https://www.youtube.com/watch?v=2oNdaGkmaT0",
+          "start": "2026-12-23T21:31:02Z",
+          "end": "2026-12-24T01:51:50Z",
+          "minutes": 260.8,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "〖 てともに╎#14 〗 メリークリスマスイヴ🎵みんなクリスマスは何するの～！〖 心白てと / ネオポルテ 〗",
+          "game": null,
+          "peakViewers": 251,
+          "avgViewers": 251.0,
+          "samples": [
+            [
+              "2026-12-23T22:16:41Z",
+              251
+            ]
+          ],
+          "isTargetGame": false
+        },
         {
           "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
           "name": "心白てと",
@@ -142,12 +164,7 @@
           "game": null,
           "peakViewers": 260,
           "avgViewers": 260.0,
-          "samples": [
-            [
-              "2026-12-20T08:37:49Z",
-              260
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -217,76 +234,75 @@
           "avgViewers": 426.0,
           "samples": [],
           "isTargetGame": false
-        },
-        {
-          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-          "name": "心白てと",
-          "videoId": "99PCIAVaBYI",
-          "videoUrl": "https://www.youtube.com/watch?v=99PCIAVaBYI",
-          "start": "2026-12-10T10:38:45Z",
-          "end": "2026-12-11T03:52:08Z",
-          "minutes": 1033.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〖 #心白てと4周年〗 今年もありがとう⁺₊✦お知らせいっぱい〖 心白てと / ネオポルテ 〗",
-          "game": null,
-          "peakViewers": 271,
-          "avgViewers": 271.0,
-          "samples": [],
-          "isTargetGame": false
         }
-      ],
-      "liveViewers": 251,
-      "livePeakViewers": 251,
-      "liveAvgViewers": 251.0,
-      "liveSamples": [
-        [
-          "2026-12-23T22:16:41Z",
-          251
-        ]
-      ],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=2oNdaGkmaT0"
+      ]
     },
     {
       "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
       "name": "埼凰リンネ",
       "registered": true,
       "channelUrl": "https://www.youtube.com/channel/UC7W6gEF88kzL-mN8V_QxzVg",
-      "isLive": true,
-      "liveSince": "2026-12-23T17:44:53Z",
-      "liveTitle": "【 #プチプラネット 】#16  🌳完全初見の超癒し系！雪見シーズンイベントの続き❄【埼凰リンネ / YUMENOS】 #新人vtuber",
-      "lastEnd": "2026-12-23T03:30:42Z",
-      "lastTitle": "【 朝活 / 雑談 】癒しボイスで朝から健康！☕～作業雑談～初見さん・ROM勢さんも大歓迎ですよ～！【埼凰リンネ / YUMENOS】#新人vtuber",
+      "isLive": false,
+      "liveSince": null,
+      "liveTitle": null,
+      "lastEnd": "2026-12-23T23:31:07Z",
+      "lastTitle": "【 #プチプラネット 】#16  🌳完全初見の超癒し系！雪見シーズンイベントの続き❄【埼凰リンネ / YUMENOS】 #新人vtuber",
       "buckets": {
         "today": {
-          "totalMinutes": 271.8,
+          "totalMinutes": 511.1,
           "gameMinutes": 0.0,
-          "totalHours": 4.53,
+          "totalHours": 8.52,
           "gameHours": 0.0,
           "sessions": 1,
           "avgViewers": 59.0,
           "peakViewers": 64
         },
         "week": {
-          "totalMinutes": 1397.8,
+          "totalMinutes": 1696.3,
           "gameMinutes": 0.0,
-          "totalHours": 23.3,
+          "totalHours": 28.27,
           "gameHours": 0.0,
           "sessions": 5,
-          "avgViewers": 45.3,
+          "avgViewers": 48.6,
           "peakViewers": 64
         },
         "month": {
-          "totalMinutes": 11084.1,
+          "totalMinutes": 11382.6,
           "gameMinutes": 0.0,
-          "totalHours": 184.74,
+          "totalHours": 189.71,
           "gameHours": 0.0,
           "sessions": 20,
-          "avgViewers": 40.1,
+          "avgViewers": 40.6,
           "peakViewers": 84
         }
       },
       "recentSessions": [
+        {
+          "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+          "name": "埼凰リンネ",
+          "videoId": "2wKsX__jYCA",
+          "videoUrl": "https://www.youtube.com/watch?v=2wKsX__jYCA",
+          "start": "2026-12-23T14:00:48Z",
+          "end": "2026-12-23T23:31:07Z",
+          "minutes": 570.3,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "【 #プチプラネット 】#16  🌳完全初見の超癒し系！雪見シーズンイベントの続き❄【埼凰リンネ / YUMENOS】 #新人vtuber",
+          "game": null,
+          "peakViewers": 64,
+          "avgViewers": 59.0,
+          "samples": [
+            [
+              "2026-12-23T17:44:53Z",
+              54
+            ],
+            [
+              "2026-12-23T22:16:41Z",
+              64
+            ]
+          ],
+          "isTargetGame": false
+        },
         {
           "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
           "name": "埼凰リンネ",
@@ -340,12 +356,7 @@
           "game": null,
           "peakViewers": 34,
           "avgViewers": 34.0,
-          "samples": [
-            [
-              "2026-12-20T22:10:53Z",
-              34
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -415,246 +426,8 @@
           "avgViewers": 16.0,
           "samples": [],
           "isTargetGame": false
-        },
-        {
-          "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
-          "name": "埼凰リンネ",
-          "videoId": "Deavn4dMu-c",
-          "videoUrl": "https://www.youtube.com/watch?v=Deavn4dMu-c",
-          "start": "2026-12-18T07:56:22Z",
-          "end": "2026-12-18T14:47:04Z",
-          "minutes": 410.7,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 #プチプラネット 】#10 🌳完全初見の超癒し系！チル～く金策＆水の都作成！【埼凰リンネ / YUMENOS】 #新人vtuber",
-          "game": null,
-          "peakViewers": 66,
-          "avgViewers": 66.0,
-          "samples": [],
-          "isTargetGame": false
         }
-      ],
-      "liveViewers": 64,
-      "livePeakViewers": 64,
-      "liveAvgViewers": 59.0,
-      "liveSamples": [
-        [
-          "2026-12-23T17:44:53Z",
-          54
-        ],
-        [
-          "2026-12-23T22:16:41Z",
-          64
-        ]
-      ],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=2wKsX__jYCA"
-    },
-    {
-      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-      "name": "グラニット",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UC1_HUmjQShLtT_MuZjry3hQ",
-      "isLive": true,
-      "liveSince": "2026-12-23T22:16:41Z",
-      "liveTitle": "【 poe2 】act3~4 まで頑張る HC！【グラニット/ゆにれいど！】",
-      "lastEnd": "2026-12-23T10:51:57Z",
-      "lastTitle": "【 poe2 】本日はのんびりHCでactの序盤を走っていく【グラニット/ゆにれいど！】",
-      "buckets": {
-        "today": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 14.0,
-          "peakViewers": 14
-        },
-        "week": {
-          "totalMinutes": 690.2,
-          "gameMinutes": 0.0,
-          "totalHours": 11.5,
-          "gameHours": 0.0,
-          "sessions": 2,
-          "avgViewers": 15.5,
-          "peakViewers": 18
-        },
-        "month": {
-          "totalMinutes": 5988.9,
-          "gameMinutes": 0.0,
-          "totalHours": 99.82,
-          "gameHours": 0.0,
-          "sessions": 9,
-          "avgViewers": 11.6,
-          "peakViewers": 18
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "j08ND2lIDSA",
-          "videoUrl": "https://www.youtube.com/watch?v=j08ND2lIDSA",
-          "start": "2026-12-22T23:21:48Z",
-          "end": "2026-12-23T10:51:57Z",
-          "minutes": 690.2,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 poe2 】本日はのんびりHCでactの序盤を走っていく【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 18,
-          "avgViewers": 15.5,
-          "samples": [
-            [
-              "2026-12-22T23:21:48Z",
-              18
-            ],
-            [
-              "2026-12-23T03:30:42Z",
-              13
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "P-UelU9B0zM",
-          "videoUrl": "https://www.youtube.com/watch?v=P-UelU9B0zM",
-          "start": "2026-12-20T08:37:49Z",
-          "end": "2026-12-20T14:49:40Z",
-          "minutes": 371.9,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 lol 】マスターに戻してシーズン終わらせるねん【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 9,
-          "avgViewers": 9.0,
-          "samples": [
-            [
-              "2026-12-20T08:37:49Z",
-              9
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "gyDNExiiCqU",
-          "videoUrl": "https://www.youtube.com/watch?v=gyDNExiiCqU",
-          "start": "2026-12-19T01:55:03Z",
-          "end": "2026-12-19T07:30:24Z",
-          "minutes": 335.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 ゼルダの伝説 時のオカリナ 】初見！倒すぜガノンドロフ！【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 10,
-          "avgViewers": 10.0,
-          "samples": [
-            [
-              "2026-12-19T01:55:03Z",
-              10
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "WqAOj8zYd-8",
-          "videoUrl": "https://www.youtube.com/watch?v=WqAOj8zYd-8",
-          "start": "2026-12-15T02:46:27Z",
-          "end": "2026-12-15T22:14:09Z",
-          "minutes": 1167.7,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 ゼルダの伝説 時のオカリナ 】初見！世界を救う…？俺に任せとけ【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 10,
-          "avgViewers": 10.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "vGZezLs_4MA",
-          "videoUrl": "https://www.youtube.com/watch?v=vGZezLs_4MA",
-          "start": "2026-12-10T10:38:45Z",
-          "end": "2026-12-11T03:52:08Z",
-          "minutes": 1033.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 ゼルダの伝説 時のオカリナ 】初見！大人になって荒廃した世界を救えるのか【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 18,
-          "avgViewers": 18.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "0JxcR1NBte0",
-          "videoUrl": "https://www.youtube.com/watch?v=0JxcR1NBte0",
-          "start": "2026-12-08T11:22:30Z",
-          "end": "2026-12-08T22:32:51Z",
-          "minutes": 670.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 Sloppy Forgeries 名画のつもり 】名画の模写の完成度を競え！ w/火狩夜れんま 聖ルナティア【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 8,
-          "avgViewers": 8.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "-44XBYFAmFQ",
-          "videoUrl": "https://www.youtube.com/watch?v=-44XBYFAmFQ",
-          "start": "2026-12-05T06:21:18Z",
-          "end": "2026-12-05T15:51:52Z",
-          "minutes": 570.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 Brick by Brick 】片づけに呼ばれたチル男 w/ぴりから【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 13,
-          "avgViewers": 13.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "gclVxfqFovA",
-          "videoUrl": "https://www.youtube.com/watch?v=gclVxfqFovA",
-          "start": "2026-12-03T13:07:47Z",
-          "end": "2026-12-04T08:17:21Z",
-          "minutes": 1149.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 ゼルダの伝説 時のオカリナ 】初見！ゾーラ族の鱗取りに行くぞ【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 8,
-          "avgViewers": 8.0,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ],
-      "liveViewers": 14,
-      "livePeakViewers": 14,
-      "liveAvgViewers": 14.0,
-      "liveSamples": [
-        [
-          "2026-12-23T22:16:41Z",
-          14
-        ]
-      ],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=hHhMpZKeKP0"
+      ]
     },
     {
       "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
@@ -1044,6 +817,203 @@
           "game": null,
           "peakViewers": 56,
           "avgViewers": 56.0,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ]
+    },
+    {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UC1_HUmjQShLtT_MuZjry3hQ",
+      "isLive": false,
+      "liveSince": null,
+      "liveTitle": null,
+      "lastEnd": "2026-12-24T01:53:04Z",
+      "lastTitle": "【 poe2 】act3~4 まで頑張る HC！【グラニット/ゆにれいど！】",
+      "buckets": {
+        "today": {
+          "totalMinutes": 409.6,
+          "gameMinutes": 0.0,
+          "totalHours": 6.83,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 14.0,
+          "peakViewers": 14
+        },
+        "week": {
+          "totalMinutes": 1099.8,
+          "gameMinutes": 0.0,
+          "totalHours": 18.33,
+          "gameHours": 0.0,
+          "sessions": 2,
+          "avgViewers": 14.9,
+          "peakViewers": 18
+        },
+        "month": {
+          "totalMinutes": 6398.6,
+          "gameMinutes": 0.0,
+          "totalHours": 106.64,
+          "gameHours": 0.0,
+          "sessions": 9,
+          "avgViewers": 11.8,
+          "peakViewers": 18
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "hHhMpZKeKP0",
+          "videoUrl": "https://www.youtube.com/watch?v=hHhMpZKeKP0",
+          "start": "2026-12-23T19:03:25Z",
+          "end": "2026-12-24T01:53:04Z",
+          "minutes": 409.6,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "【 poe2 】act3~4 まで頑張る HC！【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 14,
+          "avgViewers": 14.0,
+          "samples": [
+            [
+              "2026-12-23T22:16:41Z",
+              14
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "j08ND2lIDSA",
+          "videoUrl": "https://www.youtube.com/watch?v=j08ND2lIDSA",
+          "start": "2026-12-22T23:21:48Z",
+          "end": "2026-12-23T10:51:57Z",
+          "minutes": 690.2,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 poe2 】本日はのんびりHCでactの序盤を走っていく【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 18,
+          "avgViewers": 15.5,
+          "samples": [
+            [
+              "2026-12-22T23:21:48Z",
+              18
+            ],
+            [
+              "2026-12-23T03:30:42Z",
+              13
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "P-UelU9B0zM",
+          "videoUrl": "https://www.youtube.com/watch?v=P-UelU9B0zM",
+          "start": "2026-12-20T08:37:49Z",
+          "end": "2026-12-20T14:49:40Z",
+          "minutes": 371.9,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 lol 】マスターに戻してシーズン終わらせるねん【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 9,
+          "avgViewers": 9.0,
+          "samples": [
+            [
+              "2026-12-20T08:37:49Z",
+              9
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "gyDNExiiCqU",
+          "videoUrl": "https://www.youtube.com/watch?v=gyDNExiiCqU",
+          "start": "2026-12-19T01:55:03Z",
+          "end": "2026-12-19T07:30:24Z",
+          "minutes": 335.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 ゼルダの伝説 時のオカリナ 】初見！倒すぜガノンドロフ！【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 10,
+          "avgViewers": 10.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "WqAOj8zYd-8",
+          "videoUrl": "https://www.youtube.com/watch?v=WqAOj8zYd-8",
+          "start": "2026-12-15T02:46:27Z",
+          "end": "2026-12-15T22:14:09Z",
+          "minutes": 1167.7,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 ゼルダの伝説 時のオカリナ 】初見！世界を救う…？俺に任せとけ【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 10,
+          "avgViewers": 10.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "vGZezLs_4MA",
+          "videoUrl": "https://www.youtube.com/watch?v=vGZezLs_4MA",
+          "start": "2026-12-10T10:38:45Z",
+          "end": "2026-12-11T03:52:08Z",
+          "minutes": 1033.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 ゼルダの伝説 時のオカリナ 】初見！大人になって荒廃した世界を救えるのか【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 18,
+          "avgViewers": 18.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "0JxcR1NBte0",
+          "videoUrl": "https://www.youtube.com/watch?v=0JxcR1NBte0",
+          "start": "2026-12-08T11:22:30Z",
+          "end": "2026-12-08T22:32:51Z",
+          "minutes": 670.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 Sloppy Forgeries 名画のつもり 】名画の模写の完成度を競え！ w/火狩夜れんま 聖ルナティア【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 8,
+          "avgViewers": 8.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "-44XBYFAmFQ",
+          "videoUrl": "https://www.youtube.com/watch?v=-44XBYFAmFQ",
+          "start": "2026-12-05T06:21:18Z",
+          "end": "2026-12-05T15:51:52Z",
+          "minutes": 570.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 Brick by Brick 】片づけに呼ばれたチル男 w/ぴりから【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 13,
+          "avgViewers": 13.0,
           "samples": [],
           "isTargetGame": false
         }
@@ -4149,6 +4119,38 @@
     {
       "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
       "name": "心白てと",
+      "videoId": "2oNdaGkmaT0",
+      "videoUrl": "https://www.youtube.com/watch?v=2oNdaGkmaT0",
+      "start": "2026-12-23T21:31:02Z",
+      "end": "2026-12-24T01:51:50Z",
+      "minutes": 260.8,
+      "startSource": "youtube",
+      "endSource": "youtube",
+      "title": "〖 てともに╎#14 〗 メリークリスマスイヴ🎵みんなクリスマスは何するの～！〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 251,
+      "avgViewers": 251.0,
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "hHhMpZKeKP0",
+      "videoUrl": "https://www.youtube.com/watch?v=hHhMpZKeKP0",
+      "start": "2026-12-23T19:03:25Z",
+      "end": "2026-12-24T01:53:04Z",
+      "minutes": 409.6,
+      "startSource": "youtube",
+      "endSource": "youtube",
+      "title": "【 poe2 】act3~4 まで頑張る HC！【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 14,
+      "avgViewers": 14.0,
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
       "videoId": "k_kVQzPOEKk",
       "videoUrl": "https://www.youtube.com/watch?v=k_kVQzPOEKk",
       "start": "2026-12-23T17:44:53Z",
@@ -4192,6 +4194,22 @@
       "game": null,
       "peakViewers": 45,
       "avgViewers": 45.0,
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "2wKsX__jYCA",
+      "videoUrl": "https://www.youtube.com/watch?v=2wKsX__jYCA",
+      "start": "2026-12-23T14:00:48Z",
+      "end": "2026-12-23T23:31:07Z",
+      "minutes": 570.3,
+      "startSource": "youtube",
+      "endSource": "youtube",
+      "title": "【 #プチプラネット 】#16  🌳完全初見の超癒し系！雪見シーズンイベントの続き❄【埼凰リンネ / YUMENOS】 #新人vtuber",
+      "game": null,
+      "peakViewers": 64,
+      "avgViewers": 59.0,
       "isTargetGame": false
     },
     {
@@ -5056,54 +5074,6 @@
       "game": null,
       "peakViewers": 712,
       "avgViewers": 712.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
-      "name": "火狩夜れんま",
-      "videoId": "bmRCYl8URPo",
-      "videoUrl": "https://www.youtube.com/watch?v=bmRCYl8URPo",
-      "start": "2026-12-18T14:47:04Z",
-      "end": "2026-12-18T19:19:38Z",
-      "minutes": 272.6,
-      "startSource": "observed",
-      "endSource": "observed",
-      "title": "【 VCR STORY : #5 】エンジン代を稼ぎたい！【ゆにれいど！/ 火狩夜れんま】",
-      "game": null,
-      "peakViewers": 76,
-      "avgViewers": 76.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
-      "name": "赤彩みあ",
-      "videoId": "T3UAsuPDbOM",
-      "videoUrl": "https://www.youtube.com/watch?v=T3UAsuPDbOM",
-      "start": "2026-12-18T14:47:04Z",
-      "end": "2026-12-18T19:19:38Z",
-      "minutes": 272.6,
-      "startSource": "observed",
-      "endSource": "observed",
-      "title": "【 #VCRSTORY ￤6日目 】今日こそ強い車買ってタイホするぞ～～！！！🚨【 すずみあ / 赤彩みあ 】",
-      "game": null,
-      "peakViewers": 332,
-      "avgViewers": 332.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
-      "name": "那和ツムグ",
-      "videoId": "i0nqzPqcapM",
-      "videoUrl": "https://www.youtube.com/watch?v=i0nqzPqcapM",
-      "start": "2026-12-18T14:47:04Z",
-      "end": "2026-12-18T19:19:38Z",
-      "minutes": 272.6,
-      "startSource": "observed",
-      "endSource": "observed",
-      "title": "【#VCRSTORY】Day6 ひーひー！！！【YUMENOS/那和ツムグ】",
-      "game": null,
-      "peakViewers": 73,
-      "avgViewers": 73.0,
       "isTargetGame": false
     }
   ]

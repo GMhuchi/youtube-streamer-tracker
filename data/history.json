@@ -1,69 +1,7 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {
-    "UC7W6gEF88kzL-mN8V_QxzVg": {
-      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
-      "name": "埼凰リンネ",
-      "videoId": "2wKsX__jYCA",
-      "start": "2026-12-23T17:44:53Z",
-      "startSource": "observed",
-      "title": "【 #プチプラネット 】#16  🌳完全初見の超癒し系！雪見シーズンイベントの続き❄【埼凰リンネ / YUMENOS】 #新人vtuber",
-      "game": null,
-      "peakViewers": 64,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-23T17:44:53Z",
-      "lastSeenAt": "2026-12-23T22:16:41Z",
-      "samples": [
-        [
-          "2026-12-23T17:44:53Z",
-          54
-        ],
-        [
-          "2026-12-23T22:16:41Z",
-          64
-        ]
-      ]
-    },
-    "UCEtUOMEAuAMz8dor89rt2RA": {
-      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-      "name": "心白てと",
-      "videoId": "2oNdaGkmaT0",
-      "start": "2026-12-23T22:16:41Z",
-      "startSource": "observed",
-      "title": "〖 てともに╎#14 〗 メリークリスマスイヴ🎵みんなクリスマスは何するの～！〖 心白てと / ネオポルテ 〗",
-      "game": null,
-      "peakViewers": 251,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-23T22:16:41Z",
-      "lastSeenAt": "2026-12-23T22:16:41Z",
-      "samples": [
-        [
-          "2026-12-23T22:16:41Z",
-          251
-        ]
-      ]
-    },
-    "UC1_HUmjQShLtT_MuZjry3hQ": {
-      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-      "name": "グラニット",
-      "videoId": "hHhMpZKeKP0",
-      "start": "2026-12-23T22:16:41Z",
-      "startSource": "observed",
-      "title": "【 poe2 】act3~4 まで頑張る HC！【グラニット/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 14,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-23T22:16:41Z",
-      "lastSeenAt": "2026-12-23T22:16:41Z",
-      "samples": [
-        [
-          "2026-12-23T22:16:41Z",
-          14
-        ]
-      ]
-    }
-  },
+  "open": {},
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -21823,6 +21761,32 @@
       "isTargetGame": false
     },
     {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "2wKsX__jYCA",
+      "videoUrl": "https://www.youtube.com/watch?v=2wKsX__jYCA",
+      "start": "2026-12-23T14:00:48Z",
+      "end": "2026-12-23T23:31:07Z",
+      "minutes": 570.3,
+      "startSource": "youtube",
+      "endSource": "youtube",
+      "title": "【 #プチプラネット 】#16  🌳完全初見の超癒し系！雪見シーズンイベントの続き❄【埼凰リンネ / YUMENOS】 #新人vtuber",
+      "game": null,
+      "peakViewers": 64,
+      "avgViewers": 59.0,
+      "samples": [
+        [
+          "2026-12-23T17:44:53Z",
+          54
+        ],
+        [
+          "2026-12-23T22:16:41Z",
+          64
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
       "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
       "name": "心白てと",
       "videoId": "k_kVQzPOEKk",
@@ -21884,6 +21848,50 @@
         [
           "2026-12-23T17:44:53Z",
           45
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "hHhMpZKeKP0",
+      "videoUrl": "https://www.youtube.com/watch?v=hHhMpZKeKP0",
+      "start": "2026-12-23T19:03:25Z",
+      "end": "2026-12-24T01:53:04Z",
+      "minutes": 409.6,
+      "startSource": "youtube",
+      "endSource": "youtube",
+      "title": "【 poe2 】act3~4 まで頑張る HC！【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 14,
+      "avgViewers": 14.0,
+      "samples": [
+        [
+          "2026-12-23T22:16:41Z",
+          14
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "2oNdaGkmaT0",
+      "videoUrl": "https://www.youtube.com/watch?v=2oNdaGkmaT0",
+      "start": "2026-12-23T21:31:02Z",
+      "end": "2026-12-24T01:51:50Z",
+      "minutes": 260.8,
+      "startSource": "youtube",
+      "endSource": "youtube",
+      "title": "〖 てともに╎#14 〗 メリークリスマスイヴ🎵みんなクリスマスは何するの～！〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 251,
+      "avgViewers": 251.0,
+      "samples": [
+        [
+          "2026-12-23T22:16:41Z",
+          251
         ]
       ],
       "isTargetGame": false
