@@ -1,274 +1,7 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {
-    "UCEtUOMEAuAMz8dor89rt2RA": {
-      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-      "name": "心白てと",
-      "videoId": "u8Pg2Dv3SLc",
-      "start": "2026-12-25T15:59:02Z",
-      "startSource": "observed",
-      "title": "〖 プチプラネット 〗 まったりゲームをまた始めてしまう 〖 心白てと / ネオポルテ 〗",
-      "game": null,
-      "peakViewers": 162,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-25T15:59:02Z",
-      "lastSeenAt": "2026-12-25T15:59:02Z",
-      "samples": [
-        [
-          "2026-12-25T15:59:02Z",
-          162
-        ]
-      ]
-    },
-    "UCElYE3bfzjjmJ9xwjvro9Yw": {
-      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
-      "name": "日裏クロ",
-      "videoId": "o6geh1HOxaw",
-      "start": "2026-12-25T15:59:02Z",
-      "startSource": "observed",
-      "title": "【 VCRSTORY 】クリスマスも街でてんやわんや Day11【日裏クロ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 28,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-25T15:59:02Z",
-      "lastSeenAt": "2026-12-25T15:59:02Z",
-      "samples": [
-        [
-          "2026-12-25T15:59:02Z",
-          28
-        ]
-      ]
-    },
-    "UC6FprWVXuULaY9mZOcqTe4A": {
-      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-      "name": "甘音あむ",
-      "videoId": "y6o8zsSi-yo",
-      "start": "2026-12-25T15:59:02Z",
-      "startSource": "observed",
-      "title": "【 GTA5 #VCRSTORY 】# ⑦ ご依頼のイラスト！描きます！あむ参上！【甘音あむ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 83,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-25T15:59:02Z",
-      "lastSeenAt": "2026-12-25T15:59:02Z",
-      "samples": [
-        [
-          "2026-12-25T15:59:02Z",
-          83
-        ]
-      ]
-    },
-    "UCE4W22kKQQVdrA2KTiyZ_cA": {
-      "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
-      "name": "メーメントヴァニタス",
-      "videoId": "2WF7W1zcgx4",
-      "start": "2026-12-25T15:59:02Z",
-      "startSource": "observed",
-      "title": "【#VCRSTORY】ep.9 メリークリスマス🎄⛄【 #無原唱レコード / #メーメントヴァニタス 】",
-      "game": null,
-      "peakViewers": 743,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-25T15:59:02Z",
-      "lastSeenAt": "2026-12-25T15:59:02Z",
-      "samples": [
-        [
-          "2026-12-25T15:59:02Z",
-          743
-        ]
-      ]
-    },
-    "UC3Wxd3RwdF-3gwt-Bud0oEQ": {
-      "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
-      "name": "甘成じゅい",
-      "videoId": "MF6uSSSexH8",
-      "start": "2026-12-25T15:59:02Z",
-      "startSource": "observed",
-      "title": "〚​​Tidy Up The Christmas Shop 〛ショップを片付けてクリスマスを完成させるぞ！〚 甘成じゅい/ゆにれいど！ 〛",
-      "game": null,
-      "peakViewers": 59,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-25T15:59:02Z",
-      "lastSeenAt": "2026-12-25T15:59:02Z",
-      "samples": [
-        [
-          "2026-12-25T15:59:02Z",
-          59
-        ]
-      ]
-    },
-    "UCJWTT5HZQbrkP1NUBwwVEbQ": {
-      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-      "name": "望月ほぐの",
-      "videoId": "wp0tDIpmENc",
-      "start": "2026-12-25T15:59:02Z",
-      "startSource": "observed",
-      "title": "【#VCRSTORY】Day11：街でみんなと過ごすクリスマス。【望月ほぐの/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 670,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-25T15:59:02Z",
-      "lastSeenAt": "2026-12-25T15:59:02Z",
-      "samples": [
-        [
-          "2026-12-25T15:59:02Z",
-          670
-        ]
-      ]
-    },
-    "UC_mXkuKyIkO1hYjSeMvbt5g": {
-      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
-      "name": "火狩夜れんま",
-      "videoId": "zGfrmPgm47g",
-      "start": "2026-12-25T15:59:02Z",
-      "startSource": "observed",
-      "title": "【 VCR STORY : #10 】必要なものは全て揃ったﾚﾂｺﾞ【ゆにれいど！/ 火狩夜れんま】",
-      "game": null,
-      "peakViewers": 328,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-25T15:59:02Z",
-      "lastSeenAt": "2026-12-25T15:59:02Z",
-      "samples": [
-        [
-          "2026-12-25T15:59:02Z",
-          328
-        ]
-      ]
-    },
-    "UCeTb2MQrm8UBChlecw7pQOA": {
-      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
-      "name": "赤彩みあ",
-      "videoId": "vc4diRyS2fY",
-      "start": "2026-12-25T15:59:02Z",
-      "startSource": "observed",
-      "title": "【 #VCRSTORY ￤11日目 】あかいろサンタは良い子の為に街の平和を守るのじゃ🎅【 すずみあ / 赤彩みあ 】",
-      "game": null,
-      "peakViewers": 452,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-25T15:59:02Z",
-      "lastSeenAt": "2026-12-25T15:59:02Z",
-      "samples": [
-        [
-          "2026-12-25T15:59:02Z",
-          452
-        ]
-      ]
-    },
-    "UCRY2TC7xV6N_q9Fsx4Mp2Pw": {
-      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
-      "name": "那和ツムグ",
-      "videoId": "C7V8pl9z-q4",
-      "start": "2026-12-25T15:59:02Z",
-      "startSource": "observed",
-      "title": "【#VCRSTORY】Day11 曲にするぞ【YUMENOS/那和ツムグ】",
-      "game": null,
-      "peakViewers": 73,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-25T15:59:02Z",
-      "lastSeenAt": "2026-12-25T15:59:02Z",
-      "samples": [
-        [
-          "2026-12-25T15:59:02Z",
-          73
-        ]
-      ]
-    },
-    "UC7W6gEF88kzL-mN8V_QxzVg": {
-      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
-      "name": "埼凰リンネ",
-      "videoId": "ChFNB_LjrOc",
-      "start": "2026-12-25T15:59:02Z",
-      "startSource": "observed",
-      "title": "【 飲み雑談 】MerryChristmas🎄こんな日はクリスマスパーティ？いや忘年会です！ゲスト楓原アサヒ🍁【埼凰リンネ / YUMENOS】#新人vtuber",
-      "game": null,
-      "peakViewers": 42,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-25T15:59:02Z",
-      "lastSeenAt": "2026-12-25T15:59:02Z",
-      "samples": [
-        [
-          "2026-12-25T15:59:02Z",
-          42
-        ]
-      ]
-    },
-    "UCE0ETB-j-qiXQiKPIG-0tCA": {
-      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-      "name": "maŸUko",
-      "videoId": "iuaY-M9ftdM",
-      "start": "2026-12-25T15:59:02Z",
-      "startSource": "observed",
-      "title": "🟣12/25【 #GTA5  】＃25 苅宮、久々の起床 #リライフ【 maŸUko / #Vtuber 】",
-      "game": null,
-      "peakViewers": 9,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-25T15:59:02Z",
-      "lastSeenAt": "2026-12-25T15:59:02Z",
-      "samples": [
-        [
-          "2026-12-25T15:59:02Z",
-          9
-        ]
-      ]
-    },
-    "UCXUu1nCtDMAbasD0wAK1cdw": {
-      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-      "name": "恋沼ミヤ",
-      "videoId": "Sp2d66aQv9w",
-      "start": "2026-12-25T15:59:02Z",
-      "startSource": "observed",
-      "title": "【雑談】メリークリスマス🎄🎅ケーキ、お酒飲みながら雑談っ！お知らせもあるよ！　 #恋沼ミヤ",
-      "game": null,
-      "peakViewers": 60,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-25T15:59:02Z",
-      "lastSeenAt": "2026-12-25T15:59:02Z",
-      "samples": [
-        [
-          "2026-12-25T15:59:02Z",
-          60
-        ]
-      ]
-    },
-    "UCAS1tKQTTPVw4-TFnKTzvnw": {
-      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-      "name": "水上蒼太",
-      "videoId": "4ElRp_3VwqE",
-      "start": "2026-12-25T15:59:02Z",
-      "startSource": "observed",
-      "title": "【VCR STORY】Day9 メリークリスマス！！！！！！！！！【水上蒼太/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 48,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-25T15:59:02Z",
-      "lastSeenAt": "2026-12-25T15:59:02Z",
-      "samples": [
-        [
-          "2026-12-25T15:59:02Z",
-          48
-        ]
-      ]
-    },
-    "UC9jM73Rqa_4Ec4PknBHG9pQ": {
-      "channelId": "UC9jM73Rqa_4Ec4PknBHG9pQ",
-      "name": "十神仁",
-      "videoId": "Dosahmk_qqM",
-      "start": "2026-12-25T15:59:02Z",
-      "startSource": "observed",
-      "title": "【GTA6】 ルシアとの好感度最低チャンネルはこちらチャプター４ 【十神仁/ YUMENOS】",
-      "game": null,
-      "peakViewers": 7,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-25T15:59:02Z",
-      "lastSeenAt": "2026-12-25T15:59:02Z",
-      "samples": [
-        [
-          "2026-12-25T15:59:02Z",
-          7
-        ]
-      ]
-    }
-  },
+  "open": {},
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -15584,12 +15317,7 @@
       "game": null,
       "peakViewers": 70,
       "avgViewers": 70.0,
-      "samples": [
-        [
-          "2026-11-10T12:58:48Z",
-          70
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15606,12 +15334,7 @@
       "game": null,
       "peakViewers": 21,
       "avgViewers": 21.0,
-      "samples": [
-        [
-          "2026-11-10T12:58:48Z",
-          21
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15628,12 +15351,7 @@
       "game": null,
       "peakViewers": 32,
       "avgViewers": 32.0,
-      "samples": [
-        [
-          "2026-11-10T12:58:48Z",
-          32
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15650,12 +15368,7 @@
       "game": null,
       "peakViewers": 60,
       "avgViewers": 60.0,
-      "samples": [
-        [
-          "2026-11-10T12:58:48Z",
-          60
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15672,12 +15385,7 @@
       "game": null,
       "peakViewers": 82,
       "avgViewers": 82.0,
-      "samples": [
-        [
-          "2026-11-10T12:58:48Z",
-          82
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15694,12 +15402,7 @@
       "game": null,
       "peakViewers": 86,
       "avgViewers": 86.0,
-      "samples": [
-        [
-          "2026-11-10T12:58:48Z",
-          86
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15716,12 +15419,7 @@
       "game": null,
       "peakViewers": 11,
       "avgViewers": 11.0,
-      "samples": [
-        [
-          "2026-11-10T12:58:48Z",
-          11
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -22385,6 +22083,314 @@
       "samples": [
         [
           "2026-12-25T08:39:17Z",
+          7
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "u8Pg2Dv3SLc",
+      "videoUrl": "https://www.youtube.com/watch?v=u8Pg2Dv3SLc",
+      "start": "2026-12-25T15:59:02Z",
+      "end": "2026-12-25T21:14:40Z",
+      "minutes": 315.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "〖 プチプラネット 〗 まったりゲームをまた始めてしまう 〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 162,
+      "avgViewers": 162.0,
+      "samples": [
+        [
+          "2026-12-25T15:59:02Z",
+          162
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
+      "name": "日裏クロ",
+      "videoId": "o6geh1HOxaw",
+      "videoUrl": "https://www.youtube.com/watch?v=o6geh1HOxaw",
+      "start": "2026-12-25T15:59:02Z",
+      "end": "2026-12-25T21:14:40Z",
+      "minutes": 315.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 VCRSTORY 】クリスマスも街でてんやわんや Day11【日裏クロ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 28,
+      "avgViewers": 28.0,
+      "samples": [
+        [
+          "2026-12-25T15:59:02Z",
+          28
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+      "name": "甘音あむ",
+      "videoId": "y6o8zsSi-yo",
+      "videoUrl": "https://www.youtube.com/watch?v=y6o8zsSi-yo",
+      "start": "2026-12-25T15:59:02Z",
+      "end": "2026-12-25T21:14:40Z",
+      "minutes": 315.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 GTA5 #VCRSTORY 】# ⑦ ご依頼のイラスト！描きます！あむ参上！【甘音あむ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 83,
+      "avgViewers": 83.0,
+      "samples": [
+        [
+          "2026-12-25T15:59:02Z",
+          83
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
+      "name": "メーメントヴァニタス",
+      "videoId": "2WF7W1zcgx4",
+      "videoUrl": "https://www.youtube.com/watch?v=2WF7W1zcgx4",
+      "start": "2026-12-25T15:59:02Z",
+      "end": "2026-12-25T21:14:40Z",
+      "minutes": 315.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#VCRSTORY】ep.9 メリークリスマス🎄⛄【 #無原唱レコード / #メーメントヴァニタス 】",
+      "game": null,
+      "peakViewers": 743,
+      "avgViewers": 743.0,
+      "samples": [
+        [
+          "2026-12-25T15:59:02Z",
+          743
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
+      "name": "甘成じゅい",
+      "videoId": "MF6uSSSexH8",
+      "videoUrl": "https://www.youtube.com/watch?v=MF6uSSSexH8",
+      "start": "2026-12-25T15:59:02Z",
+      "end": "2026-12-25T21:14:40Z",
+      "minutes": 315.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "〚​​Tidy Up The Christmas Shop 〛ショップを片付けてクリスマスを完成させるぞ！〚 甘成じゅい/ゆにれいど！ 〛",
+      "game": null,
+      "peakViewers": 59,
+      "avgViewers": 59.0,
+      "samples": [
+        [
+          "2026-12-25T15:59:02Z",
+          59
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "wp0tDIpmENc",
+      "videoUrl": "https://www.youtube.com/watch?v=wp0tDIpmENc",
+      "start": "2026-12-25T15:59:02Z",
+      "end": "2026-12-25T21:14:40Z",
+      "minutes": 315.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#VCRSTORY】Day11：街でみんなと過ごすクリスマス。【望月ほぐの/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 670,
+      "avgViewers": 670.0,
+      "samples": [
+        [
+          "2026-12-25T15:59:02Z",
+          670
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
+      "name": "火狩夜れんま",
+      "videoId": "zGfrmPgm47g",
+      "videoUrl": "https://www.youtube.com/watch?v=zGfrmPgm47g",
+      "start": "2026-12-25T15:59:02Z",
+      "end": "2026-12-25T21:14:40Z",
+      "minutes": 315.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 VCR STORY : #10 】必要なものは全て揃ったﾚﾂｺﾞ【ゆにれいど！/ 火狩夜れんま】",
+      "game": null,
+      "peakViewers": 328,
+      "avgViewers": 328.0,
+      "samples": [
+        [
+          "2026-12-25T15:59:02Z",
+          328
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
+      "name": "赤彩みあ",
+      "videoId": "vc4diRyS2fY",
+      "videoUrl": "https://www.youtube.com/watch?v=vc4diRyS2fY",
+      "start": "2026-12-25T15:59:02Z",
+      "end": "2026-12-25T21:14:40Z",
+      "minutes": 315.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 #VCRSTORY ￤11日目 】あかいろサンタは良い子の為に街の平和を守るのじゃ🎅【 すずみあ / 赤彩みあ 】",
+      "game": null,
+      "peakViewers": 452,
+      "avgViewers": 452.0,
+      "samples": [
+        [
+          "2026-12-25T15:59:02Z",
+          452
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
+      "name": "那和ツムグ",
+      "videoId": "C7V8pl9z-q4",
+      "videoUrl": "https://www.youtube.com/watch?v=C7V8pl9z-q4",
+      "start": "2026-12-25T15:59:02Z",
+      "end": "2026-12-25T21:14:40Z",
+      "minutes": 315.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#VCRSTORY】Day11 曲にするぞ【YUMENOS/那和ツムグ】",
+      "game": null,
+      "peakViewers": 73,
+      "avgViewers": 73.0,
+      "samples": [
+        [
+          "2026-12-25T15:59:02Z",
+          73
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "ChFNB_LjrOc",
+      "videoUrl": "https://www.youtube.com/watch?v=ChFNB_LjrOc",
+      "start": "2026-12-25T15:59:02Z",
+      "end": "2026-12-25T21:14:40Z",
+      "minutes": 315.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 飲み雑談 】MerryChristmas🎄こんな日はクリスマスパーティ？いや忘年会です！ゲスト楓原アサヒ🍁【埼凰リンネ / YUMENOS】#新人vtuber",
+      "game": null,
+      "peakViewers": 42,
+      "avgViewers": 42.0,
+      "samples": [
+        [
+          "2026-12-25T15:59:02Z",
+          42
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+      "name": "maŸUko",
+      "videoId": "iuaY-M9ftdM",
+      "videoUrl": "https://www.youtube.com/watch?v=iuaY-M9ftdM",
+      "start": "2026-12-25T15:59:02Z",
+      "end": "2026-12-25T21:14:40Z",
+      "minutes": 315.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "🟣12/25【 #GTA5  】＃25 苅宮、久々の起床 #リライフ【 maŸUko / #Vtuber 】",
+      "game": null,
+      "peakViewers": 9,
+      "avgViewers": 9.0,
+      "samples": [
+        [
+          "2026-12-25T15:59:02Z",
+          9
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+      "name": "恋沼ミヤ",
+      "videoId": "Sp2d66aQv9w",
+      "videoUrl": "https://www.youtube.com/watch?v=Sp2d66aQv9w",
+      "start": "2026-12-25T15:59:02Z",
+      "end": "2026-12-25T21:14:40Z",
+      "minutes": 315.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【雑談】メリークリスマス🎄🎅ケーキ、お酒飲みながら雑談っ！お知らせもあるよ！　 #恋沼ミヤ",
+      "game": null,
+      "peakViewers": 60,
+      "avgViewers": 60.0,
+      "samples": [
+        [
+          "2026-12-25T15:59:02Z",
+          60
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+      "name": "水上蒼太",
+      "videoId": "4ElRp_3VwqE",
+      "videoUrl": "https://www.youtube.com/watch?v=4ElRp_3VwqE",
+      "start": "2026-12-25T15:59:02Z",
+      "end": "2026-12-25T21:14:40Z",
+      "minutes": 315.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【VCR STORY】Day9 メリークリスマス！！！！！！！！！【水上蒼太/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 48,
+      "avgViewers": 48.0,
+      "samples": [
+        [
+          "2026-12-25T15:59:02Z",
+          48
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC9jM73Rqa_4Ec4PknBHG9pQ",
+      "name": "十神仁",
+      "videoId": "Dosahmk_qqM",
+      "videoUrl": "https://www.youtube.com/watch?v=Dosahmk_qqM",
+      "start": "2026-12-25T15:59:02Z",
+      "end": "2026-12-25T21:14:40Z",
+      "minutes": 315.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【GTA6】 ルシアとの好感度最低チャンネルはこちらチャプター４ 【十神仁/ YUMENOS】",
+      "game": null,
+      "peakViewers": 7,
+      "avgViewers": 7.0,
+      "samples": [
+        [
+          "2026-12-25T15:59:02Z",
           7
         ]
       ],
