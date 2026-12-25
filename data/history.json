@@ -1,7 +1,46 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {},
+  "open": {
+    "UCeTb2MQrm8UBChlecw7pQOA": {
+      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
+      "name": "赤彩みあ",
+      "videoId": "0bgVqbwixQA",
+      "start": "2026-12-25T08:39:17Z",
+      "startSource": "observed",
+      "title": "【 歌枠 】メリクリなのでクリスマス曲たくさん歌うぞ～！🎄🎅✨【 すずみあ / 赤彩みあ 】",
+      "game": null,
+      "peakViewers": 559,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-25T08:39:17Z",
+      "lastSeenAt": "2026-12-25T08:39:17Z",
+      "samples": [
+        [
+          "2026-12-25T08:39:17Z",
+          559
+        ]
+      ]
+    },
+    "UCADIxr9ho7V60xs9gT9xWhA": {
+      "channelId": "UCADIxr9ho7V60xs9gT9xWhA",
+      "name": "輝 七瀬",
+      "videoId": "C6l3Am1SX-0",
+      "start": "2026-12-25T08:39:17Z",
+      "startSource": "observed",
+      "title": "【#進撃の巨人3 】進撃の巨人初心者が一匹残らず駆逐する！！ ※ネタバレ注意【 #輝七瀬 / RIONECTION 】#初見さん大歓迎",
+      "game": null,
+      "peakViewers": 7,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-25T08:39:17Z",
+      "lastSeenAt": "2026-12-25T08:39:17Z",
+      "samples": [
+        [
+          "2026-12-25T08:39:17Z",
+          7
+        ]
+      ]
+    }
+  },
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -15283,12 +15322,7 @@
       "game": null,
       "peakViewers": 702,
       "avgViewers": 702.0,
-      "samples": [
-        [
-          "2026-11-09T23:09:50Z",
-          702
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
