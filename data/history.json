@@ -1,7 +1,27 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {},
+  "open": {
+    "UC1_HUmjQShLtT_MuZjry3hQ": {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "riwbN57Fm4M",
+      "start": "2026-12-26T01:19:17Z",
+      "startSource": "observed",
+      "title": "【 poe2 】初見のACT5をSCで見に行く！【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 9,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-26T01:19:17Z",
+      "lastSeenAt": "2026-12-26T01:19:17Z",
+      "samples": [
+        [
+          "2026-12-26T01:19:17Z",
+          9
+        ]
+      ]
+    }
+  },
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -15436,16 +15456,7 @@
       "game": null,
       "peakViewers": 373,
       "avgViewers": 260.0,
-      "samples": [
-        [
-          "2026-11-10T12:58:48Z",
-          147
-        ],
-        [
-          "2026-11-10T20:24:37Z",
-          373
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {

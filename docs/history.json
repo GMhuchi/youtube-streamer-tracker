@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:14:40Z",
+  "updatedAt": "2026-12-26T01:19:17Z",
   "timezone": "Asia/Seoul (UTC+9)",
   "windows": {
     "today": "오늘 00:00부터",
@@ -20,7 +20,7 @@
       "gameMinutes": 0.0,
       "totalHours": 75.62,
       "gameHours": 0.0,
-      "sessions": 16,
+      "sessions": 17,
       "avgViewers": 199.7,
       "peakViewers": 743
     },
@@ -29,7 +29,7 @@
       "gameMinutes": 0.0,
       "totalHours": 388.54,
       "gameHours": 0.0,
-      "sessions": 62,
+      "sessions": 63,
       "avgViewers": 193.8,
       "peakViewers": 977
     },
@@ -38,12 +38,219 @@
       "gameMinutes": 0.0,
       "totalHours": 1840.49,
       "gameHours": 0.0,
-      "sessions": 195,
+      "sessions": 196,
       "avgViewers": 156.1,
       "peakViewers": 977
     }
   },
   "channels": [
+    {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UC1_HUmjQShLtT_MuZjry3hQ",
+      "isLive": true,
+      "liveSince": "2026-12-26T01:19:17Z",
+      "liveTitle": "【 poe2 】初見のACT5をSCで見に行く！【グラニット/ゆにれいど！】",
+      "lastEnd": "2026-12-24T01:53:04Z",
+      "lastTitle": "【 poe2 】act3~4 まで頑張る HC！【グラニット/ゆにれいど！】",
+      "buckets": {
+        "today": {
+          "totalMinutes": 0.0,
+          "gameMinutes": 0.0,
+          "totalHours": 0.0,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 9.0,
+          "peakViewers": 9
+        },
+        "week": {
+          "totalMinutes": 1099.8,
+          "gameMinutes": 0.0,
+          "totalHours": 18.33,
+          "gameHours": 0.0,
+          "sessions": 3,
+          "avgViewers": 14.9,
+          "peakViewers": 18
+        },
+        "month": {
+          "totalMinutes": 6398.6,
+          "gameMinutes": 0.0,
+          "totalHours": 106.64,
+          "gameHours": 0.0,
+          "sessions": 10,
+          "avgViewers": 11.8,
+          "peakViewers": 18
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "hHhMpZKeKP0",
+          "videoUrl": "https://www.youtube.com/watch?v=hHhMpZKeKP0",
+          "start": "2026-12-23T19:03:25Z",
+          "end": "2026-12-24T01:53:04Z",
+          "minutes": 409.6,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "【 poe2 】act3~4 まで頑張る HC！【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 14,
+          "avgViewers": 14.0,
+          "samples": [
+            [
+              "2026-12-23T22:16:41Z",
+              14
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "j08ND2lIDSA",
+          "videoUrl": "https://www.youtube.com/watch?v=j08ND2lIDSA",
+          "start": "2026-12-22T23:21:48Z",
+          "end": "2026-12-23T10:51:57Z",
+          "minutes": 690.2,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 poe2 】本日はのんびりHCでactの序盤を走っていく【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 18,
+          "avgViewers": 15.5,
+          "samples": [
+            [
+              "2026-12-22T23:21:48Z",
+              18
+            ],
+            [
+              "2026-12-23T03:30:42Z",
+              13
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "P-UelU9B0zM",
+          "videoUrl": "https://www.youtube.com/watch?v=P-UelU9B0zM",
+          "start": "2026-12-20T08:37:49Z",
+          "end": "2026-12-20T14:49:40Z",
+          "minutes": 371.9,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 lol 】マスターに戻してシーズン終わらせるねん【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 9,
+          "avgViewers": 9.0,
+          "samples": [
+            [
+              "2026-12-20T08:37:49Z",
+              9
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "gyDNExiiCqU",
+          "videoUrl": "https://www.youtube.com/watch?v=gyDNExiiCqU",
+          "start": "2026-12-19T01:55:03Z",
+          "end": "2026-12-19T07:30:24Z",
+          "minutes": 335.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 ゼルダの伝説 時のオカリナ 】初見！倒すぜガノンドロフ！【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 10,
+          "avgViewers": 10.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "WqAOj8zYd-8",
+          "videoUrl": "https://www.youtube.com/watch?v=WqAOj8zYd-8",
+          "start": "2026-12-15T02:46:27Z",
+          "end": "2026-12-15T22:14:09Z",
+          "minutes": 1167.7,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 ゼルダの伝説 時のオカリナ 】初見！世界を救う…？俺に任せとけ【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 10,
+          "avgViewers": 10.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "vGZezLs_4MA",
+          "videoUrl": "https://www.youtube.com/watch?v=vGZezLs_4MA",
+          "start": "2026-12-10T10:38:45Z",
+          "end": "2026-12-11T03:52:08Z",
+          "minutes": 1033.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 ゼルダの伝説 時のオカリナ 】初見！大人になって荒廃した世界を救えるのか【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 18,
+          "avgViewers": 18.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "0JxcR1NBte0",
+          "videoUrl": "https://www.youtube.com/watch?v=0JxcR1NBte0",
+          "start": "2026-12-08T11:22:30Z",
+          "end": "2026-12-08T22:32:51Z",
+          "minutes": 670.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 Sloppy Forgeries 名画のつもり 】名画の模写の完成度を競え！ w/火狩夜れんま 聖ルナティア【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 8,
+          "avgViewers": 8.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "-44XBYFAmFQ",
+          "videoUrl": "https://www.youtube.com/watch?v=-44XBYFAmFQ",
+          "start": "2026-12-05T06:21:18Z",
+          "end": "2026-12-05T15:51:52Z",
+          "minutes": 570.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 Brick by Brick 】片づけに呼ばれたチル男 w/ぴりから【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 13,
+          "avgViewers": 13.0,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ],
+      "liveViewers": 9,
+      "livePeakViewers": 9,
+      "liveAvgViewers": 9.0,
+      "liveSamples": [
+        [
+          "2026-12-26T01:19:17Z",
+          9
+        ]
+      ],
+      "liveVideoUrl": "https://www.youtube.com/watch?v=riwbN57Fm4M"
+    },
     {
       "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
       "name": "心白てと",
@@ -1217,203 +1424,6 @@
           "game": null,
           "peakViewers": 12,
           "avgViewers": 12.0,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ]
-    },
-    {
-      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-      "name": "グラニット",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UC1_HUmjQShLtT_MuZjry3hQ",
-      "isLive": false,
-      "liveSince": null,
-      "liveTitle": null,
-      "lastEnd": "2026-12-24T01:53:04Z",
-      "lastTitle": "【 poe2 】act3~4 まで頑張る HC！【グラニット/ゆにれいど！】",
-      "buckets": {
-        "today": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 0,
-          "avgViewers": null,
-          "peakViewers": null
-        },
-        "week": {
-          "totalMinutes": 1099.8,
-          "gameMinutes": 0.0,
-          "totalHours": 18.33,
-          "gameHours": 0.0,
-          "sessions": 2,
-          "avgViewers": 14.9,
-          "peakViewers": 18
-        },
-        "month": {
-          "totalMinutes": 6398.6,
-          "gameMinutes": 0.0,
-          "totalHours": 106.64,
-          "gameHours": 0.0,
-          "sessions": 9,
-          "avgViewers": 11.8,
-          "peakViewers": 18
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "hHhMpZKeKP0",
-          "videoUrl": "https://www.youtube.com/watch?v=hHhMpZKeKP0",
-          "start": "2026-12-23T19:03:25Z",
-          "end": "2026-12-24T01:53:04Z",
-          "minutes": 409.6,
-          "startSource": "youtube",
-          "endSource": "youtube",
-          "title": "【 poe2 】act3~4 まで頑張る HC！【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 14,
-          "avgViewers": 14.0,
-          "samples": [
-            [
-              "2026-12-23T22:16:41Z",
-              14
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "j08ND2lIDSA",
-          "videoUrl": "https://www.youtube.com/watch?v=j08ND2lIDSA",
-          "start": "2026-12-22T23:21:48Z",
-          "end": "2026-12-23T10:51:57Z",
-          "minutes": 690.2,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 poe2 】本日はのんびりHCでactの序盤を走っていく【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 18,
-          "avgViewers": 15.5,
-          "samples": [
-            [
-              "2026-12-22T23:21:48Z",
-              18
-            ],
-            [
-              "2026-12-23T03:30:42Z",
-              13
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "P-UelU9B0zM",
-          "videoUrl": "https://www.youtube.com/watch?v=P-UelU9B0zM",
-          "start": "2026-12-20T08:37:49Z",
-          "end": "2026-12-20T14:49:40Z",
-          "minutes": 371.9,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 lol 】マスターに戻してシーズン終わらせるねん【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 9,
-          "avgViewers": 9.0,
-          "samples": [
-            [
-              "2026-12-20T08:37:49Z",
-              9
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "gyDNExiiCqU",
-          "videoUrl": "https://www.youtube.com/watch?v=gyDNExiiCqU",
-          "start": "2026-12-19T01:55:03Z",
-          "end": "2026-12-19T07:30:24Z",
-          "minutes": 335.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 ゼルダの伝説 時のオカリナ 】初見！倒すぜガノンドロフ！【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 10,
-          "avgViewers": 10.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "WqAOj8zYd-8",
-          "videoUrl": "https://www.youtube.com/watch?v=WqAOj8zYd-8",
-          "start": "2026-12-15T02:46:27Z",
-          "end": "2026-12-15T22:14:09Z",
-          "minutes": 1167.7,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 ゼルダの伝説 時のオカリナ 】初見！世界を救う…？俺に任せとけ【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 10,
-          "avgViewers": 10.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "vGZezLs_4MA",
-          "videoUrl": "https://www.youtube.com/watch?v=vGZezLs_4MA",
-          "start": "2026-12-10T10:38:45Z",
-          "end": "2026-12-11T03:52:08Z",
-          "minutes": 1033.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 ゼルダの伝説 時のオカリナ 】初見！大人になって荒廃した世界を救えるのか【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 18,
-          "avgViewers": 18.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "0JxcR1NBte0",
-          "videoUrl": "https://www.youtube.com/watch?v=0JxcR1NBte0",
-          "start": "2026-12-08T11:22:30Z",
-          "end": "2026-12-08T22:32:51Z",
-          "minutes": 670.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 Sloppy Forgeries 名画のつもり 】名画の模写の完成度を競え！ w/火狩夜れんま 聖ルナティア【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 8,
-          "avgViewers": 8.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "-44XBYFAmFQ",
-          "videoUrl": "https://www.youtube.com/watch?v=-44XBYFAmFQ",
-          "start": "2026-12-05T06:21:18Z",
-          "end": "2026-12-05T15:51:52Z",
-          "minutes": 570.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 Brick by Brick 】片づけに呼ばれたチル男 w/ぴりから【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 13,
-          "avgViewers": 13.0,
           "samples": [],
           "isTargetGame": false
         }
