@@ -2,26 +2,22 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UCElYE3bfzjjmJ9xwjvro9Yw": {
-      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
-      "name": "日裏クロ",
-      "videoId": "aLIwNaTDCI4",
-      "start": "2026-12-26T14:23:22Z",
+    "UC1_HUmjQShLtT_MuZjry3hQ": {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "GIa695uOy7Q",
+      "start": "2026-12-26T22:44:58Z",
       "startSource": "observed",
-      "title": "【 VCRSTORY 】街にはクリスマス来たけど俺には来ていない Day12【日裏クロ / ネオポルテ】",
+      "title": "【 poe2 】HC act5まじで慎重に大胆に【グラニット/ゆにれいど！】",
       "game": null,
-      "peakViewers": 48,
+      "peakViewers": 9,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-26T14:23:22Z",
-      "lastSeenAt": "2026-12-26T19:00:34Z",
+      "firstSeenAt": "2026-12-26T22:44:58Z",
+      "lastSeenAt": "2026-12-26T22:44:58Z",
       "samples": [
         [
-          "2026-12-26T14:23:22Z",
-          48
-        ],
-        [
-          "2026-12-26T19:00:34Z",
-          45
+          "2026-12-26T22:44:58Z",
+          9
         ]
       ]
     }
@@ -15511,12 +15507,7 @@
       "game": null,
       "peakViewers": 29,
       "avgViewers": 29.0,
-      "samples": [
-        [
-          "2026-11-11T15:25:07Z",
-          29
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15533,12 +15524,7 @@
       "game": null,
       "peakViewers": 405,
       "avgViewers": 405.0,
-      "samples": [
-        [
-          "2026-11-11T15:25:07Z",
-          405
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15555,12 +15541,7 @@
       "game": null,
       "peakViewers": 24,
       "avgViewers": 24.0,
-      "samples": [
-        [
-          "2026-11-11T15:25:07Z",
-          24
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15577,12 +15558,7 @@
       "game": null,
       "peakViewers": 13,
       "avgViewers": 13.0,
-      "samples": [
-        [
-          "2026-11-11T15:25:07Z",
-          13
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15599,12 +15575,7 @@
       "game": null,
       "peakViewers": 6,
       "avgViewers": 6.0,
-      "samples": [
-        [
-          "2026-11-11T15:25:07Z",
-          6
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15621,12 +15592,7 @@
       "game": null,
       "peakViewers": 33,
       "avgViewers": 33.0,
-      "samples": [
-        [
-          "2026-11-11T15:25:07Z",
-          33
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -22710,6 +22676,32 @@
         [
           "2026-12-26T14:23:22Z",
           61
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
+      "name": "日裏クロ",
+      "videoId": "aLIwNaTDCI4",
+      "videoUrl": "https://www.youtube.com/watch?v=aLIwNaTDCI4",
+      "start": "2026-12-26T14:23:22Z",
+      "end": "2026-12-26T22:44:58Z",
+      "minutes": 501.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 VCRSTORY 】街にはクリスマス来たけど俺には来ていない Day12【日裏クロ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 48,
+      "avgViewers": 46.5,
+      "samples": [
+        [
+          "2026-12-26T14:23:22Z",
+          48
+        ],
+        [
+          "2026-12-26T19:00:34Z",
+          45
         ]
       ],
       "isTargetGame": false
