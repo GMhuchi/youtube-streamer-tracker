@@ -2,64 +2,41 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UC1_HUmjQShLtT_MuZjry3hQ": {
-      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-      "name": "グラニット",
-      "videoId": "GIa695uOy7Q",
-      "start": "2026-12-26T22:44:58Z",
+    "UCADIxr9ho7V60xs9gT9xWhA": {
+      "channelId": "UCADIxr9ho7V60xs9gT9xWhA",
+      "name": "輝 七瀬",
+      "videoId": "seEFDM0orhQ",
+      "start": "2026-12-27T08:37:18Z",
       "startSource": "observed",
-      "title": "【 poe2 】HC act5まじで慎重に大胆に【グラニット/ゆにれいど！】",
+      "title": "【#進撃の巨人3 】進撃の巨人初心者が一匹残らず駆逐する！！ ※ネタバレ注意【 #輝七瀬 / RIONECTION 】#初見さん大歓迎",
       "game": null,
-      "peakViewers": 13,
+      "peakViewers": 5,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-26T22:44:58Z",
-      "lastSeenAt": "2026-12-27T01:58:40Z",
+      "firstSeenAt": "2026-12-27T08:37:18Z",
+      "lastSeenAt": "2026-12-27T08:37:18Z",
       "samples": [
         [
-          "2026-12-26T22:44:58Z",
-          9
-        ],
-        [
-          "2026-12-27T01:58:40Z",
-          13
+          "2026-12-27T08:37:18Z",
+          5
         ]
       ]
     },
-    "UCEtUOMEAuAMz8dor89rt2RA": {
-      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-      "name": "心白てと",
-      "videoId": "0dGlf5Dj37I",
-      "start": "2026-12-27T01:58:40Z",
+    "UCe5mbpYA9Yym4lZTdj06G6Q": {
+      "channelId": "UCe5mbpYA9Yym4lZTdj06G6Q",
+      "name": "氷乃渚",
+      "videoId": "vkN7LhuQjok",
+      "start": "2026-12-27T08:37:18Z",
       "startSource": "observed",
-      "title": "〖 プチプラネット 〗 無限に探索してしまう 〖 心白てと / ネオポルテ 〗",
+      "title": "【#歌枠 】初見さん歓迎！久しぶりの昼歌枠よ！！！#shorts #vtuber",
       "game": null,
-      "peakViewers": 279,
+      "peakViewers": 70,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-27T01:58:40Z",
-      "lastSeenAt": "2026-12-27T01:58:40Z",
+      "firstSeenAt": "2026-12-27T08:37:18Z",
+      "lastSeenAt": "2026-12-27T08:37:18Z",
       "samples": [
         [
-          "2026-12-27T01:58:40Z",
-          279
-        ]
-      ]
-    },
-    "UCAS1tKQTTPVw4-TFnKTzvnw": {
-      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-      "name": "水上蒼太",
-      "videoId": "Wia2Aup5MKM",
-      "start": "2026-12-27T01:58:40Z",
-      "startSource": "observed",
-      "title": "【朝活/雑談】年に一回あるかないかの朝配信を開始する【水上蒼太/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 48,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-27T01:58:40Z",
-      "lastSeenAt": "2026-12-27T01:58:40Z",
-      "samples": [
-        [
-          "2026-12-27T01:58:40Z",
-          48
+          "2026-12-27T08:37:18Z",
+          70
         ]
       ]
     }
@@ -15651,12 +15628,7 @@
       "game": null,
       "peakViewers": 81,
       "avgViewers": 81.0,
-      "samples": [
-        [
-          "2026-11-11T22:07:15Z",
-          81
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15673,12 +15645,7 @@
       "game": null,
       "peakViewers": 13,
       "avgViewers": 13.0,
-      "samples": [
-        [
-          "2026-11-11T22:07:15Z",
-          13
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -22744,6 +22711,76 @@
         [
           "2026-12-26T19:00:34Z",
           45
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "GIa695uOy7Q",
+      "videoUrl": "https://www.youtube.com/watch?v=GIa695uOy7Q",
+      "start": "2026-12-26T22:44:58Z",
+      "end": "2026-12-27T08:37:18Z",
+      "minutes": 592.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 poe2 】HC act5まじで慎重に大胆に【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 13,
+      "avgViewers": 11.0,
+      "samples": [
+        [
+          "2026-12-26T22:44:58Z",
+          9
+        ],
+        [
+          "2026-12-27T01:58:40Z",
+          13
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "0dGlf5Dj37I",
+      "videoUrl": "https://www.youtube.com/watch?v=0dGlf5Dj37I",
+      "start": "2026-12-27T01:58:40Z",
+      "end": "2026-12-27T08:37:18Z",
+      "minutes": 398.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "〖 プチプラネット 〗 無限に探索してしまう 〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 279,
+      "avgViewers": 279.0,
+      "samples": [
+        [
+          "2026-12-27T01:58:40Z",
+          279
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+      "name": "水上蒼太",
+      "videoId": "Wia2Aup5MKM",
+      "videoUrl": "https://www.youtube.com/watch?v=Wia2Aup5MKM",
+      "start": "2026-12-27T01:58:40Z",
+      "end": "2026-12-27T08:37:18Z",
+      "minutes": 398.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【朝活/雑談】年に一回あるかないかの朝配信を開始する【水上蒼太/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 48,
+      "avgViewers": 48.0,
+      "samples": [
+        [
+          "2026-12-27T01:58:40Z",
+          48
         ]
       ],
       "isTargetGame": false
