@@ -1,160 +1,7 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {
-    "UCElYE3bfzjjmJ9xwjvro9Yw": {
-      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
-      "name": "日裏クロ",
-      "videoId": "E2NkDahMbwc",
-      "start": "2026-12-28T12:10:40Z",
-      "startSource": "observed",
-      "title": "【 VCRSTORY 】もうそろそろ終わってしまうの！？ Day14【日裏クロ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 30,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-28T12:10:40Z",
-      "lastSeenAt": "2026-12-28T12:10:40Z",
-      "samples": [
-        [
-          "2026-12-28T12:10:40Z",
-          30
-        ]
-      ]
-    },
-    "UC6FprWVXuULaY9mZOcqTe4A": {
-      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-      "name": "甘音あむ",
-      "videoId": "GRR9AgRMXxk",
-      "start": "2026-12-28T12:10:40Z",
-      "startSource": "observed",
-      "title": "【同時視聴】#ネオゼロキ_Duel 一緒に見ちゃおー！✨【甘音あむ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 123,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-28T12:10:40Z",
-      "lastSeenAt": "2026-12-28T12:10:40Z",
-      "samples": [
-        [
-          "2026-12-28T12:10:40Z",
-          123
-        ]
-      ]
-    },
-    "UCE4W22kKQQVdrA2KTiyZ_cA": {
-      "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
-      "name": "メーメントヴァニタス",
-      "videoId": "9RhNFAU7rs4",
-      "start": "2026-12-28T12:10:40Z",
-      "startSource": "observed",
-      "title": "【#VCRSTORY】ep.11 あと何回出勤できる…？？【 #無原唱レコード / #メーメントヴァニタス 】",
-      "game": null,
-      "peakViewers": 592,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-28T12:10:40Z",
-      "lastSeenAt": "2026-12-28T12:10:40Z",
-      "samples": [
-        [
-          "2026-12-28T12:10:40Z",
-          592
-        ]
-      ]
-    },
-    "UC3Wxd3RwdF-3gwt-Bud0oEQ": {
-      "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
-      "name": "甘成じゅい",
-      "videoId": "YfJOtMhyfpk",
-      "start": "2026-12-28T12:10:40Z",
-      "startSource": "observed",
-      "title": "〚 ゼルダの伝説 時のオカリナ〛なにをしても太陽になってしまうんだ、、、おかしな話だと思うだろぉ？#4〚 甘成じゅい/ゆにれいど！ 〛",
-      "game": null,
-      "peakViewers": 20,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-28T12:10:40Z",
-      "lastSeenAt": "2026-12-28T12:10:40Z",
-      "samples": [
-        [
-          "2026-12-28T12:10:40Z",
-          20
-        ]
-      ]
-    },
-    "UCJWTT5HZQbrkP1NUBwwVEbQ": {
-      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-      "name": "望月ほぐの",
-      "videoId": "Dt_yoiWQT44",
-      "start": "2026-12-28T12:10:40Z",
-      "startSource": "observed",
-      "title": "【#VCRSTORY】Day14：ビジラン亭ボイスガチャ、再始動に向けて。【望月ほぐの/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 594,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-28T12:10:40Z",
-      "lastSeenAt": "2026-12-28T12:10:40Z",
-      "samples": [
-        [
-          "2026-12-28T12:10:40Z",
-          594
-        ]
-      ]
-    },
-    "UC_mXkuKyIkO1hYjSeMvbt5g": {
-      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
-      "name": "火狩夜れんま",
-      "videoId": "IZZW4n8jyps",
-      "start": "2026-12-28T12:10:40Z",
-      "startSource": "observed",
-      "title": "【 VCR STORY : #13 】今日はイベントがあるらしい！！【ゆにれいど！/ 火狩夜れんま】",
-      "game": null,
-      "peakViewers": 99,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-28T12:10:40Z",
-      "lastSeenAt": "2026-12-28T12:10:40Z",
-      "samples": [
-        [
-          "2026-12-28T12:10:40Z",
-          99
-        ]
-      ]
-    },
-    "UCeTb2MQrm8UBChlecw7pQOA": {
-      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
-      "name": "赤彩みあ",
-      "videoId": "Qmi5J_r71Fo",
-      "start": "2026-12-28T12:10:40Z",
-      "startSource": "observed",
-      "title": "【 #VCRSTORY ￤14日目 】強気×ドパ＝最強ってコト⁉️【 すずみあ / 赤彩みあ 】",
-      "game": null,
-      "peakViewers": 502,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-28T12:10:40Z",
-      "lastSeenAt": "2026-12-28T12:10:40Z",
-      "samples": [
-        [
-          "2026-12-28T12:10:40Z",
-          502
-        ]
-      ]
-    },
-    "UCRY2TC7xV6N_q9Fsx4Mp2Pw": {
-      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
-      "name": "那和ツムグ",
-      "videoId": "br8NhLwXC1k",
-      "start": "2026-12-28T12:10:40Z",
-      "startSource": "observed",
-      "title": "【#VCRSTORY】Day14 俺の前で離席をしたら絶対に場をつなぐ男【YUMENOS/那和ツムグ】",
-      "game": null,
-      "peakViewers": 64,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-28T12:10:40Z",
-      "lastSeenAt": "2026-12-28T12:10:40Z",
-      "samples": [
-        [
-          "2026-12-28T12:10:40Z",
-          64
-        ]
-      ]
-    }
-  },
+  "open": {},
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -15810,12 +15657,7 @@
       "game": null,
       "peakViewers": 29,
       "avgViewers": 29.0,
-      "samples": [
-        [
-          "2026-11-13T05:24:22Z",
-          29
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15832,12 +15674,7 @@
       "game": null,
       "peakViewers": 11,
       "avgViewers": 11.0,
-      "samples": [
-        [
-          "2026-11-13T13:20:25Z",
-          11
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15854,12 +15691,7 @@
       "game": null,
       "peakViewers": 390,
       "avgViewers": 390.0,
-      "samples": [
-        [
-          "2026-11-13T13:20:25Z",
-          390
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15876,12 +15708,7 @@
       "game": null,
       "peakViewers": 36,
       "avgViewers": 36.0,
-      "samples": [
-        [
-          "2026-11-13T13:20:25Z",
-          36
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15898,12 +15725,7 @@
       "game": null,
       "peakViewers": 158,
       "avgViewers": 158.0,
-      "samples": [
-        [
-          "2026-11-13T13:20:25Z",
-          158
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15920,12 +15742,7 @@
       "game": null,
       "peakViewers": 440,
       "avgViewers": 440.0,
-      "samples": [
-        [
-          "2026-11-13T13:20:25Z",
-          440
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15942,12 +15759,7 @@
       "game": null,
       "peakViewers": 68,
       "avgViewers": 68.0,
-      "samples": [
-        [
-          "2026-11-13T13:20:25Z",
-          68
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15964,12 +15776,7 @@
       "game": null,
       "peakViewers": 94,
       "avgViewers": 94.0,
-      "samples": [
-        [
-          "2026-11-13T13:20:25Z",
-          94
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -15986,12 +15793,7 @@
       "game": null,
       "peakViewers": 119,
       "avgViewers": 119.0,
-      "samples": [
-        [
-          "2026-11-13T13:20:25Z",
-          119
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -16008,12 +15810,7 @@
       "game": null,
       "peakViewers": 16,
       "avgViewers": 16.0,
-      "samples": [
-        [
-          "2026-11-13T13:20:25Z",
-          16
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -16030,12 +15827,7 @@
       "game": null,
       "peakViewers": 10,
       "avgViewers": 10.0,
-      "samples": [
-        [
-          "2026-11-13T13:20:25Z",
-          10
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -16052,12 +15844,7 @@
       "game": null,
       "peakViewers": 10,
       "avgViewers": 10.0,
-      "samples": [
-        [
-          "2026-11-13T13:20:25Z",
-          10
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -16074,12 +15861,7 @@
       "game": null,
       "peakViewers": 274,
       "avgViewers": 274.0,
-      "samples": [
-        [
-          "2026-11-13T13:20:25Z",
-          274
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -23171,6 +22953,182 @@
         [
           "2026-12-28T03:26:03Z",
           33
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
+      "name": "日裏クロ",
+      "videoId": "E2NkDahMbwc",
+      "videoUrl": "https://www.youtube.com/watch?v=E2NkDahMbwc",
+      "start": "2026-12-28T12:10:40Z",
+      "end": "2026-12-28T22:41:19Z",
+      "minutes": 630.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 VCRSTORY 】もうそろそろ終わってしまうの！？ Day14【日裏クロ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 30,
+      "avgViewers": 30.0,
+      "samples": [
+        [
+          "2026-12-28T12:10:40Z",
+          30
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+      "name": "甘音あむ",
+      "videoId": "GRR9AgRMXxk",
+      "videoUrl": "https://www.youtube.com/watch?v=GRR9AgRMXxk",
+      "start": "2026-12-28T12:10:40Z",
+      "end": "2026-12-28T22:41:19Z",
+      "minutes": 630.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【同時視聴】#ネオゼロキ_Duel 一緒に見ちゃおー！✨【甘音あむ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 123,
+      "avgViewers": 123.0,
+      "samples": [
+        [
+          "2026-12-28T12:10:40Z",
+          123
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCE4W22kKQQVdrA2KTiyZ_cA",
+      "name": "メーメントヴァニタス",
+      "videoId": "9RhNFAU7rs4",
+      "videoUrl": "https://www.youtube.com/watch?v=9RhNFAU7rs4",
+      "start": "2026-12-28T12:10:40Z",
+      "end": "2026-12-28T22:41:19Z",
+      "minutes": 630.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#VCRSTORY】ep.11 あと何回出勤できる…？？【 #無原唱レコード / #メーメントヴァニタス 】",
+      "game": null,
+      "peakViewers": 592,
+      "avgViewers": 592.0,
+      "samples": [
+        [
+          "2026-12-28T12:10:40Z",
+          592
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
+      "name": "甘成じゅい",
+      "videoId": "YfJOtMhyfpk",
+      "videoUrl": "https://www.youtube.com/watch?v=YfJOtMhyfpk",
+      "start": "2026-12-28T12:10:40Z",
+      "end": "2026-12-28T22:41:19Z",
+      "minutes": 630.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "〚 ゼルダの伝説 時のオカリナ〛なにをしても太陽になってしまうんだ、、、おかしな話だと思うだろぉ？#4〚 甘成じゅい/ゆにれいど！ 〛",
+      "game": null,
+      "peakViewers": 20,
+      "avgViewers": 20.0,
+      "samples": [
+        [
+          "2026-12-28T12:10:40Z",
+          20
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "Dt_yoiWQT44",
+      "videoUrl": "https://www.youtube.com/watch?v=Dt_yoiWQT44",
+      "start": "2026-12-28T12:10:40Z",
+      "end": "2026-12-28T22:41:19Z",
+      "minutes": 630.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#VCRSTORY】Day14：ビジラン亭ボイスガチャ、再始動に向けて。【望月ほぐの/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 594,
+      "avgViewers": 594.0,
+      "samples": [
+        [
+          "2026-12-28T12:10:40Z",
+          594
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
+      "name": "火狩夜れんま",
+      "videoId": "IZZW4n8jyps",
+      "videoUrl": "https://www.youtube.com/watch?v=IZZW4n8jyps",
+      "start": "2026-12-28T12:10:40Z",
+      "end": "2026-12-28T22:41:19Z",
+      "minutes": 630.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 VCR STORY : #13 】今日はイベントがあるらしい！！【ゆにれいど！/ 火狩夜れんま】",
+      "game": null,
+      "peakViewers": 99,
+      "avgViewers": 99.0,
+      "samples": [
+        [
+          "2026-12-28T12:10:40Z",
+          99
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
+      "name": "赤彩みあ",
+      "videoId": "Qmi5J_r71Fo",
+      "videoUrl": "https://www.youtube.com/watch?v=Qmi5J_r71Fo",
+      "start": "2026-12-28T12:10:40Z",
+      "end": "2026-12-28T22:41:19Z",
+      "minutes": 630.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 #VCRSTORY ￤14日目 】強気×ドパ＝最強ってコト⁉️【 すずみあ / 赤彩みあ 】",
+      "game": null,
+      "peakViewers": 502,
+      "avgViewers": 502.0,
+      "samples": [
+        [
+          "2026-12-28T12:10:40Z",
+          502
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
+      "name": "那和ツムグ",
+      "videoId": "br8NhLwXC1k",
+      "videoUrl": "https://www.youtube.com/watch?v=br8NhLwXC1k",
+      "start": "2026-12-28T12:10:40Z",
+      "end": "2026-12-28T22:41:19Z",
+      "minutes": 630.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#VCRSTORY】Day14 俺の前で離席をしたら絶対に場をつなぐ男【YUMENOS/那和ツムグ】",
+      "game": null,
+      "peakViewers": 64,
+      "avgViewers": 64.0,
+      "samples": [
+        [
+          "2026-12-28T12:10:40Z",
+          64
         ]
       ],
       "isTargetGame": false
