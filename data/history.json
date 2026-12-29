@@ -1,193 +1,7 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {
-    "UCNGMMdEgYIUR6rC44v9aZ8w": {
-      "channelId": "UCNGMMdEgYIUR6rC44v9aZ8w",
-      "name": "瀬尾カザリ",
-      "videoId": "f5cgaCLPIyk",
-      "start": "2026-12-29T12:56:27Z",
-      "startSource": "observed",
-      "title": "【VCR STORY】＃１１　ラストを走り切れ　【瀬尾カザリ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 14,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-29T12:56:27Z",
-      "lastSeenAt": "2026-12-29T12:56:27Z",
-      "samples": [
-        [
-          "2026-12-29T12:56:27Z",
-          14
-        ]
-      ]
-    },
-    "UCElYE3bfzjjmJ9xwjvro9Yw": {
-      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
-      "name": "日裏クロ",
-      "videoId": "G0Kr88jrx0I",
-      "start": "2026-12-29T12:56:27Z",
-      "startSource": "observed",
-      "title": "【 VCRSTORY 】残り2日熱血プレイで逮捕する！！ Day15【日裏クロ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 40,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-29T12:56:27Z",
-      "lastSeenAt": "2026-12-29T12:56:27Z",
-      "samples": [
-        [
-          "2026-12-29T12:56:27Z",
-          40
-        ]
-      ]
-    },
-    "UCJWTT5HZQbrkP1NUBwwVEbQ": {
-      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-      "name": "望月ほぐの",
-      "videoId": "RwQYSGaeNd8",
-      "start": "2026-12-29T12:56:27Z",
-      "startSource": "observed",
-      "title": "【#VCRSTORY】Day15：最終日目前！【望月ほぐの/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 644,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-29T12:56:27Z",
-      "lastSeenAt": "2026-12-29T12:56:27Z",
-      "samples": [
-        [
-          "2026-12-29T12:56:27Z",
-          644
-        ]
-      ]
-    },
-    "UC_mXkuKyIkO1hYjSeMvbt5g": {
-      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
-      "name": "火狩夜れんま",
-      "videoId": "gVfH6ndoA1o",
-      "start": "2026-12-29T12:56:27Z",
-      "startSource": "observed",
-      "title": "【 VCR STORY : #14 】半グレ成功させたい！！【ゆにれいど！/ 火狩夜れんま】",
-      "game": null,
-      "peakViewers": 113,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-29T12:56:27Z",
-      "lastSeenAt": "2026-12-29T12:56:27Z",
-      "samples": [
-        [
-          "2026-12-29T12:56:27Z",
-          113
-        ]
-      ]
-    },
-    "UCeTb2MQrm8UBChlecw7pQOA": {
-      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
-      "name": "赤彩みあ",
-      "videoId": "BppA0ZYyfdY",
-      "start": "2026-12-29T12:56:27Z",
-      "startSource": "observed",
-      "title": "【 #VCRSTORY ￤15日目 】今日も最強の方程式を🚨【 すずみあ / 赤彩みあ 】",
-      "game": null,
-      "peakViewers": 480,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-29T12:56:27Z",
-      "lastSeenAt": "2026-12-29T12:56:27Z",
-      "samples": [
-        [
-          "2026-12-29T12:56:27Z",
-          480
-        ]
-      ]
-    },
-    "UCB-aip0wsqKQPcrLW1BBJaw": {
-      "channelId": "UCB-aip0wsqKQPcrLW1BBJaw",
-      "name": "綾見ユラ",
-      "videoId": "UxUZnh-Cx0E",
-      "start": "2026-12-29T12:56:27Z",
-      "startSource": "observed",
-      "title": "【VCR STORY】兆し広げていくぜ #10【綾見ユラ/YUMENOS】",
-      "game": null,
-      "peakViewers": 67,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-29T12:56:27Z",
-      "lastSeenAt": "2026-12-29T12:56:27Z",
-      "samples": [
-        [
-          "2026-12-29T12:56:27Z",
-          67
-        ]
-      ]
-    },
-    "UCRY2TC7xV6N_q9Fsx4Mp2Pw": {
-      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
-      "name": "那和ツムグ",
-      "videoId": "T8lZw4dWW0c",
-      "start": "2026-12-29T12:56:27Z",
-      "startSource": "observed",
-      "title": "【#VCRSTORY】Day15 ユニオン利確するンゴ【YUMENOS/那和ツムグ】",
-      "game": null,
-      "peakViewers": 54,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-29T12:56:27Z",
-      "lastSeenAt": "2026-12-29T12:56:27Z",
-      "samples": [
-        [
-          "2026-12-29T12:56:27Z",
-          54
-        ]
-      ]
-    },
-    "UC7W6gEF88kzL-mN8V_QxzVg": {
-      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
-      "name": "埼凰リンネ",
-      "videoId": "moeFeBF6d9w",
-      "start": "2026-12-29T12:56:27Z",
-      "startSource": "observed",
-      "title": "【雑談】今年最後のメンバー限定配信【埼凰リンネ / YUMENOS】#新人vtuber",
-      "game": null,
-      "peakViewers": null,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-29T12:56:27Z",
-      "lastSeenAt": "2026-12-29T12:56:27Z",
-      "samples": []
-    },
-    "UCE0ETB-j-qiXQiKPIG-0tCA": {
-      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
-      "name": "maŸUko",
-      "videoId": "CHc49meSXxY",
-      "start": "2026-12-29T12:56:27Z",
-      "startSource": "observed",
-      "title": "🟣12/29【 #GTA5  】＃28 苅宮、お店は買ったぞ！あとは準備のみ...👀 #リライフ【 maŸUko / #Vtuber 】",
-      "game": null,
-      "peakViewers": 6,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-29T12:56:27Z",
-      "lastSeenAt": "2026-12-29T12:56:27Z",
-      "samples": [
-        [
-          "2026-12-29T12:56:27Z",
-          6
-        ]
-      ]
-    },
-    "UCAS1tKQTTPVw4-TFnKTzvnw": {
-      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-      "name": "水上蒼太",
-      "videoId": "bLSgBU--4mc",
-      "start": "2026-12-29T12:56:27Z",
-      "startSource": "observed",
-      "title": "【VCR STORY】Day13 店員として最期の大一番　あと二日ですか・・・【水上蒼太/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 64,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-29T12:56:27Z",
-      "lastSeenAt": "2026-12-29T12:56:27Z",
-      "samples": [
-        [
-          "2026-12-29T12:56:27Z",
-          64
-        ]
-      ]
-    }
-  },
+  "open": {},
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -16081,16 +15895,7 @@
       "game": null,
       "peakViewers": 26,
       "avgViewers": 17.0,
-      "samples": [
-        [
-          "2026-11-14T07:34:15Z",
-          26
-        ],
-        [
-          "2026-11-14T14:29:11Z",
-          8
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -16107,12 +15912,7 @@
       "game": null,
       "peakViewers": 32,
       "avgViewers": 32.0,
-      "samples": [
-        [
-          "2026-11-14T14:29:11Z",
-          32
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -16129,12 +15929,7 @@
       "game": null,
       "peakViewers": 26,
       "avgViewers": 26.0,
-      "samples": [
-        [
-          "2026-11-14T14:29:11Z",
-          26
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -16151,12 +15946,7 @@
       "game": null,
       "peakViewers": 545,
       "avgViewers": 545.0,
-      "samples": [
-        [
-          "2026-11-14T14:29:11Z",
-          545
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -16173,12 +15963,7 @@
       "game": null,
       "peakViewers": 142,
       "avgViewers": 142.0,
-      "samples": [
-        [
-          "2026-11-14T14:29:11Z",
-          142
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -16195,12 +15980,7 @@
       "game": null,
       "peakViewers": 5,
       "avgViewers": 5.0,
-      "samples": [
-        [
-          "2026-11-14T14:29:11Z",
-          5
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -16217,12 +15997,7 @@
       "game": null,
       "peakViewers": 29,
       "avgViewers": 29.0,
-      "samples": [
-        [
-          "2026-11-14T14:29:11Z",
-          29
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -16239,12 +16014,7 @@
       "game": null,
       "peakViewers": 101,
       "avgViewers": 101.0,
-      "samples": [
-        [
-          "2026-11-14T14:29:11Z",
-          101
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -23332,6 +23102,221 @@
         [
           "2026-12-29T04:25:54Z",
           44
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "moeFeBF6d9w",
+      "videoUrl": "https://www.youtube.com/watch?v=moeFeBF6d9w",
+      "start": "2026-12-29T10:00:14Z",
+      "end": "2026-12-29T13:54:18Z",
+      "minutes": 234.1,
+      "startSource": "youtube",
+      "endSource": "youtube",
+      "title": "【雑談】今年最後のメンバー限定配信【埼凰リンネ / YUMENOS】#新人vtuber",
+      "game": null,
+      "peakViewers": null,
+      "avgViewers": null,
+      "samples": [],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCNGMMdEgYIUR6rC44v9aZ8w",
+      "name": "瀬尾カザリ",
+      "videoId": "f5cgaCLPIyk",
+      "videoUrl": "https://www.youtube.com/watch?v=f5cgaCLPIyk",
+      "start": "2026-12-29T12:56:27Z",
+      "end": "2026-12-29T20:39:47Z",
+      "minutes": 463.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【VCR STORY】＃１１　ラストを走り切れ　【瀬尾カザリ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 14,
+      "avgViewers": 14.0,
+      "samples": [
+        [
+          "2026-12-29T12:56:27Z",
+          14
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
+      "name": "日裏クロ",
+      "videoId": "G0Kr88jrx0I",
+      "videoUrl": "https://www.youtube.com/watch?v=G0Kr88jrx0I",
+      "start": "2026-12-29T12:56:27Z",
+      "end": "2026-12-29T20:39:47Z",
+      "minutes": 463.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 VCRSTORY 】残り2日熱血プレイで逮捕する！！ Day15【日裏クロ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 40,
+      "avgViewers": 40.0,
+      "samples": [
+        [
+          "2026-12-29T12:56:27Z",
+          40
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "RwQYSGaeNd8",
+      "videoUrl": "https://www.youtube.com/watch?v=RwQYSGaeNd8",
+      "start": "2026-12-29T12:56:27Z",
+      "end": "2026-12-29T20:39:47Z",
+      "minutes": 463.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#VCRSTORY】Day15：最終日目前！【望月ほぐの/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 644,
+      "avgViewers": 644.0,
+      "samples": [
+        [
+          "2026-12-29T12:56:27Z",
+          644
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC_mXkuKyIkO1hYjSeMvbt5g",
+      "name": "火狩夜れんま",
+      "videoId": "gVfH6ndoA1o",
+      "videoUrl": "https://www.youtube.com/watch?v=gVfH6ndoA1o",
+      "start": "2026-12-29T12:56:27Z",
+      "end": "2026-12-29T20:39:47Z",
+      "minutes": 463.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 VCR STORY : #14 】半グレ成功させたい！！【ゆにれいど！/ 火狩夜れんま】",
+      "game": null,
+      "peakViewers": 113,
+      "avgViewers": 113.0,
+      "samples": [
+        [
+          "2026-12-29T12:56:27Z",
+          113
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
+      "name": "赤彩みあ",
+      "videoId": "BppA0ZYyfdY",
+      "videoUrl": "https://www.youtube.com/watch?v=BppA0ZYyfdY",
+      "start": "2026-12-29T12:56:27Z",
+      "end": "2026-12-29T20:39:47Z",
+      "minutes": 463.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 #VCRSTORY ￤15日目 】今日も最強の方程式を🚨【 すずみあ / 赤彩みあ 】",
+      "game": null,
+      "peakViewers": 480,
+      "avgViewers": 480.0,
+      "samples": [
+        [
+          "2026-12-29T12:56:27Z",
+          480
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCB-aip0wsqKQPcrLW1BBJaw",
+      "name": "綾見ユラ",
+      "videoId": "UxUZnh-Cx0E",
+      "videoUrl": "https://www.youtube.com/watch?v=UxUZnh-Cx0E",
+      "start": "2026-12-29T12:56:27Z",
+      "end": "2026-12-29T20:39:47Z",
+      "minutes": 463.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【VCR STORY】兆し広げていくぜ #10【綾見ユラ/YUMENOS】",
+      "game": null,
+      "peakViewers": 67,
+      "avgViewers": 67.0,
+      "samples": [
+        [
+          "2026-12-29T12:56:27Z",
+          67
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
+      "name": "那和ツムグ",
+      "videoId": "T8lZw4dWW0c",
+      "videoUrl": "https://www.youtube.com/watch?v=T8lZw4dWW0c",
+      "start": "2026-12-29T12:56:27Z",
+      "end": "2026-12-29T20:39:47Z",
+      "minutes": 463.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#VCRSTORY】Day15 ユニオン利確するンゴ【YUMENOS/那和ツムグ】",
+      "game": null,
+      "peakViewers": 54,
+      "avgViewers": 54.0,
+      "samples": [
+        [
+          "2026-12-29T12:56:27Z",
+          54
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCE0ETB-j-qiXQiKPIG-0tCA",
+      "name": "maŸUko",
+      "videoId": "CHc49meSXxY",
+      "videoUrl": "https://www.youtube.com/watch?v=CHc49meSXxY",
+      "start": "2026-12-29T12:56:27Z",
+      "end": "2026-12-29T20:39:47Z",
+      "minutes": 463.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "🟣12/29【 #GTA5  】＃28 苅宮、お店は買ったぞ！あとは準備のみ...👀 #リライフ【 maŸUko / #Vtuber 】",
+      "game": null,
+      "peakViewers": 6,
+      "avgViewers": 6.0,
+      "samples": [
+        [
+          "2026-12-29T12:56:27Z",
+          6
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
+      "name": "水上蒼太",
+      "videoId": "bLSgBU--4mc",
+      "videoUrl": "https://www.youtube.com/watch?v=bLSgBU--4mc",
+      "start": "2026-12-29T12:56:27Z",
+      "end": "2026-12-29T20:39:47Z",
+      "minutes": 463.3,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【VCR STORY】Day13 店員として最期の大一番　あと二日ですか・・・【水上蒼太/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 64,
+      "avgViewers": 64.0,
+      "samples": [
+        [
+          "2026-12-29T12:56:27Z",
+          64
         ]
       ],
       "isTargetGame": false
