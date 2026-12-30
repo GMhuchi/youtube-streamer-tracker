@@ -2,41 +2,41 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UC1_HUmjQShLtT_MuZjry3hQ": {
-      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-      "name": "グラニット",
-      "videoId": "7nwQ1h5rs7g",
-      "start": "2026-12-30T01:38:14Z",
+    "UCo3zRhsnXIieauvm6c-xwkA": {
+      "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
+      "name": "七乃羽すず",
+      "videoId": "LTUw8vdnyv4",
+      "start": "2026-12-30T08:39:25Z",
       "startSource": "observed",
-      "title": "【 poe2 】年末HCマルチ 誰が脱落するのか w/ぴりから 史門 【グラニット/ゆにれいど！】",
+      "title": "【マイクラ】廃キャンプを再生！いよいよ観測台をつくる🌟【#七乃羽すず┆すずみあ】",
       "game": null,
-      "peakViewers": 18,
+      "peakViewers": 44,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-30T01:38:14Z",
-      "lastSeenAt": "2026-12-30T01:38:14Z",
+      "firstSeenAt": "2026-12-30T08:39:25Z",
+      "lastSeenAt": "2026-12-30T08:39:25Z",
       "samples": [
         [
-          "2026-12-30T01:38:14Z",
-          18
+          "2026-12-30T08:39:25Z",
+          44
         ]
       ]
     },
-    "UC7W6gEF88kzL-mN8V_QxzVg": {
-      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
-      "name": "埼凰リンネ",
-      "videoId": "5_EtOmP5YDw",
-      "start": "2026-12-30T01:38:14Z",
+    "UCb8nGgTFAL6B5zOm060Ff3Q": {
+      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+      "name": "愁子",
+      "videoId": "_BJpOC6NR9o",
+      "start": "2026-12-30T08:39:25Z",
       "startSource": "observed",
-      "title": "【 #プチプラネット 】#22  🌳完全初見の超癒し系！お花の可能性を感じた🌸🌳【埼凰リンネ / YUMENOS】 #新人vtuber",
+      "title": "Stray Children | オトナの国から～2周目！ダウナーが保てないお姉さんのまったりプレイ※ネタバレ注意 #愁子",
       "game": null,
-      "peakViewers": 62,
+      "peakViewers": 46,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-30T01:38:14Z",
-      "lastSeenAt": "2026-12-30T01:38:14Z",
+      "firstSeenAt": "2026-12-30T08:39:25Z",
+      "lastSeenAt": "2026-12-30T08:39:25Z",
       "samples": [
         [
-          "2026-12-30T01:38:14Z",
-          62
+          "2026-12-30T08:39:25Z",
+          46
         ]
       ]
     }
@@ -23356,6 +23356,50 @@
         [
           "2026-12-29T12:56:27Z",
           64
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "7nwQ1h5rs7g",
+      "videoUrl": "https://www.youtube.com/watch?v=7nwQ1h5rs7g",
+      "start": "2026-12-30T01:38:14Z",
+      "end": "2026-12-30T08:39:25Z",
+      "minutes": 421.2,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 poe2 】年末HCマルチ 誰が脱落するのか w/ぴりから 史門 【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 18,
+      "avgViewers": 18.0,
+      "samples": [
+        [
+          "2026-12-30T01:38:14Z",
+          18
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "5_EtOmP5YDw",
+      "videoUrl": "https://www.youtube.com/watch?v=5_EtOmP5YDw",
+      "start": "2026-12-30T01:38:14Z",
+      "end": "2026-12-30T08:39:25Z",
+      "minutes": 421.2,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 #プチプラネット 】#22  🌳完全初見の超癒し系！お花の可能性を感じた🌸🌳【埼凰リンネ / YUMENOS】 #新人vtuber",
+      "game": null,
+      "peakViewers": 62,
+      "avgViewers": 62.0,
+      "samples": [
+        [
+          "2026-12-30T01:38:14Z",
+          62
         ]
       ],
       "isTargetGame": false

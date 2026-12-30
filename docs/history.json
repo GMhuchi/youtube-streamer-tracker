@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:38:14Z",
+  "updatedAt": "2026-12-30T08:39:25Z",
   "timezone": "Asia/Seoul (UTC+9)",
   "windows": {
     "today": "오늘 00:00부터",
@@ -16,44 +16,44 @@
   ],
   "totals": {
     "today": {
-      "totalMinutes": 3058.1,
+      "totalMinutes": 3900.4,
       "gameMinutes": 0.0,
-      "totalHours": 50.97,
+      "totalHours": 65.01,
       "gameHours": 0.0,
-      "sessions": 11,
-      "avgViewers": 164.7,
+      "sessions": 13,
+      "avgViewers": 137.7,
       "peakViewers": 644
     },
     "week": {
-      "totalMinutes": 13146.6,
+      "totalMinutes": 13988.9,
       "gameMinutes": 0.0,
-      "totalHours": 219.11,
+      "totalHours": 233.15,
       "gameHours": 0.0,
-      "sessions": 34,
-      "avgViewers": 186.0,
+      "sessions": 36,
+      "avgViewers": 177.0,
       "peakViewers": 781
     },
     "month": {
-      "totalMinutes": 131716.5,
+      "totalMinutes": 132558.9,
       "gameMinutes": 0.0,
-      "totalHours": 2195.28,
+      "totalHours": 2209.31,
       "gameHours": 0.0,
-      "sessions": 247,
-      "avgViewers": 159.7,
+      "sessions": 249,
+      "avgViewers": 158.9,
       "peakViewers": 977
     }
   },
   "channels": [
     {
-      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
-      "name": "埼凰リンネ",
+      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+      "name": "愁子",
       "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UC7W6gEF88kzL-mN8V_QxzVg",
+      "channelUrl": "https://www.youtube.com/channel/UCb8nGgTFAL6B5zOm060Ff3Q",
       "isLive": true,
-      "liveSince": "2026-12-30T01:38:14Z",
-      "liveTitle": "【 #プチプラネット 】#22  🌳完全初見の超癒し系！お花の可能性を感じた🌸🌳【埼凰リンネ / YUMENOS】 #新人vtuber",
-      "lastEnd": "2026-12-29T13:54:18Z",
-      "lastTitle": "【雑談】今年最後のメンバー限定配信【埼凰リンネ / YUMENOS】#新人vtuber",
+      "liveSince": "2026-12-30T08:39:25Z",
+      "liveTitle": "Stray Children | オトナの国から～2周目！ダウナーが保てないお姉さんのまったりプレイ※ネタバレ注意 #愁子",
+      "lastEnd": "2026-12-29T12:56:27Z",
+      "lastTitle": "Stray Children | ねむりの国から！オトナをわからせるダウナーお姉さん※ネタバレ注意 #愁子",
       "buckets": {
         "today": {
           "totalMinutes": 0.0,
@@ -61,29 +61,442 @@
           "totalHours": 0.0,
           "gameHours": 0.0,
           "sessions": 1,
+          "avgViewers": 46.0,
+          "peakViewers": 46
+        },
+        "week": {
+          "totalMinutes": 773.3,
+          "gameMinutes": 0.0,
+          "totalHours": 12.89,
+          "gameHours": 0.0,
+          "sessions": 3,
+          "avgViewers": 49.1,
+          "peakViewers": 59
+        },
+        "month": {
+          "totalMinutes": 6525.2,
+          "gameMinutes": 0.0,
+          "totalHours": 108.75,
+          "gameHours": 0.0,
+          "sessions": 14,
+          "avgViewers": 44.0,
+          "peakViewers": 148
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "QADJ6yOH4GM",
+          "videoUrl": "https://www.youtube.com/watch?v=QADJ6yOH4GM",
+          "start": "2026-12-29T04:25:54Z",
+          "end": "2026-12-29T12:56:27Z",
+          "minutes": 510.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "Stray Children | ねむりの国から！オトナをわからせるダウナーお姉さん※ネタバレ注意 #愁子",
+          "game": null,
+          "peakViewers": 44,
+          "avgViewers": 44.0,
+          "samples": [
+            [
+              "2026-12-29T04:25:54Z",
+              44
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "pqLQo_kwYCQ",
+          "videoUrl": "https://www.youtube.com/watch?v=pqLQo_kwYCQ",
+          "start": "2026-12-27T15:38:26Z",
+          "end": "2026-12-27T20:01:11Z",
+          "minutes": 262.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "Stardew Valley | ファーム雑談🌳この格好で夜のファームは冷えるね #愁子",
+          "game": null,
+          "peakViewers": 59,
+          "avgViewers": 59.0,
+          "samples": [
+            [
+              "2026-12-27T15:38:26Z",
+              59
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "xUQzvgMstmY",
+          "videoUrl": "https://www.youtube.com/watch?v=xUQzvgMstmY",
+          "start": "2026-12-26T12:30:58Z",
+          "end": "2026-12-26T18:02:22Z",
+          "minutes": 331.4,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.20 JTSクリスマス会＆初心者マーク卒業よ～！ #愁子",
+          "game": null,
+          "peakViewers": 33,
+          "avgViewers": 33.0,
+          "samples": [
+            [
+              "2026-12-26T14:23:22Z",
+              33
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "ZHljFPy3rII",
+          "videoUrl": "https://www.youtube.com/watch?v=ZHljFPy3rII",
+          "start": "2026-12-22T04:15:07Z",
+          "end": "2026-12-22T11:46:01Z",
+          "minutes": 450.9,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "Stray Children | ダウナーお姉さんがコドモたちの国へ…※ネタバレ注意 #愁子",
+          "game": null,
+          "peakViewers": 65,
+          "avgViewers": 65.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "7R1URFCk8Fw",
+          "videoUrl": "https://www.youtube.com/watch?v=7R1URFCk8Fw",
+          "start": "2026-12-21T01:20:59Z",
+          "end": "2026-12-21T07:40:14Z",
+          "minutes": 379.3,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "朝活 | 月曜からダウナーお姉さんと雑談 #愁子",
+          "game": null,
+          "peakViewers": 71,
+          "avgViewers": 71.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "S-I6HqRtI2s",
+          "videoUrl": "https://www.youtube.com/watch?v=S-I6HqRtI2s",
+          "start": "2026-12-19T01:55:03Z",
+          "end": "2026-12-19T07:30:24Z",
+          "minutes": 335.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "朝活 | 土曜の朝、言うまでもなく低音女子…お姉さんと雑談 #愁子",
+          "game": null,
+          "peakViewers": 148,
+          "avgViewers": 148.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "_paSqq2jl4A",
+          "videoUrl": "https://www.youtube.com/watch?v=_paSqq2jl4A",
+          "start": "2026-12-18T14:47:04Z",
+          "end": "2026-12-18T19:19:38Z",
+          "minutes": 272.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "Stardew Valley | 週末夜ファーマー低音お姉さん #愁子",
+          "game": null,
+          "peakViewers": 53,
+          "avgViewers": 53.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "wC7Iq0xzD50",
+          "videoUrl": "https://www.youtube.com/watch?v=wC7Iq0xzD50",
+          "start": "2026-12-17T14:28:00Z",
+          "end": "2026-12-17T19:13:49Z",
+          "minutes": 285.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.19 寒くとも寒くとも #愁子",
+          "game": null,
+          "peakViewers": 32,
+          "avgViewers": 32.0,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ],
+      "liveViewers": 46,
+      "livePeakViewers": 46,
+      "liveAvgViewers": 46.0,
+      "liveSamples": [
+        [
+          "2026-12-30T08:39:25Z",
+          46
+        ]
+      ],
+      "liveVideoUrl": "https://www.youtube.com/watch?v=_BJpOC6NR9o"
+    },
+    {
+      "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
+      "name": "七乃羽すず",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UCo3zRhsnXIieauvm6c-xwkA",
+      "isLive": true,
+      "liveSince": "2026-12-30T08:39:25Z",
+      "liveTitle": "【マイクラ】廃キャンプを再生！いよいよ観測台をつくる🌟【#七乃羽すず┆すずみあ】",
+      "lastEnd": "2026-12-20T18:56:05Z",
+      "lastTitle": "【Forza Horizon6】 シーズンイベント！トライアルに挑む金色の無免許#68【#七乃羽すず┆すずみあ】",
+      "buckets": {
+        "today": {
+          "totalMinutes": 0.0,
+          "gameMinutes": 0.0,
+          "totalHours": 0.0,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 44.0,
+          "peakViewers": 44
+        },
+        "week": {
+          "totalMinutes": 0.0,
+          "gameMinutes": 0.0,
+          "totalHours": 0.0,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 44.0,
+          "peakViewers": 44
+        },
+        "month": {
+          "totalMinutes": 2474.6,
+          "gameMinutes": 0.0,
+          "totalHours": 41.24,
+          "gameHours": 0.0,
+          "sessions": 5,
+          "avgViewers": 82.1,
+          "peakViewers": 103
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
+          "name": "七乃羽すず",
+          "videoId": "o3K8ryHRhXM",
+          "videoUrl": "https://www.youtube.com/watch?v=o3K8ryHRhXM",
+          "start": "2026-12-20T14:49:40Z",
+          "end": "2026-12-20T18:56:05Z",
+          "minutes": 246.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【Forza Horizon6】 シーズンイベント！トライアルに挑む金色の無免許#68【#七乃羽すず┆すずみあ】",
+          "game": null,
+          "peakViewers": 74,
+          "avgViewers": 74.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
+          "name": "七乃羽すず",
+          "videoId": "XevP0990lUw",
+          "videoUrl": "https://www.youtube.com/watch?v=XevP0990lUw",
+          "start": "2026-12-19T07:30:24Z",
+          "end": "2026-12-19T13:33:45Z",
+          "minutes": 363.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【Forza Horizon6】 無免許爆走シーズンイベント！トライアルまで行けるのか！？#67【#七乃羽すず┆すずみあ】",
+          "game": null,
+          "peakViewers": 103,
+          "avgViewers": 103.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
+          "name": "七乃羽すず",
+          "videoId": "aPB1iuOrg68",
+          "videoUrl": "https://www.youtube.com/watch?v=aPB1iuOrg68",
+          "start": "2026-12-06T12:29:05Z",
+          "end": "2026-12-06T20:51:07Z",
+          "minutes": 502.0,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【感謝】1周年記念チェキ会する！誰でもどうぞ【#七乃羽すず┆すずみあ】",
+          "game": null,
+          "peakViewers": 74,
+          "avgViewers": 74.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
+          "name": "七乃羽すず",
+          "videoId": "AYm9pFmpO0k",
+          "videoUrl": "https://www.youtube.com/watch?v=AYm9pFmpO0k",
+          "start": "2026-12-01T12:10:04Z",
+          "end": "2026-12-02T10:52:50Z",
+          "minutes": 1362.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【Amazonブラックフライデー】便利ガジェットの掘り出し物をみんなで探す！愛用品も紹介【#七乃羽すず┆すずみあ】",
+          "game": null,
+          "peakViewers": 81,
+          "avgViewers": 81.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
+          "name": "七乃羽すず",
+          "videoId": "S2m5rzg0vKA",
+          "videoUrl": "https://www.youtube.com/watch?v=S2m5rzg0vKA",
+          "start": "2026-11-29T09:59:29Z",
+          "end": "2026-11-29T11:54:17Z",
+          "minutes": 114.8,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "【雑談┊︎メンバー限定】2026.11月号｜最近の話とこれからの作戦会議【VTuber┊︎七乃羽すず】",
+          "game": null,
+          "peakViewers": null,
+          "avgViewers": null,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
+          "name": "七乃羽すず",
+          "videoId": "ENgfFN4Gxng",
+          "videoUrl": "https://www.youtube.com/watch?v=ENgfFN4Gxng",
+          "start": "2026-11-26T14:56:51Z",
+          "end": "2026-11-26T23:36:56Z",
+          "minutes": 520.1,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【雑談】バイオハザード展に行ってきた、ほか【#七乃羽すず┆すずみあ】",
+          "game": null,
+          "peakViewers": 46,
+          "avgViewers": 46.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
+          "name": "七乃羽すず",
+          "videoId": "EIrVLUSZGtU",
+          "videoUrl": "https://www.youtube.com/watch?v=EIrVLUSZGtU",
+          "start": "2026-11-17T10:41:39Z",
+          "end": "2026-11-17T19:26:12Z",
+          "minutes": 524.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【Forza Horizon6】走れ無免許！報酬をとりつくせ！ #56【#七乃羽すず┆すずみあ】",
+          "game": null,
+          "peakViewers": 109,
+          "avgViewers": 109.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
+          "name": "七乃羽すず",
+          "videoId": "JM2_V8ugcAs",
+          "videoUrl": "https://www.youtube.com/watch?v=JM2_V8ugcAs",
+          "start": "2026-11-13T13:20:25Z",
+          "end": "2026-11-13T20:36:03Z",
+          "minutes": 435.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【Forza Horizon6】行くぞ！シーズンイベント！金色の無免許#55【#七乃羽すず┆すずみあ】",
+          "game": null,
+          "peakViewers": 94,
+          "avgViewers": 94.0,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ],
+      "liveViewers": 44,
+      "livePeakViewers": 44,
+      "liveAvgViewers": 44.0,
+      "liveSamples": [
+        [
+          "2026-12-30T08:39:25Z",
+          44
+        ]
+      ],
+      "liveVideoUrl": "https://www.youtube.com/watch?v=LTUw8vdnyv4"
+    },
+    {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UC7W6gEF88kzL-mN8V_QxzVg",
+      "isLive": false,
+      "liveSince": null,
+      "liveTitle": null,
+      "lastEnd": "2026-12-30T08:39:25Z",
+      "lastTitle": "【 #プチプラネット 】#22  🌳完全初見の超癒し系！お花の可能性を感じた🌸🌳【埼凰リンネ / YUMENOS】 #新人vtuber",
+      "buckets": {
+        "today": {
+          "totalMinutes": 421.2,
+          "gameMinutes": 0.0,
+          "totalHours": 7.02,
+          "gameHours": 0.0,
+          "sessions": 1,
           "avgViewers": 62.0,
           "peakViewers": 62
         },
         "week": {
-          "totalMinutes": 979.2,
+          "totalMinutes": 1400.4,
           "gameMinutes": 0.0,
-          "totalHours": 16.32,
+          "totalHours": 23.34,
           "gameHours": 0.0,
           "sessions": 4,
-          "avgViewers": 34.5,
+          "avgViewers": 44.4,
           "peakViewers": 62
         },
         "month": {
-          "totalMinutes": 13783.7,
+          "totalMinutes": 14204.9,
           "gameMinutes": 0.0,
-          "totalHours": 229.73,
+          "totalHours": 236.75,
           "gameHours": 0.0,
           "sessions": 28,
-          "avgViewers": 41.5,
+          "avgViewers": 42.1,
           "peakViewers": 84
         }
       },
       "recentSessions": [
+        {
+          "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+          "name": "埼凰リンネ",
+          "videoId": "5_EtOmP5YDw",
+          "videoUrl": "https://www.youtube.com/watch?v=5_EtOmP5YDw",
+          "start": "2026-12-30T01:38:14Z",
+          "end": "2026-12-30T08:39:25Z",
+          "minutes": 421.2,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 #プチプラネット 】#22  🌳完全初見の超癒し系！お花の可能性を感じた🌸🌳【埼凰リンネ / YUMENOS】 #新人vtuber",
+          "game": null,
+          "peakViewers": 62,
+          "avgViewers": 62.0,
+          "samples": [
+            [
+              "2026-12-30T01:38:14Z",
+              62
+            ]
+          ],
+          "isTargetGame": false
+        },
         {
           "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
           "name": "埼凰リンネ",
@@ -137,12 +550,7 @@
           "game": null,
           "peakViewers": 38,
           "avgViewers": 38.0,
-          "samples": [
-            [
-              "2026-12-27T23:45:33Z",
-              38
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -212,242 +620,8 @@
           "avgViewers": 64.0,
           "samples": [],
           "isTargetGame": false
-        },
-        {
-          "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
-          "name": "埼凰リンネ",
-          "videoId": "2wKsX__jYCA",
-          "videoUrl": "https://www.youtube.com/watch?v=2wKsX__jYCA",
-          "start": "2026-12-23T14:00:48Z",
-          "end": "2026-12-23T23:31:07Z",
-          "minutes": 570.3,
-          "startSource": "youtube",
-          "endSource": "youtube",
-          "title": "【 #プチプラネット 】#16  🌳完全初見の超癒し系！雪見シーズンイベントの続き❄【埼凰リンネ / YUMENOS】 #新人vtuber",
-          "game": null,
-          "peakViewers": 64,
-          "avgViewers": 59.0,
-          "samples": [],
-          "isTargetGame": false
         }
-      ],
-      "liveViewers": 62,
-      "livePeakViewers": 62,
-      "liveAvgViewers": 62.0,
-      "liveSamples": [
-        [
-          "2026-12-30T01:38:14Z",
-          62
-        ]
-      ],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=5_EtOmP5YDw"
-    },
-    {
-      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-      "name": "グラニット",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UC1_HUmjQShLtT_MuZjry3hQ",
-      "isLive": true,
-      "liveSince": "2026-12-30T01:38:14Z",
-      "liveTitle": "【 poe2 】年末HCマルチ 誰が脱落するのか w/ぴりから 史門 【グラニット/ゆにれいど！】",
-      "lastEnd": "2026-12-27T08:37:18Z",
-      "lastTitle": "【 poe2 】HC act5まじで慎重に大胆に【グラニット/ゆにれいど！】",
-      "buckets": {
-        "today": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 18.0,
-          "peakViewers": 18
-        },
-        "week": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 18.0,
-          "peakViewers": 18
-        },
-        "month": {
-          "totalMinutes": 7357.8,
-          "gameMinutes": 0.0,
-          "totalHours": 122.63,
-          "gameHours": 0.0,
-          "sessions": 12,
-          "avgViewers": 11.6,
-          "peakViewers": 18
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "GIa695uOy7Q",
-          "videoUrl": "https://www.youtube.com/watch?v=GIa695uOy7Q",
-          "start": "2026-12-26T22:44:58Z",
-          "end": "2026-12-27T08:37:18Z",
-          "minutes": 592.3,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 poe2 】HC act5まじで慎重に大胆に【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 13,
-          "avgViewers": 11.0,
-          "samples": [
-            [
-              "2026-12-26T22:44:58Z",
-              9
-            ],
-            [
-              "2026-12-27T01:58:40Z",
-              13
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "riwbN57Fm4M",
-          "videoUrl": "https://www.youtube.com/watch?v=riwbN57Fm4M",
-          "start": "2026-12-26T01:19:17Z",
-          "end": "2026-12-26T07:26:12Z",
-          "minutes": 366.9,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 poe2 】初見のACT5をSCで見に行く！【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 9,
-          "avgViewers": 9.0,
-          "samples": [
-            [
-              "2026-12-26T01:19:17Z",
-              9
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "hHhMpZKeKP0",
-          "videoUrl": "https://www.youtube.com/watch?v=hHhMpZKeKP0",
-          "start": "2026-12-23T19:03:25Z",
-          "end": "2026-12-24T01:53:04Z",
-          "minutes": 409.6,
-          "startSource": "youtube",
-          "endSource": "youtube",
-          "title": "【 poe2 】act3~4 まで頑張る HC！【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 14,
-          "avgViewers": 14.0,
-          "samples": [
-            [
-              "2026-12-23T22:16:41Z",
-              14
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "j08ND2lIDSA",
-          "videoUrl": "https://www.youtube.com/watch?v=j08ND2lIDSA",
-          "start": "2026-12-22T23:21:48Z",
-          "end": "2026-12-23T10:51:57Z",
-          "minutes": 690.2,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 poe2 】本日はのんびりHCでactの序盤を走っていく【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 18,
-          "avgViewers": 15.5,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "P-UelU9B0zM",
-          "videoUrl": "https://www.youtube.com/watch?v=P-UelU9B0zM",
-          "start": "2026-12-20T08:37:49Z",
-          "end": "2026-12-20T14:49:40Z",
-          "minutes": 371.9,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 lol 】マスターに戻してシーズン終わらせるねん【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 9,
-          "avgViewers": 9.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "gyDNExiiCqU",
-          "videoUrl": "https://www.youtube.com/watch?v=gyDNExiiCqU",
-          "start": "2026-12-19T01:55:03Z",
-          "end": "2026-12-19T07:30:24Z",
-          "minutes": 335.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 ゼルダの伝説 時のオカリナ 】初見！倒すぜガノンドロフ！【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 10,
-          "avgViewers": 10.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "WqAOj8zYd-8",
-          "videoUrl": "https://www.youtube.com/watch?v=WqAOj8zYd-8",
-          "start": "2026-12-15T02:46:27Z",
-          "end": "2026-12-15T22:14:09Z",
-          "minutes": 1167.7,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 ゼルダの伝説 時のオカリナ 】初見！世界を救う…？俺に任せとけ【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 10,
-          "avgViewers": 10.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "vGZezLs_4MA",
-          "videoUrl": "https://www.youtube.com/watch?v=vGZezLs_4MA",
-          "start": "2026-12-10T10:38:45Z",
-          "end": "2026-12-11T03:52:08Z",
-          "minutes": 1033.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 ゼルダの伝説 時のオカリナ 】初見！大人になって荒廃した世界を救えるのか【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 18,
-          "avgViewers": 18.0,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ],
-      "liveViewers": 18,
-      "livePeakViewers": 18,
-      "liveAvgViewers": 18.0,
-      "liveSamples": [
-        [
-          "2026-12-30T01:38:14Z",
-          18
-        ]
-      ],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=7nwQ1h5rs7g"
+      ]
     },
     {
       "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
@@ -1222,6 +1396,203 @@
       ]
     },
     {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UC1_HUmjQShLtT_MuZjry3hQ",
+      "isLive": false,
+      "liveSince": null,
+      "liveTitle": null,
+      "lastEnd": "2026-12-30T08:39:25Z",
+      "lastTitle": "【 poe2 】年末HCマルチ 誰が脱落するのか w/ぴりから 史門 【グラニット/ゆにれいど！】",
+      "buckets": {
+        "today": {
+          "totalMinutes": 421.2,
+          "gameMinutes": 0.0,
+          "totalHours": 7.02,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 18.0,
+          "peakViewers": 18
+        },
+        "week": {
+          "totalMinutes": 421.2,
+          "gameMinutes": 0.0,
+          "totalHours": 7.02,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 18.0,
+          "peakViewers": 18
+        },
+        "month": {
+          "totalMinutes": 7779.0,
+          "gameMinutes": 0.0,
+          "totalHours": 129.65,
+          "gameHours": 0.0,
+          "sessions": 12,
+          "avgViewers": 11.9,
+          "peakViewers": 18
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "7nwQ1h5rs7g",
+          "videoUrl": "https://www.youtube.com/watch?v=7nwQ1h5rs7g",
+          "start": "2026-12-30T01:38:14Z",
+          "end": "2026-12-30T08:39:25Z",
+          "minutes": 421.2,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 poe2 】年末HCマルチ 誰が脱落するのか w/ぴりから 史門 【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 18,
+          "avgViewers": 18.0,
+          "samples": [
+            [
+              "2026-12-30T01:38:14Z",
+              18
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "GIa695uOy7Q",
+          "videoUrl": "https://www.youtube.com/watch?v=GIa695uOy7Q",
+          "start": "2026-12-26T22:44:58Z",
+          "end": "2026-12-27T08:37:18Z",
+          "minutes": 592.3,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 poe2 】HC act5まじで慎重に大胆に【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 13,
+          "avgViewers": 11.0,
+          "samples": [
+            [
+              "2026-12-26T22:44:58Z",
+              9
+            ],
+            [
+              "2026-12-27T01:58:40Z",
+              13
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "riwbN57Fm4M",
+          "videoUrl": "https://www.youtube.com/watch?v=riwbN57Fm4M",
+          "start": "2026-12-26T01:19:17Z",
+          "end": "2026-12-26T07:26:12Z",
+          "minutes": 366.9,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 poe2 】初見のACT5をSCで見に行く！【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 9,
+          "avgViewers": 9.0,
+          "samples": [
+            [
+              "2026-12-26T01:19:17Z",
+              9
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "hHhMpZKeKP0",
+          "videoUrl": "https://www.youtube.com/watch?v=hHhMpZKeKP0",
+          "start": "2026-12-23T19:03:25Z",
+          "end": "2026-12-24T01:53:04Z",
+          "minutes": 409.6,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "【 poe2 】act3~4 まで頑張る HC！【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 14,
+          "avgViewers": 14.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "j08ND2lIDSA",
+          "videoUrl": "https://www.youtube.com/watch?v=j08ND2lIDSA",
+          "start": "2026-12-22T23:21:48Z",
+          "end": "2026-12-23T10:51:57Z",
+          "minutes": 690.2,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 poe2 】本日はのんびりHCでactの序盤を走っていく【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 18,
+          "avgViewers": 15.5,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "P-UelU9B0zM",
+          "videoUrl": "https://www.youtube.com/watch?v=P-UelU9B0zM",
+          "start": "2026-12-20T08:37:49Z",
+          "end": "2026-12-20T14:49:40Z",
+          "minutes": 371.9,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 lol 】マスターに戻してシーズン終わらせるねん【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 9,
+          "avgViewers": 9.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "gyDNExiiCqU",
+          "videoUrl": "https://www.youtube.com/watch?v=gyDNExiiCqU",
+          "start": "2026-12-19T01:55:03Z",
+          "end": "2026-12-19T07:30:24Z",
+          "minutes": 335.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 ゼルダの伝説 時のオカリナ 】初見！倒すぜガノンドロフ！【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 10,
+          "avgViewers": 10.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "WqAOj8zYd-8",
+          "videoUrl": "https://www.youtube.com/watch?v=WqAOj8zYd-8",
+          "start": "2026-12-15T02:46:27Z",
+          "end": "2026-12-15T22:14:09Z",
+          "minutes": 1167.7,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 ゼルダの伝説 時のオカリナ 】初見！世界を救う…？俺に任せとけ【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 10,
+          "avgViewers": 10.0,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ]
+    },
+    {
       "channelId": "UCeTb2MQrm8UBChlecw7pQOA",
       "name": "赤彩みあ",
       "registered": true,
@@ -1795,199 +2166,6 @@
           "game": null,
           "peakViewers": 4,
           "avgViewers": 4.0,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ]
-    },
-    {
-      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-      "name": "愁子",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UCb8nGgTFAL6B5zOm060Ff3Q",
-      "isLive": false,
-      "liveSince": null,
-      "liveTitle": null,
-      "lastEnd": "2026-12-29T12:56:27Z",
-      "lastTitle": "Stray Children | ねむりの国から！オトナをわからせるダウナーお姉さん※ネタバレ注意 #愁子",
-      "buckets": {
-        "today": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 0,
-          "avgViewers": null,
-          "peakViewers": null
-        },
-        "week": {
-          "totalMinutes": 773.3,
-          "gameMinutes": 0.0,
-          "totalHours": 12.89,
-          "gameHours": 0.0,
-          "sessions": 2,
-          "avgViewers": 49.1,
-          "peakViewers": 59
-        },
-        "month": {
-          "totalMinutes": 6525.2,
-          "gameMinutes": 0.0,
-          "totalHours": 108.75,
-          "gameHours": 0.0,
-          "sessions": 13,
-          "avgViewers": 44.0,
-          "peakViewers": 148
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "QADJ6yOH4GM",
-          "videoUrl": "https://www.youtube.com/watch?v=QADJ6yOH4GM",
-          "start": "2026-12-29T04:25:54Z",
-          "end": "2026-12-29T12:56:27Z",
-          "minutes": 510.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "Stray Children | ねむりの国から！オトナをわからせるダウナーお姉さん※ネタバレ注意 #愁子",
-          "game": null,
-          "peakViewers": 44,
-          "avgViewers": 44.0,
-          "samples": [
-            [
-              "2026-12-29T04:25:54Z",
-              44
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "pqLQo_kwYCQ",
-          "videoUrl": "https://www.youtube.com/watch?v=pqLQo_kwYCQ",
-          "start": "2026-12-27T15:38:26Z",
-          "end": "2026-12-27T20:01:11Z",
-          "minutes": 262.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "Stardew Valley | ファーム雑談🌳この格好で夜のファームは冷えるね #愁子",
-          "game": null,
-          "peakViewers": 59,
-          "avgViewers": 59.0,
-          "samples": [
-            [
-              "2026-12-27T15:38:26Z",
-              59
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "xUQzvgMstmY",
-          "videoUrl": "https://www.youtube.com/watch?v=xUQzvgMstmY",
-          "start": "2026-12-26T12:30:58Z",
-          "end": "2026-12-26T18:02:22Z",
-          "minutes": 331.4,
-          "startSource": "youtube",
-          "endSource": "youtube",
-          "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.20 JTSクリスマス会＆初心者マーク卒業よ～！ #愁子",
-          "game": null,
-          "peakViewers": 33,
-          "avgViewers": 33.0,
-          "samples": [
-            [
-              "2026-12-26T14:23:22Z",
-              33
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "ZHljFPy3rII",
-          "videoUrl": "https://www.youtube.com/watch?v=ZHljFPy3rII",
-          "start": "2026-12-22T04:15:07Z",
-          "end": "2026-12-22T11:46:01Z",
-          "minutes": 450.9,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "Stray Children | ダウナーお姉さんがコドモたちの国へ…※ネタバレ注意 #愁子",
-          "game": null,
-          "peakViewers": 65,
-          "avgViewers": 65.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "7R1URFCk8Fw",
-          "videoUrl": "https://www.youtube.com/watch?v=7R1URFCk8Fw",
-          "start": "2026-12-21T01:20:59Z",
-          "end": "2026-12-21T07:40:14Z",
-          "minutes": 379.3,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "朝活 | 月曜からダウナーお姉さんと雑談 #愁子",
-          "game": null,
-          "peakViewers": 71,
-          "avgViewers": 71.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "S-I6HqRtI2s",
-          "videoUrl": "https://www.youtube.com/watch?v=S-I6HqRtI2s",
-          "start": "2026-12-19T01:55:03Z",
-          "end": "2026-12-19T07:30:24Z",
-          "minutes": 335.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "朝活 | 土曜の朝、言うまでもなく低音女子…お姉さんと雑談 #愁子",
-          "game": null,
-          "peakViewers": 148,
-          "avgViewers": 148.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "_paSqq2jl4A",
-          "videoUrl": "https://www.youtube.com/watch?v=_paSqq2jl4A",
-          "start": "2026-12-18T14:47:04Z",
-          "end": "2026-12-18T19:19:38Z",
-          "minutes": 272.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "Stardew Valley | 週末夜ファーマー低音お姉さん #愁子",
-          "game": null,
-          "peakViewers": 53,
-          "avgViewers": 53.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "wC7Iq0xzD50",
-          "videoUrl": "https://www.youtube.com/watch?v=wC7Iq0xzD50",
-          "start": "2026-12-17T14:28:00Z",
-          "end": "2026-12-17T19:13:49Z",
-          "minutes": 285.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.19 寒くとも寒くとも #愁子",
-          "game": null,
-          "peakViewers": 32,
-          "avgViewers": 32.0,
           "samples": [],
           "isTargetGame": false
         }
@@ -3349,184 +3527,6 @@
       ]
     },
     {
-      "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
-      "name": "七乃羽すず",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UCo3zRhsnXIieauvm6c-xwkA",
-      "isLive": false,
-      "liveSince": null,
-      "liveTitle": null,
-      "lastEnd": "2026-12-20T18:56:05Z",
-      "lastTitle": "【Forza Horizon6】 シーズンイベント！トライアルに挑む金色の無免許#68【#七乃羽すず┆すずみあ】",
-      "buckets": {
-        "today": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 0,
-          "avgViewers": null,
-          "peakViewers": null
-        },
-        "week": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 0,
-          "avgViewers": null,
-          "peakViewers": null
-        },
-        "month": {
-          "totalMinutes": 2474.6,
-          "gameMinutes": 0.0,
-          "totalHours": 41.24,
-          "gameHours": 0.0,
-          "sessions": 4,
-          "avgViewers": 82.1,
-          "peakViewers": 103
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
-          "name": "七乃羽すず",
-          "videoId": "o3K8ryHRhXM",
-          "videoUrl": "https://www.youtube.com/watch?v=o3K8ryHRhXM",
-          "start": "2026-12-20T14:49:40Z",
-          "end": "2026-12-20T18:56:05Z",
-          "minutes": 246.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【Forza Horizon6】 シーズンイベント！トライアルに挑む金色の無免許#68【#七乃羽すず┆すずみあ】",
-          "game": null,
-          "peakViewers": 74,
-          "avgViewers": 74.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
-          "name": "七乃羽すず",
-          "videoId": "XevP0990lUw",
-          "videoUrl": "https://www.youtube.com/watch?v=XevP0990lUw",
-          "start": "2026-12-19T07:30:24Z",
-          "end": "2026-12-19T13:33:45Z",
-          "minutes": 363.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【Forza Horizon6】 無免許爆走シーズンイベント！トライアルまで行けるのか！？#67【#七乃羽すず┆すずみあ】",
-          "game": null,
-          "peakViewers": 103,
-          "avgViewers": 103.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
-          "name": "七乃羽すず",
-          "videoId": "aPB1iuOrg68",
-          "videoUrl": "https://www.youtube.com/watch?v=aPB1iuOrg68",
-          "start": "2026-12-06T12:29:05Z",
-          "end": "2026-12-06T20:51:07Z",
-          "minutes": 502.0,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【感謝】1周年記念チェキ会する！誰でもどうぞ【#七乃羽すず┆すずみあ】",
-          "game": null,
-          "peakViewers": 74,
-          "avgViewers": 74.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
-          "name": "七乃羽すず",
-          "videoId": "AYm9pFmpO0k",
-          "videoUrl": "https://www.youtube.com/watch?v=AYm9pFmpO0k",
-          "start": "2026-12-01T12:10:04Z",
-          "end": "2026-12-02T10:52:50Z",
-          "minutes": 1362.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【Amazonブラックフライデー】便利ガジェットの掘り出し物をみんなで探す！愛用品も紹介【#七乃羽すず┆すずみあ】",
-          "game": null,
-          "peakViewers": 81,
-          "avgViewers": 81.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
-          "name": "七乃羽すず",
-          "videoId": "S2m5rzg0vKA",
-          "videoUrl": "https://www.youtube.com/watch?v=S2m5rzg0vKA",
-          "start": "2026-11-29T09:59:29Z",
-          "end": "2026-11-29T11:54:17Z",
-          "minutes": 114.8,
-          "startSource": "youtube",
-          "endSource": "youtube",
-          "title": "【雑談┊︎メンバー限定】2026.11月号｜最近の話とこれからの作戦会議【VTuber┊︎七乃羽すず】",
-          "game": null,
-          "peakViewers": null,
-          "avgViewers": null,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
-          "name": "七乃羽すず",
-          "videoId": "ENgfFN4Gxng",
-          "videoUrl": "https://www.youtube.com/watch?v=ENgfFN4Gxng",
-          "start": "2026-11-26T14:56:51Z",
-          "end": "2026-11-26T23:36:56Z",
-          "minutes": 520.1,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【雑談】バイオハザード展に行ってきた、ほか【#七乃羽すず┆すずみあ】",
-          "game": null,
-          "peakViewers": 46,
-          "avgViewers": 46.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
-          "name": "七乃羽すず",
-          "videoId": "EIrVLUSZGtU",
-          "videoUrl": "https://www.youtube.com/watch?v=EIrVLUSZGtU",
-          "start": "2026-11-17T10:41:39Z",
-          "end": "2026-11-17T19:26:12Z",
-          "minutes": 524.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【Forza Horizon6】走れ無免許！報酬をとりつくせ！ #56【#七乃羽すず┆すずみあ】",
-          "game": null,
-          "peakViewers": 109,
-          "avgViewers": 109.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
-          "name": "七乃羽すず",
-          "videoId": "JM2_V8ugcAs",
-          "videoUrl": "https://www.youtube.com/watch?v=JM2_V8ugcAs",
-          "start": "2026-11-13T13:20:25Z",
-          "end": "2026-11-13T20:36:03Z",
-          "minutes": 435.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【Forza Horizon6】行くぞ！シーズンイベント！金色の無免許#55【#七乃羽すず┆すずみあ】",
-          "game": null,
-          "peakViewers": 94,
-          "avgViewers": 94.0,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ]
-    },
-    {
       "channelId": "UCADIxr9ho7V60xs9gT9xWhA",
       "name": "輝 七瀬",
       "registered": true,
@@ -4082,6 +4082,38 @@
     }
   ],
   "recentSessions": [
+    {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "7nwQ1h5rs7g",
+      "videoUrl": "https://www.youtube.com/watch?v=7nwQ1h5rs7g",
+      "start": "2026-12-30T01:38:14Z",
+      "end": "2026-12-30T08:39:25Z",
+      "minutes": 421.2,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 poe2 】年末HCマルチ 誰が脱落するのか w/ぴりから 史門 【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 18,
+      "avgViewers": 18.0,
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "5_EtOmP5YDw",
+      "videoUrl": "https://www.youtube.com/watch?v=5_EtOmP5YDw",
+      "start": "2026-12-30T01:38:14Z",
+      "end": "2026-12-30T08:39:25Z",
+      "minutes": 421.2,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 #プチプラネット 】#22  🌳完全初見の超癒し系！お花の可能性を感じた🌸🌳【埼凰リンネ / YUMENOS】 #新人vtuber",
+      "game": null,
+      "peakViewers": 62,
+      "avgViewers": 62.0,
+      "isTargetGame": false
+    },
     {
       "channelId": "UCNGMMdEgYIUR6rC44v9aZ8w",
       "name": "瀬尾カザリ",
@@ -5008,38 +5040,6 @@
       "game": null,
       "peakViewers": 452,
       "avgViewers": 452.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UCRY2TC7xV6N_q9Fsx4Mp2Pw",
-      "name": "那和ツムグ",
-      "videoId": "C7V8pl9z-q4",
-      "videoUrl": "https://www.youtube.com/watch?v=C7V8pl9z-q4",
-      "start": "2026-12-25T15:59:02Z",
-      "end": "2026-12-25T21:14:40Z",
-      "minutes": 315.6,
-      "startSource": "observed",
-      "endSource": "observed",
-      "title": "【#VCRSTORY】Day11 曲にするぞ【YUMENOS/那和ツムグ】",
-      "game": null,
-      "peakViewers": 73,
-      "avgViewers": 73.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
-      "name": "埼凰リンネ",
-      "videoId": "ChFNB_LjrOc",
-      "videoUrl": "https://www.youtube.com/watch?v=ChFNB_LjrOc",
-      "start": "2026-12-25T15:59:02Z",
-      "end": "2026-12-25T21:14:40Z",
-      "minutes": 315.6,
-      "startSource": "observed",
-      "endSource": "observed",
-      "title": "【 飲み雑談 】MerryChristmas🎄こんな日はクリスマスパーティ？いや忘年会です！ゲスト楓原アサヒ🍁【埼凰リンネ / YUMENOS】#新人vtuber",
-      "game": null,
-      "peakViewers": 42,
-      "avgViewers": 42.0,
       "isTargetGame": false
     }
   ]
