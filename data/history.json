@@ -2,41 +2,41 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UCo3zRhsnXIieauvm6c-xwkA": {
-      "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
-      "name": "七乃羽すず",
-      "videoId": "N5QwJ7cUvnI",
-      "start": "2026-12-31T18:03:09Z",
+    "UC6FprWVXuULaY9mZOcqTe4A": {
+      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+      "name": "甘音あむ",
+      "videoId": "qpzmcF0KPtU",
+      "start": "2026-12-31T23:29:03Z",
       "startSource": "observed",
-      "title": "【Forza Horizon6】シーズンイベントで年越し！爆走無免許#71【#七乃羽すず┆すずみあ】",
+      "title": "【朝枠】1月1日はあさあむですよー【甘音あむ / ネオポルテ】",
       "game": null,
-      "peakViewers": 93,
+      "peakViewers": 225,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-31T18:03:09Z",
-      "lastSeenAt": "2026-12-31T18:03:09Z",
+      "firstSeenAt": "2026-12-31T23:29:03Z",
+      "lastSeenAt": "2026-12-31T23:29:03Z",
       "samples": [
         [
-          "2026-12-31T18:03:09Z",
-          93
+          "2026-12-31T23:29:03Z",
+          225
         ]
       ]
     },
-    "UCXUu1nCtDMAbasD0wAK1cdw": {
-      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
-      "name": "恋沼ミヤ",
-      "videoId": "mSCt4dZqOgM",
-      "start": "2026-12-31T18:03:09Z",
+    "UCJWTT5HZQbrkP1NUBwwVEbQ": {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "0ASN6zs1FIA",
+      "start": "2026-12-31T23:29:03Z",
       "startSource": "observed",
-      "title": "【年越し配信】年越しそば＆お酒を用意して2027年カウントダウン🎆みんなで乾杯しよ〜🍺➡年明け一発役満目指す麻雀参加型開催【VTuber/恋沼ミヤ】",
+      "title": "【朝活/雑談】#334［2027.1/1］2027年最初の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
       "game": null,
-      "peakViewers": 45,
+      "peakViewers": 865,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-31T18:03:09Z",
-      "lastSeenAt": "2026-12-31T18:03:09Z",
+      "firstSeenAt": "2026-12-31T23:29:03Z",
+      "lastSeenAt": "2026-12-31T23:29:03Z",
       "samples": [
         [
-          "2026-12-31T18:03:09Z",
-          45
+          "2026-12-31T23:29:03Z",
+          865
         ]
       ]
     }
@@ -16121,12 +16121,7 @@
       "game": null,
       "peakViewers": 19,
       "avgViewers": 19.0,
-      "samples": [
-        [
-          "2026-11-16T08:20:46Z",
-          19
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -23802,6 +23797,50 @@
         [
           "2026-12-31T10:29:28Z",
           57
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
+      "name": "七乃羽すず",
+      "videoId": "N5QwJ7cUvnI",
+      "videoUrl": "https://www.youtube.com/watch?v=N5QwJ7cUvnI",
+      "start": "2026-12-31T18:03:09Z",
+      "end": "2026-12-31T23:29:03Z",
+      "minutes": 325.9,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【Forza Horizon6】シーズンイベントで年越し！爆走無免許#71【#七乃羽すず┆すずみあ】",
+      "game": null,
+      "peakViewers": 93,
+      "avgViewers": 93.0,
+      "samples": [
+        [
+          "2026-12-31T18:03:09Z",
+          93
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+      "name": "恋沼ミヤ",
+      "videoId": "mSCt4dZqOgM",
+      "videoUrl": "https://www.youtube.com/watch?v=mSCt4dZqOgM",
+      "start": "2026-12-31T18:03:09Z",
+      "end": "2026-12-31T23:29:03Z",
+      "minutes": 325.9,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【年越し配信】年越しそば＆お酒を用意して2027年カウントダウン🎆みんなで乾杯しよ〜🍺➡年明け一発役満目指す麻雀参加型開催【VTuber/恋沼ミヤ】",
+      "game": null,
+      "peakViewers": 45,
+      "avgViewers": 45.0,
+      "samples": [
+        [
+          "2026-12-31T18:03:09Z",
+          45
         ]
       ],
       "isTargetGame": false
