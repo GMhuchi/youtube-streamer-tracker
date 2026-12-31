@@ -2,60 +2,41 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UC3Wxd3RwdF-3gwt-Bud0oEQ": {
-      "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
-      "name": "甘成じゅい",
-      "videoId": "YFD-2svfirA",
-      "start": "2026-12-31T10:29:28Z",
+    "UCo3zRhsnXIieauvm6c-xwkA": {
+      "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
+      "name": "七乃羽すず",
+      "videoId": "N5QwJ7cUvnI",
+      "start": "2026-12-31T18:03:09Z",
       "startSource": "observed",
-      "title": "年内２万人おめでたああああ！念願のプチお披露目もあり！今年最後の配信！〚 甘成じゅい/ゆにれいど！ 〛",
+      "title": "【Forza Horizon6】シーズンイベントで年越し！爆走無免許#71【#七乃羽すず┆すずみあ】",
       "game": null,
-      "peakViewers": 75,
+      "peakViewers": 93,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-31T10:29:28Z",
-      "lastSeenAt": "2026-12-31T10:29:28Z",
+      "firstSeenAt": "2026-12-31T18:03:09Z",
+      "lastSeenAt": "2026-12-31T18:03:09Z",
       "samples": [
         [
-          "2026-12-31T10:29:28Z",
-          75
-        ]
-      ]
-    },
-    "UCb8nGgTFAL6B5zOm060Ff3Q": {
-      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-      "name": "愁子",
-      "videoId": "meqwF4_XkFc",
-      "start": "2026-12-31T10:29:28Z",
-      "startSource": "observed",
-      "title": "Stray Children | 2周目！潜水艦からクリアまでいけるか！？※ネタバレ注意 #愁子",
-      "game": null,
-      "peakViewers": 32,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-31T10:29:28Z",
-      "lastSeenAt": "2026-12-31T10:29:28Z",
-      "samples": [
-        [
-          "2026-12-31T10:29:28Z",
-          32
+          "2026-12-31T18:03:09Z",
+          93
         ]
       ]
     },
     "UCXUu1nCtDMAbasD0wAK1cdw": {
       "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
       "name": "恋沼ミヤ",
-      "videoId": "FnSqJdy5jXA",
-      "start": "2026-12-31T10:29:28Z",
+      "videoId": "mSCt4dZqOgM",
+      "start": "2026-12-31T18:03:09Z",
       "startSource": "observed",
-      "title": "【#リスナー参加型】充電26%の人〜！？キミの条件でマスを開けろ🔥すべてのマスを埋める耐久！　 【VTuber/恋沼ミヤ】",
+      "title": "【年越し配信】年越しそば＆お酒を用意して2027年カウントダウン🎆みんなで乾杯しよ〜🍺➡年明け一発役満目指す麻雀参加型開催【VTuber/恋沼ミヤ】",
       "game": null,
-      "peakViewers": 57,
+      "peakViewers": 45,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-31T10:29:28Z",
-      "lastSeenAt": "2026-12-31T10:29:28Z",
+      "firstSeenAt": "2026-12-31T18:03:09Z",
+      "lastSeenAt": "2026-12-31T18:03:09Z",
       "samples": [
         [
-          "2026-12-31T10:29:28Z",
-          57
+          "2026-12-31T18:03:09Z",
+          45
         ]
       ]
     }
@@ -23755,6 +23736,72 @@
         [
           "2026-12-31T02:57:50Z",
           69
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
+      "name": "甘成じゅい",
+      "videoId": "YFD-2svfirA",
+      "videoUrl": "https://www.youtube.com/watch?v=YFD-2svfirA",
+      "start": "2026-12-31T10:29:28Z",
+      "end": "2026-12-31T18:03:09Z",
+      "minutes": 453.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "年内２万人おめでたああああ！念願のプチお披露目もあり！今年最後の配信！〚 甘成じゅい/ゆにれいど！ 〛",
+      "game": null,
+      "peakViewers": 75,
+      "avgViewers": 75.0,
+      "samples": [
+        [
+          "2026-12-31T10:29:28Z",
+          75
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+      "name": "愁子",
+      "videoId": "meqwF4_XkFc",
+      "videoUrl": "https://www.youtube.com/watch?v=meqwF4_XkFc",
+      "start": "2026-12-31T10:29:28Z",
+      "end": "2026-12-31T18:03:09Z",
+      "minutes": 453.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "Stray Children | 2周目！潜水艦からクリアまでいけるか！？※ネタバレ注意 #愁子",
+      "game": null,
+      "peakViewers": 32,
+      "avgViewers": 32.0,
+      "samples": [
+        [
+          "2026-12-31T10:29:28Z",
+          32
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+      "name": "恋沼ミヤ",
+      "videoId": "FnSqJdy5jXA",
+      "videoUrl": "https://www.youtube.com/watch?v=FnSqJdy5jXA",
+      "start": "2026-12-31T10:29:28Z",
+      "end": "2026-12-31T18:03:09Z",
+      "minutes": 453.7,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【#リスナー参加型】充電26%の人〜！？キミの条件でマスを開けろ🔥すべてのマスを埋める耐久！　 【VTuber/恋沼ミヤ】",
+      "game": null,
+      "peakViewers": 57,
+      "avgViewers": 57.0,
+      "samples": [
+        [
+          "2026-12-31T10:29:28Z",
+          57
         ]
       ],
       "isTargetGame": false
