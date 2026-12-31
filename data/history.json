@@ -2,22 +2,60 @@
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
   "open": {
-    "UC7W6gEF88kzL-mN8V_QxzVg": {
-      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
-      "name": "埼凰リンネ",
-      "videoId": "3HQWXcjQi24",
-      "start": "2026-12-31T02:57:50Z",
+    "UC3Wxd3RwdF-3gwt-Bud0oEQ": {
+      "channelId": "UC3Wxd3RwdF-3gwt-Bud0oEQ",
+      "name": "甘成じゅい",
+      "videoId": "YFD-2svfirA",
+      "start": "2026-12-31T10:29:28Z",
       "startSource": "observed",
-      "title": "【 #プチプラネット 】#23  🌳完全初見の超癒し系！2026年ラスト！年越しイベ！？🌳【埼凰リンネ / YUMENOS】 #新人vtuber",
+      "title": "年内２万人おめでたああああ！念願のプチお披露目もあり！今年最後の配信！〚 甘成じゅい/ゆにれいど！ 〛",
       "game": null,
-      "peakViewers": 69,
+      "peakViewers": 75,
       "isTargetGame": false,
-      "firstSeenAt": "2026-12-31T02:57:50Z",
-      "lastSeenAt": "2026-12-31T02:57:50Z",
+      "firstSeenAt": "2026-12-31T10:29:28Z",
+      "lastSeenAt": "2026-12-31T10:29:28Z",
       "samples": [
         [
-          "2026-12-31T02:57:50Z",
-          69
+          "2026-12-31T10:29:28Z",
+          75
+        ]
+      ]
+    },
+    "UCb8nGgTFAL6B5zOm060Ff3Q": {
+      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+      "name": "愁子",
+      "videoId": "meqwF4_XkFc",
+      "start": "2026-12-31T10:29:28Z",
+      "startSource": "observed",
+      "title": "Stray Children | 2周目！潜水艦からクリアまでいけるか！？※ネタバレ注意 #愁子",
+      "game": null,
+      "peakViewers": 32,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-31T10:29:28Z",
+      "lastSeenAt": "2026-12-31T10:29:28Z",
+      "samples": [
+        [
+          "2026-12-31T10:29:28Z",
+          32
+        ]
+      ]
+    },
+    "UCXUu1nCtDMAbasD0wAK1cdw": {
+      "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
+      "name": "恋沼ミヤ",
+      "videoId": "FnSqJdy5jXA",
+      "start": "2026-12-31T10:29:28Z",
+      "startSource": "observed",
+      "title": "【#リスナー参加型】充電26%の人〜！？キミの条件でマスを開けろ🔥すべてのマスを埋める耐久！　 【VTuber/恋沼ミヤ】",
+      "game": null,
+      "peakViewers": 57,
+      "isTargetGame": false,
+      "firstSeenAt": "2026-12-31T10:29:28Z",
+      "lastSeenAt": "2026-12-31T10:29:28Z",
+      "samples": [
+        [
+          "2026-12-31T10:29:28Z",
+          57
         ]
       ]
     }
@@ -23695,6 +23733,28 @@
         [
           "2026-12-30T22:27:28Z",
           563
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC7W6gEF88kzL-mN8V_QxzVg",
+      "name": "埼凰リンネ",
+      "videoId": "3HQWXcjQi24",
+      "videoUrl": "https://www.youtube.com/watch?v=3HQWXcjQi24",
+      "start": "2026-12-31T02:57:50Z",
+      "end": "2026-12-31T10:29:28Z",
+      "minutes": 451.6,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 #プチプラネット 】#23  🌳完全初見の超癒し系！2026年ラスト！年越しイベ！？🌳【埼凰リンネ / YUMENOS】 #新人vtuber",
+      "game": null,
+      "peakViewers": 69,
+      "avgViewers": 69.0,
+      "samples": [
+        [
+          "2026-12-31T02:57:50Z",
+          69
         ]
       ],
       "isTargetGame": false
