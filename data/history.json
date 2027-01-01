@@ -1,7 +1,103 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {},
+  "open": {
+    "UCEtUOMEAuAMz8dor89rt2RA": {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "OQAzlVCdnpU",
+      "start": "2027-01-01T12:29:32Z",
+      "startSource": "observed",
+      "title": "〖 ストリートファイター6 🔰〗 新年思い出すところからまたはじめますか🔥⚡ 〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 177,
+      "isTargetGame": false,
+      "firstSeenAt": "2027-01-01T12:29:32Z",
+      "lastSeenAt": "2027-01-01T12:29:32Z",
+      "samples": [
+        [
+          "2027-01-01T12:29:32Z",
+          177
+        ]
+      ]
+    },
+    "UCElYE3bfzjjmJ9xwjvro9Yw": {
+      "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
+      "name": "日裏クロ",
+      "videoId": "pZBUfxoKP5w",
+      "start": "2027-01-01T12:29:32Z",
+      "startSource": "observed",
+      "title": "【1/8192】新年同期と運試ししますよー【日裏クロ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 71,
+      "isTargetGame": false,
+      "firstSeenAt": "2027-01-01T12:29:32Z",
+      "lastSeenAt": "2027-01-01T12:29:32Z",
+      "samples": [
+        [
+          "2027-01-01T12:29:32Z",
+          71
+        ]
+      ]
+    },
+    "UCJWTT5HZQbrkP1NUBwwVEbQ": {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "TOZefMK6zbw",
+      "start": "2027-01-01T12:29:32Z",
+      "startSource": "observed",
+      "title": "【Detroit: Become Human】〖２周目：前編〗１年ぶりのデトロイト、全然覚えていないけど大丈夫？【望月ほぐの/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 560,
+      "isTargetGame": false,
+      "firstSeenAt": "2027-01-01T12:29:32Z",
+      "lastSeenAt": "2027-01-01T12:29:32Z",
+      "samples": [
+        [
+          "2027-01-01T12:29:32Z",
+          560
+        ]
+      ]
+    },
+    "UC1_HUmjQShLtT_MuZjry3hQ": {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "RJH7mOEQTYo",
+      "start": "2027-01-01T12:29:32Z",
+      "startSource": "observed",
+      "title": "【 poe2 】正月だろうがHCでエンドを回る 【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 9,
+      "isTargetGame": false,
+      "firstSeenAt": "2027-01-01T12:29:32Z",
+      "lastSeenAt": "2027-01-01T12:29:32Z",
+      "samples": [
+        [
+          "2027-01-01T12:29:32Z",
+          9
+        ]
+      ]
+    },
+    "UCb8nGgTFAL6B5zOm060Ff3Q": {
+      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+      "name": "愁子",
+      "videoId": "S-4fpbG1EJY",
+      "start": "2027-01-01T12:29:32Z",
+      "startSource": "observed",
+      "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.21夜！ 2027年はもっと、メロく。 #愁子",
+      "game": null,
+      "peakViewers": 87,
+      "isTargetGame": false,
+      "firstSeenAt": "2027-01-01T12:29:32Z",
+      "lastSeenAt": "2027-01-01T12:29:32Z",
+      "samples": [
+        [
+          "2027-01-01T12:29:32Z",
+          87
+        ]
+      ]
+    }
+  },
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
