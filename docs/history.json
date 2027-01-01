@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:29:32Z",
+  "updatedAt": "2027-01-01T20:21:58Z",
   "timezone": "Asia/Seoul (UTC+9)",
   "windows": {
     "today": "오늘 00:00부터",
@@ -16,30 +16,30 @@
   ],
   "totals": {
     "today": {
-      "totalMinutes": 1739.4,
+      "totalMinutes": 1609.9,
       "gameMinutes": 0.0,
-      "totalHours": 28.99,
+      "totalHours": 26.83,
       "gameHours": 0.0,
-      "sessions": 12,
-      "avgViewers": 211.7,
-      "peakViewers": 865
+      "sessions": 5,
+      "avgViewers": 128.0,
+      "peakViewers": 560
     },
     "week": {
-      "totalMinutes": 22470.5,
+      "totalMinutes": 24832.6,
       "gameMinutes": 0.0,
-      "totalHours": 374.51,
+      "totalHours": 413.88,
       "gameHours": 0.0,
       "sessions": 62,
-      "avgViewers": 184.7,
+      "avgViewers": 179.2,
       "peakViewers": 865
     },
     "month": {
-      "totalMinutes": 1739.4,
+      "totalMinutes": 4101.5,
       "gameMinutes": 0.0,
-      "totalHours": 28.99,
+      "totalHours": 68.36,
       "gameHours": 0.0,
       "sessions": 12,
-      "avgViewers": 211.7,
+      "avgViewers": 163.5,
       "peakViewers": 865
     }
   },
@@ -56,30 +56,30 @@
       "lastTitle": "【朝活/雑談】#334［2027.1/1］2027年最初の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
       "buckets": {
         "today": {
-          "totalMinutes": 269.1,
+          "totalMinutes": 322.0,
           "gameMinutes": 0.0,
-          "totalHours": 4.48,
+          "totalHours": 5.37,
           "gameHours": 0.0,
-          "sessions": 2,
-          "avgViewers": 865.0,
-          "peakViewers": 865
+          "sessions": 1,
+          "avgViewers": 286.0,
+          "peakViewers": 560
         },
         "week": {
-          "totalMinutes": 2250.6,
+          "totalMinutes": 2723.1,
           "gameMinutes": 0.0,
-          "totalHours": 37.51,
+          "totalHours": 45.38,
           "gameHours": 0.0,
           "sessions": 7,
-          "avgViewers": 665.8,
+          "avgViewers": 599.9,
           "peakViewers": 865
         },
         "month": {
-          "totalMinutes": 269.1,
+          "totalMinutes": 741.5,
           "gameMinutes": 0.0,
-          "totalHours": 4.48,
+          "totalHours": 12.36,
           "gameHours": 0.0,
           "sessions": 2,
-          "avgViewers": 865.0,
+          "avgViewers": 496.1,
           "peakViewers": 865
         }
       },
@@ -236,633 +236,20 @@
           "isTargetGame": false
         }
       ],
-      "liveViewers": 560,
+      "liveViewers": 12,
       "livePeakViewers": 560,
-      "liveAvgViewers": 560.0,
+      "liveAvgViewers": 286.0,
       "liveSamples": [
         [
           "2027-01-01T12:29:32Z",
           560
+        ],
+        [
+          "2027-01-01T20:21:58Z",
+          12
         ]
       ],
       "liveVideoUrl": "https://www.youtube.com/watch?v=TOZefMK6zbw"
-    },
-    {
-      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-      "name": "愁子",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UCb8nGgTFAL6B5zOm060Ff3Q",
-      "isLive": true,
-      "liveSince": "2027-01-01T12:29:32Z",
-      "liveTitle": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.21夜！ 2027年はもっと、メロく。 #愁子",
-      "lastEnd": "2026-12-31T18:03:09Z",
-      "lastTitle": "Stray Children | 2周目！潜水艦からクリアまでいけるか！？※ネタバレ注意 #愁子",
-      "buckets": {
-        "today": {
-          "totalMinutes": 183.2,
-          "gameMinutes": 0.0,
-          "totalHours": 3.05,
-          "gameHours": 0.0,
-          "sessions": 2,
-          "avgViewers": 32.0,
-          "peakViewers": 87
-        },
-        "week": {
-          "totalMinutes": 1700.6,
-          "gameMinutes": 0.0,
-          "totalHours": 28.34,
-          "gameHours": 0.0,
-          "sessions": 5,
-          "avgViewers": 43.7,
-          "peakViewers": 87
-        },
-        "month": {
-          "totalMinutes": 183.2,
-          "gameMinutes": 0.0,
-          "totalHours": 3.05,
-          "gameHours": 0.0,
-          "sessions": 2,
-          "avgViewers": 32.0,
-          "peakViewers": 87
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "meqwF4_XkFc",
-          "videoUrl": "https://www.youtube.com/watch?v=meqwF4_XkFc",
-          "start": "2026-12-31T10:29:28Z",
-          "end": "2026-12-31T18:03:09Z",
-          "minutes": 453.7,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "Stray Children | 2周目！潜水艦からクリアまでいけるか！？※ネタバレ注意 #愁子",
-          "game": null,
-          "peakViewers": 32,
-          "avgViewers": 32.0,
-          "samples": [
-            [
-              "2026-12-31T10:29:28Z",
-              32
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "_BJpOC6NR9o",
-          "videoUrl": "https://www.youtube.com/watch?v=_BJpOC6NR9o",
-          "start": "2026-12-30T08:39:25Z",
-          "end": "2026-12-30T16:33:00Z",
-          "minutes": 473.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "Stray Children | オトナの国から～2周目！ダウナーが保てないお姉さんのまったりプレイ※ネタバレ注意 #愁子",
-          "game": null,
-          "peakViewers": 46,
-          "avgViewers": 46.0,
-          "samples": [
-            [
-              "2026-12-30T08:39:25Z",
-              46
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "QADJ6yOH4GM",
-          "videoUrl": "https://www.youtube.com/watch?v=QADJ6yOH4GM",
-          "start": "2026-12-29T04:25:54Z",
-          "end": "2026-12-29T12:56:27Z",
-          "minutes": 510.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "Stray Children | ねむりの国から！オトナをわからせるダウナーお姉さん※ネタバレ注意 #愁子",
-          "game": null,
-          "peakViewers": 44,
-          "avgViewers": 44.0,
-          "samples": [
-            [
-              "2026-12-29T04:25:54Z",
-              44
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "pqLQo_kwYCQ",
-          "videoUrl": "https://www.youtube.com/watch?v=pqLQo_kwYCQ",
-          "start": "2026-12-27T15:38:26Z",
-          "end": "2026-12-27T20:01:11Z",
-          "minutes": 262.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "Stardew Valley | ファーム雑談🌳この格好で夜のファームは冷えるね #愁子",
-          "game": null,
-          "peakViewers": 59,
-          "avgViewers": 59.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "xUQzvgMstmY",
-          "videoUrl": "https://www.youtube.com/watch?v=xUQzvgMstmY",
-          "start": "2026-12-26T12:30:58Z",
-          "end": "2026-12-26T18:02:22Z",
-          "minutes": 331.4,
-          "startSource": "youtube",
-          "endSource": "youtube",
-          "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.20 JTSクリスマス会＆初心者マーク卒業よ～！ #愁子",
-          "game": null,
-          "peakViewers": 33,
-          "avgViewers": 33.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "ZHljFPy3rII",
-          "videoUrl": "https://www.youtube.com/watch?v=ZHljFPy3rII",
-          "start": "2026-12-22T04:15:07Z",
-          "end": "2026-12-22T11:46:01Z",
-          "minutes": 450.9,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "Stray Children | ダウナーお姉さんがコドモたちの国へ…※ネタバレ注意 #愁子",
-          "game": null,
-          "peakViewers": 65,
-          "avgViewers": 65.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "7R1URFCk8Fw",
-          "videoUrl": "https://www.youtube.com/watch?v=7R1URFCk8Fw",
-          "start": "2026-12-21T01:20:59Z",
-          "end": "2026-12-21T07:40:14Z",
-          "minutes": 379.3,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "朝活 | 月曜からダウナーお姉さんと雑談 #愁子",
-          "game": null,
-          "peakViewers": 71,
-          "avgViewers": 71.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
-          "name": "愁子",
-          "videoId": "S-I6HqRtI2s",
-          "videoUrl": "https://www.youtube.com/watch?v=S-I6HqRtI2s",
-          "start": "2026-12-19T01:55:03Z",
-          "end": "2026-12-19T07:30:24Z",
-          "minutes": 335.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "朝活 | 土曜の朝、言うまでもなく低音女子…お姉さんと雑談 #愁子",
-          "game": null,
-          "peakViewers": 148,
-          "avgViewers": 148.0,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ],
-      "liveViewers": 87,
-      "livePeakViewers": 87,
-      "liveAvgViewers": 87.0,
-      "liveSamples": [
-        [
-          "2027-01-01T12:29:32Z",
-          87
-        ]
-      ],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=S-4fpbG1EJY"
-    },
-    {
-      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-      "name": "グラニット",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UC1_HUmjQShLtT_MuZjry3hQ",
-      "isLive": true,
-      "liveSince": "2027-01-01T12:29:32Z",
-      "liveTitle": "【 poe2 】正月だろうがHCでエンドを回る 【グラニット/ゆにれいど！】",
-      "lastEnd": "2026-12-30T08:39:25Z",
-      "lastTitle": "【 poe2 】年末HCマルチ 誰が脱落するのか w/ぴりから 史門 【グラニット/ゆにれいど！】",
-      "buckets": {
-        "today": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 9.0,
-          "peakViewers": 9
-        },
-        "week": {
-          "totalMinutes": 421.2,
-          "gameMinutes": 0.0,
-          "totalHours": 7.02,
-          "gameHours": 0.0,
-          "sessions": 2,
-          "avgViewers": 18.0,
-          "peakViewers": 18
-        },
-        "month": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 9.0,
-          "peakViewers": 9
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "7nwQ1h5rs7g",
-          "videoUrl": "https://www.youtube.com/watch?v=7nwQ1h5rs7g",
-          "start": "2026-12-30T01:38:14Z",
-          "end": "2026-12-30T08:39:25Z",
-          "minutes": 421.2,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 poe2 】年末HCマルチ 誰が脱落するのか w/ぴりから 史門 【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 18,
-          "avgViewers": 18.0,
-          "samples": [
-            [
-              "2026-12-30T01:38:14Z",
-              18
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "GIa695uOy7Q",
-          "videoUrl": "https://www.youtube.com/watch?v=GIa695uOy7Q",
-          "start": "2026-12-26T22:44:58Z",
-          "end": "2026-12-27T08:37:18Z",
-          "minutes": 592.3,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 poe2 】HC act5まじで慎重に大胆に【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 13,
-          "avgViewers": 11.0,
-          "samples": [
-            [
-              "2026-12-26T22:44:58Z",
-              9
-            ],
-            [
-              "2026-12-27T01:58:40Z",
-              13
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "riwbN57Fm4M",
-          "videoUrl": "https://www.youtube.com/watch?v=riwbN57Fm4M",
-          "start": "2026-12-26T01:19:17Z",
-          "end": "2026-12-26T07:26:12Z",
-          "minutes": 366.9,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 poe2 】初見のACT5をSCで見に行く！【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 9,
-          "avgViewers": 9.0,
-          "samples": [
-            [
-              "2026-12-26T01:19:17Z",
-              9
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "hHhMpZKeKP0",
-          "videoUrl": "https://www.youtube.com/watch?v=hHhMpZKeKP0",
-          "start": "2026-12-23T19:03:25Z",
-          "end": "2026-12-24T01:53:04Z",
-          "minutes": 409.6,
-          "startSource": "youtube",
-          "endSource": "youtube",
-          "title": "【 poe2 】act3~4 まで頑張る HC！【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 14,
-          "avgViewers": 14.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "j08ND2lIDSA",
-          "videoUrl": "https://www.youtube.com/watch?v=j08ND2lIDSA",
-          "start": "2026-12-22T23:21:48Z",
-          "end": "2026-12-23T10:51:57Z",
-          "minutes": 690.2,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 poe2 】本日はのんびりHCでactの序盤を走っていく【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 18,
-          "avgViewers": 15.5,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "P-UelU9B0zM",
-          "videoUrl": "https://www.youtube.com/watch?v=P-UelU9B0zM",
-          "start": "2026-12-20T08:37:49Z",
-          "end": "2026-12-20T14:49:40Z",
-          "minutes": 371.9,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 lol 】マスターに戻してシーズン終わらせるねん【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 9,
-          "avgViewers": 9.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "gyDNExiiCqU",
-          "videoUrl": "https://www.youtube.com/watch?v=gyDNExiiCqU",
-          "start": "2026-12-19T01:55:03Z",
-          "end": "2026-12-19T07:30:24Z",
-          "minutes": 335.4,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 ゼルダの伝説 時のオカリナ 】初見！倒すぜガノンドロフ！【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 10,
-          "avgViewers": 10.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-          "name": "グラニット",
-          "videoId": "WqAOj8zYd-8",
-          "videoUrl": "https://www.youtube.com/watch?v=WqAOj8zYd-8",
-          "start": "2026-12-15T02:46:27Z",
-          "end": "2026-12-15T22:14:09Z",
-          "minutes": 1167.7,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "【 ゼルダの伝説 時のオカリナ 】初見！世界を救う…？俺に任せとけ【グラニット/ゆにれいど！】",
-          "game": null,
-          "peakViewers": 10,
-          "avgViewers": 10.0,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ],
-      "liveViewers": 9,
-      "livePeakViewers": 9,
-      "liveAvgViewers": 9.0,
-      "liveSamples": [
-        [
-          "2027-01-01T12:29:32Z",
-          9
-        ]
-      ],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=RJH7mOEQTYo"
-    },
-    {
-      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-      "name": "心白てと",
-      "registered": true,
-      "channelUrl": "https://www.youtube.com/channel/UCEtUOMEAuAMz8dor89rt2RA",
-      "isLive": true,
-      "liveSince": "2027-01-01T12:29:32Z",
-      "liveTitle": "〖 ストリートファイター6 🔰〗 新年思い出すところからまたはじめますか🔥⚡ 〖 心白てと / ネオポルテ 〗",
-      "lastEnd": "2026-12-31T02:57:50Z",
-      "lastTitle": "〖 Puzzle Together 〗 Contre-Jourありがとう⁺₊✦振り返りパズル✌Neo-Porte＠∞募〖 心白てと / ネオポルテ 〗",
-      "buckets": {
-        "today": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 177.0,
-          "peakViewers": 177
-        },
-        "week": {
-          "totalMinutes": 624.8,
-          "gameMinutes": 0.0,
-          "totalHours": 10.41,
-          "gameHours": 0.0,
-          "sessions": 2,
-          "avgViewers": 280.5,
-          "peakViewers": 353
-        },
-        "month": {
-          "totalMinutes": 0.0,
-          "gameMinutes": 0.0,
-          "totalHours": 0.0,
-          "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 177.0,
-          "peakViewers": 177
-        }
-      },
-      "recentSessions": [
-        {
-          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-          "name": "心白てと",
-          "videoId": "wkPLQLHv19Y",
-          "videoUrl": "https://www.youtube.com/watch?v=wkPLQLHv19Y",
-          "start": "2026-12-30T16:33:00Z",
-          "end": "2026-12-31T02:57:50Z",
-          "minutes": 624.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〖 Puzzle Together 〗 Contre-Jourありがとう⁺₊✦振り返りパズル✌Neo-Porte＠∞募〖 心白てと / ネオポルテ 〗",
-          "game": null,
-          "peakViewers": 353,
-          "avgViewers": 280.5,
-          "samples": [
-            [
-              "2026-12-30T16:33:00Z",
-              208
-            ],
-            [
-              "2026-12-30T22:27:28Z",
-              353
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-          "name": "心白てと",
-          "videoId": "0dGlf5Dj37I",
-          "videoUrl": "https://www.youtube.com/watch?v=0dGlf5Dj37I",
-          "start": "2026-12-27T01:58:40Z",
-          "end": "2026-12-27T08:37:18Z",
-          "minutes": 398.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〖 プチプラネット 〗 無限に探索してしまう 〖 心白てと / ネオポルテ 〗",
-          "game": null,
-          "peakViewers": 279,
-          "avgViewers": 279.0,
-          "samples": [
-            [
-              "2026-12-27T01:58:40Z",
-              279
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-          "name": "心白てと",
-          "videoId": "HBD7zCC3e3Q",
-          "videoUrl": "https://www.youtube.com/watch?v=HBD7zCC3e3Q",
-          "start": "2026-12-26T07:26:12Z",
-          "end": "2026-12-26T14:23:22Z",
-          "minutes": 417.2,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〖 APEX 〗 ミックステープもしたいし、ランクもいきたい.ᐟ.ᐟ⭐︎〖 心白てと / ネオポルテ 〗",
-          "game": null,
-          "peakViewers": 243,
-          "avgViewers": 243.0,
-          "samples": [
-            [
-              "2026-12-26T07:26:12Z",
-              243
-            ]
-          ],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-          "name": "心白てと",
-          "videoId": "u8Pg2Dv3SLc",
-          "videoUrl": "https://www.youtube.com/watch?v=u8Pg2Dv3SLc",
-          "start": "2026-12-25T15:59:02Z",
-          "end": "2026-12-25T21:14:40Z",
-          "minutes": 315.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〖 プチプラネット 〗 まったりゲームをまた始めてしまう 〖 心白てと / ネオポルテ 〗",
-          "game": null,
-          "peakViewers": 162,
-          "avgViewers": 162.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-          "name": "心白てと",
-          "videoId": "2oNdaGkmaT0",
-          "videoUrl": "https://www.youtube.com/watch?v=2oNdaGkmaT0",
-          "start": "2026-12-23T21:31:02Z",
-          "end": "2026-12-24T01:51:50Z",
-          "minutes": 260.8,
-          "startSource": "youtube",
-          "endSource": "youtube",
-          "title": "〖 てともに╎#14 〗 メリークリスマスイヴ🎵みんなクリスマスは何するの～！〖 心白てと / ネオポルテ 〗",
-          "game": null,
-          "peakViewers": 251,
-          "avgViewers": 251.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-          "name": "心白てと",
-          "videoId": "k_kVQzPOEKk",
-          "videoUrl": "https://www.youtube.com/watch?v=k_kVQzPOEKk",
-          "start": "2026-12-23T17:44:53Z",
-          "end": "2026-12-23T22:16:41Z",
-          "minutes": 271.8,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〖 Valorant 〗 久々ヴァロ！ソロからの22時半頃からフルパだよ⁺₊✦〖 心白てと / ネオポルテ 〗",
-          "game": null,
-          "peakViewers": 218,
-          "avgViewers": 218.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-          "name": "心白てと",
-          "videoId": "QvRS0uoQ4Rw",
-          "videoUrl": "https://www.youtube.com/watch?v=QvRS0uoQ4Rw",
-          "start": "2026-12-22T11:46:01Z",
-          "end": "2026-12-22T18:19:34Z",
-          "minutes": 393.6,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〖 World of Warships 〗 視聴者参加型.ᐟ.ᐟ⭐︎みんなでやろう⁺₊✦〖 心白てと / ネオポルテ 〗",
-          "game": null,
-          "peakViewers": 125,
-          "avgViewers": 125.0,
-          "samples": [],
-          "isTargetGame": false
-        },
-        {
-          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-          "name": "心白てと",
-          "videoId": "s4HVNeLhKco",
-          "videoUrl": "https://www.youtube.com/watch?v=s4HVNeLhKco",
-          "start": "2026-12-20T08:37:49Z",
-          "end": "2026-12-20T14:49:40Z",
-          "minutes": 371.9,
-          "startSource": "observed",
-          "endSource": "observed",
-          "title": "〖 APEX 〗 Peace祭.ᐟ.ᐟ決勝にいって優勝するぞおお / えでのあてと！〖 心白てと / ネオポルテ 〗",
-          "game": null,
-          "peakViewers": 260,
-          "avgViewers": 260.0,
-          "samples": [],
-          "isTargetGame": false
-        }
-      ],
-      "liveViewers": 177,
-      "livePeakViewers": 177,
-      "liveAvgViewers": 177.0,
-      "liveSamples": [
-        [
-          "2027-01-01T12:29:32Z",
-          177
-        ]
-      ],
-      "liveVideoUrl": "https://www.youtube.com/watch?v=OQAzlVCdnpU"
     },
     {
       "channelId": "UCElYE3bfzjjmJ9xwjvro9Yw",
@@ -876,31 +263,31 @@
       "lastTitle": "【 VCRSTORY 】警察のStory終焉！！ 最終日！【日裏クロ / ネオポルテ】",
       "buckets": {
         "today": {
-          "totalMinutes": 0.0,
+          "totalMinutes": 322.0,
           "gameMinutes": 0.0,
-          "totalHours": 0.0,
+          "totalHours": 5.37,
           "gameHours": 0.0,
           "sessions": 1,
-          "avgViewers": 71.0,
-          "peakViewers": 71
+          "avgViewers": 81.0,
+          "peakViewers": 91
         },
         "week": {
-          "totalMinutes": 1711.2,
+          "totalMinutes": 2183.6,
           "gameMinutes": 0.0,
-          "totalHours": 28.52,
+          "totalHours": 36.39,
           "gameHours": 0.0,
           "sessions": 5,
-          "avgViewers": 35.0,
-          "peakViewers": 71
+          "avgViewers": 45.0,
+          "peakViewers": 91
         },
         "month": {
-          "totalMinutes": 0.0,
+          "totalMinutes": 472.4,
           "gameMinutes": 0.0,
-          "totalHours": 0.0,
+          "totalHours": 7.87,
           "gameHours": 0.0,
           "sessions": 1,
-          "avgViewers": 71.0,
-          "peakViewers": 71
+          "avgViewers": 81.0,
+          "peakViewers": 91
         }
       },
       "recentSessions": [
@@ -1056,16 +443,213 @@
           "isTargetGame": false
         }
       ],
-      "liveViewers": 71,
-      "livePeakViewers": 71,
-      "liveAvgViewers": 71.0,
+      "liveViewers": 91,
+      "livePeakViewers": 91,
+      "liveAvgViewers": 81.0,
       "liveSamples": [
         [
           "2027-01-01T12:29:32Z",
           71
+        ],
+        [
+          "2027-01-01T20:21:58Z",
+          91
         ]
       ],
       "liveVideoUrl": "https://www.youtube.com/watch?v=pZBUfxoKP5w"
+    },
+    {
+      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+      "name": "愁子",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UCb8nGgTFAL6B5zOm060Ff3Q",
+      "isLive": false,
+      "liveSince": null,
+      "liveTitle": null,
+      "lastEnd": "2027-01-01T20:21:58Z",
+      "lastTitle": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.21夜！ 2027年はもっと、メロく。 #愁子",
+      "buckets": {
+        "today": {
+          "totalMinutes": 322.0,
+          "gameMinutes": 0.0,
+          "totalHours": 5.37,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 87.0,
+          "peakViewers": 87
+        },
+        "week": {
+          "totalMinutes": 2173.0,
+          "gameMinutes": 0.0,
+          "totalHours": 36.22,
+          "gameHours": 0.0,
+          "sessions": 5,
+          "avgViewers": 53.1,
+          "peakViewers": 87
+        },
+        "month": {
+          "totalMinutes": 655.6,
+          "gameMinutes": 0.0,
+          "totalHours": 10.93,
+          "gameHours": 0.0,
+          "sessions": 2,
+          "avgViewers": 71.6,
+          "peakViewers": 87
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "S-4fpbG1EJY",
+          "videoUrl": "https://www.youtube.com/watch?v=S-4fpbG1EJY",
+          "start": "2027-01-01T12:29:32Z",
+          "end": "2027-01-01T20:21:58Z",
+          "minutes": 472.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.21夜！ 2027年はもっと、メロく。 #愁子",
+          "game": null,
+          "peakViewers": 87,
+          "avgViewers": 87.0,
+          "samples": [
+            [
+              "2027-01-01T12:29:32Z",
+              87
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "meqwF4_XkFc",
+          "videoUrl": "https://www.youtube.com/watch?v=meqwF4_XkFc",
+          "start": "2026-12-31T10:29:28Z",
+          "end": "2026-12-31T18:03:09Z",
+          "minutes": 453.7,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "Stray Children | 2周目！潜水艦からクリアまでいけるか！？※ネタバレ注意 #愁子",
+          "game": null,
+          "peakViewers": 32,
+          "avgViewers": 32.0,
+          "samples": [
+            [
+              "2026-12-31T10:29:28Z",
+              32
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "_BJpOC6NR9o",
+          "videoUrl": "https://www.youtube.com/watch?v=_BJpOC6NR9o",
+          "start": "2026-12-30T08:39:25Z",
+          "end": "2026-12-30T16:33:00Z",
+          "minutes": 473.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "Stray Children | オトナの国から～2周目！ダウナーが保てないお姉さんのまったりプレイ※ネタバレ注意 #愁子",
+          "game": null,
+          "peakViewers": 46,
+          "avgViewers": 46.0,
+          "samples": [
+            [
+              "2026-12-30T08:39:25Z",
+              46
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "QADJ6yOH4GM",
+          "videoUrl": "https://www.youtube.com/watch?v=QADJ6yOH4GM",
+          "start": "2026-12-29T04:25:54Z",
+          "end": "2026-12-29T12:56:27Z",
+          "minutes": 510.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "Stray Children | ねむりの国から！オトナをわからせるダウナーお姉さん※ネタバレ注意 #愁子",
+          "game": null,
+          "peakViewers": 44,
+          "avgViewers": 44.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "pqLQo_kwYCQ",
+          "videoUrl": "https://www.youtube.com/watch?v=pqLQo_kwYCQ",
+          "start": "2026-12-27T15:38:26Z",
+          "end": "2026-12-27T20:01:11Z",
+          "minutes": 262.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "Stardew Valley | ファーム雑談🌳この格好で夜のファームは冷えるね #愁子",
+          "game": null,
+          "peakViewers": 59,
+          "avgViewers": 59.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "xUQzvgMstmY",
+          "videoUrl": "https://www.youtube.com/watch?v=xUQzvgMstmY",
+          "start": "2026-12-26T12:30:58Z",
+          "end": "2026-12-26T18:02:22Z",
+          "minutes": 331.4,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.20 JTSクリスマス会＆初心者マーク卒業よ～！ #愁子",
+          "game": null,
+          "peakViewers": 33,
+          "avgViewers": 33.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "ZHljFPy3rII",
+          "videoUrl": "https://www.youtube.com/watch?v=ZHljFPy3rII",
+          "start": "2026-12-22T04:15:07Z",
+          "end": "2026-12-22T11:46:01Z",
+          "minutes": 450.9,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "Stray Children | ダウナーお姉さんがコドモたちの国へ…※ネタバレ注意 #愁子",
+          "game": null,
+          "peakViewers": 65,
+          "avgViewers": 65.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+          "name": "愁子",
+          "videoId": "7R1URFCk8Fw",
+          "videoUrl": "https://www.youtube.com/watch?v=7R1URFCk8Fw",
+          "start": "2026-12-21T01:20:59Z",
+          "end": "2026-12-21T07:40:14Z",
+          "minutes": 379.3,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "朝活 | 月曜からダウナーお姉さんと雑談 #愁子",
+          "game": null,
+          "peakViewers": 71,
+          "avgViewers": 71.0,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ]
     },
     {
       "channelId": "UCXUu1nCtDMAbasD0wAK1cdw",
@@ -1079,13 +663,13 @@
       "lastTitle": "【年越し配信】年越しそば＆お酒を用意して2027年カウントダウン🎆みんなで乾杯しよ〜🍺➡年明け一発役満目指す麻雀参加型開催【VTuber/恋沼ミヤ】",
       "buckets": {
         "today": {
-          "totalMinutes": 509.0,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 8.48,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 2,
-          "avgViewers": 49.3,
-          "peakViewers": 57
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 779.6,
@@ -1261,6 +845,400 @@
       ]
     },
     {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UC1_HUmjQShLtT_MuZjry3hQ",
+      "isLive": false,
+      "liveSince": null,
+      "liveTitle": null,
+      "lastEnd": "2027-01-01T20:21:58Z",
+      "lastTitle": "【 poe2 】正月だろうがHCでエンドを回る 【グラニット/ゆにれいど！】",
+      "buckets": {
+        "today": {
+          "totalMinutes": 322.0,
+          "gameMinutes": 0.0,
+          "totalHours": 5.37,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 9.0,
+          "peakViewers": 9
+        },
+        "week": {
+          "totalMinutes": 893.6,
+          "gameMinutes": 0.0,
+          "totalHours": 14.89,
+          "gameHours": 0.0,
+          "sessions": 2,
+          "avgViewers": 13.2,
+          "peakViewers": 18
+        },
+        "month": {
+          "totalMinutes": 472.4,
+          "gameMinutes": 0.0,
+          "totalHours": 7.87,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 9.0,
+          "peakViewers": 9
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "RJH7mOEQTYo",
+          "videoUrl": "https://www.youtube.com/watch?v=RJH7mOEQTYo",
+          "start": "2027-01-01T12:29:32Z",
+          "end": "2027-01-01T20:21:58Z",
+          "minutes": 472.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 poe2 】正月だろうがHCでエンドを回る 【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 9,
+          "avgViewers": 9.0,
+          "samples": [
+            [
+              "2027-01-01T12:29:32Z",
+              9
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "7nwQ1h5rs7g",
+          "videoUrl": "https://www.youtube.com/watch?v=7nwQ1h5rs7g",
+          "start": "2026-12-30T01:38:14Z",
+          "end": "2026-12-30T08:39:25Z",
+          "minutes": 421.2,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 poe2 】年末HCマルチ 誰が脱落するのか w/ぴりから 史門 【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 18,
+          "avgViewers": 18.0,
+          "samples": [
+            [
+              "2026-12-30T01:38:14Z",
+              18
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "GIa695uOy7Q",
+          "videoUrl": "https://www.youtube.com/watch?v=GIa695uOy7Q",
+          "start": "2026-12-26T22:44:58Z",
+          "end": "2026-12-27T08:37:18Z",
+          "minutes": 592.3,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 poe2 】HC act5まじで慎重に大胆に【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 13,
+          "avgViewers": 11.0,
+          "samples": [
+            [
+              "2026-12-26T22:44:58Z",
+              9
+            ],
+            [
+              "2026-12-27T01:58:40Z",
+              13
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "riwbN57Fm4M",
+          "videoUrl": "https://www.youtube.com/watch?v=riwbN57Fm4M",
+          "start": "2026-12-26T01:19:17Z",
+          "end": "2026-12-26T07:26:12Z",
+          "minutes": 366.9,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 poe2 】初見のACT5をSCで見に行く！【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 9,
+          "avgViewers": 9.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "hHhMpZKeKP0",
+          "videoUrl": "https://www.youtube.com/watch?v=hHhMpZKeKP0",
+          "start": "2026-12-23T19:03:25Z",
+          "end": "2026-12-24T01:53:04Z",
+          "minutes": 409.6,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "【 poe2 】act3~4 まで頑張る HC！【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 14,
+          "avgViewers": 14.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "j08ND2lIDSA",
+          "videoUrl": "https://www.youtube.com/watch?v=j08ND2lIDSA",
+          "start": "2026-12-22T23:21:48Z",
+          "end": "2026-12-23T10:51:57Z",
+          "minutes": 690.2,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 poe2 】本日はのんびりHCでactの序盤を走っていく【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 18,
+          "avgViewers": 15.5,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "P-UelU9B0zM",
+          "videoUrl": "https://www.youtube.com/watch?v=P-UelU9B0zM",
+          "start": "2026-12-20T08:37:49Z",
+          "end": "2026-12-20T14:49:40Z",
+          "minutes": 371.9,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 lol 】マスターに戻してシーズン終わらせるねん【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 9,
+          "avgViewers": 9.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+          "name": "グラニット",
+          "videoId": "gyDNExiiCqU",
+          "videoUrl": "https://www.youtube.com/watch?v=gyDNExiiCqU",
+          "start": "2026-12-19T01:55:03Z",
+          "end": "2026-12-19T07:30:24Z",
+          "minutes": 335.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "【 ゼルダの伝説 時のオカリナ 】初見！倒すぜガノンドロフ！【グラニット/ゆにれいど！】",
+          "game": null,
+          "peakViewers": 10,
+          "avgViewers": 10.0,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ]
+    },
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "registered": true,
+      "channelUrl": "https://www.youtube.com/channel/UCEtUOMEAuAMz8dor89rt2RA",
+      "isLive": false,
+      "liveSince": null,
+      "liveTitle": null,
+      "lastEnd": "2027-01-01T20:21:58Z",
+      "lastTitle": "〖 ストリートファイター6 🔰〗 新年思い出すところからまたはじめますか🔥⚡ 〖 心白てと / ネオポルテ 〗",
+      "buckets": {
+        "today": {
+          "totalMinutes": 322.0,
+          "gameMinutes": 0.0,
+          "totalHours": 5.37,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 177.0,
+          "peakViewers": 177
+        },
+        "week": {
+          "totalMinutes": 1097.3,
+          "gameMinutes": 0.0,
+          "totalHours": 18.29,
+          "gameHours": 0.0,
+          "sessions": 2,
+          "avgViewers": 235.9,
+          "peakViewers": 353
+        },
+        "month": {
+          "totalMinutes": 472.4,
+          "gameMinutes": 0.0,
+          "totalHours": 7.87,
+          "gameHours": 0.0,
+          "sessions": 1,
+          "avgViewers": 177.0,
+          "peakViewers": 177
+        }
+      },
+      "recentSessions": [
+        {
+          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+          "name": "心白てと",
+          "videoId": "OQAzlVCdnpU",
+          "videoUrl": "https://www.youtube.com/watch?v=OQAzlVCdnpU",
+          "start": "2027-01-01T12:29:32Z",
+          "end": "2027-01-01T20:21:58Z",
+          "minutes": 472.4,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〖 ストリートファイター6 🔰〗 新年思い出すところからまたはじめますか🔥⚡ 〖 心白てと / ネオポルテ 〗",
+          "game": null,
+          "peakViewers": 177,
+          "avgViewers": 177.0,
+          "samples": [
+            [
+              "2027-01-01T12:29:32Z",
+              177
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+          "name": "心白てと",
+          "videoId": "wkPLQLHv19Y",
+          "videoUrl": "https://www.youtube.com/watch?v=wkPLQLHv19Y",
+          "start": "2026-12-30T16:33:00Z",
+          "end": "2026-12-31T02:57:50Z",
+          "minutes": 624.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〖 Puzzle Together 〗 Contre-Jourありがとう⁺₊✦振り返りパズル✌Neo-Porte＠∞募〖 心白てと / ネオポルテ 〗",
+          "game": null,
+          "peakViewers": 353,
+          "avgViewers": 280.5,
+          "samples": [
+            [
+              "2026-12-30T16:33:00Z",
+              208
+            ],
+            [
+              "2026-12-30T22:27:28Z",
+              353
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+          "name": "心白てと",
+          "videoId": "0dGlf5Dj37I",
+          "videoUrl": "https://www.youtube.com/watch?v=0dGlf5Dj37I",
+          "start": "2026-12-27T01:58:40Z",
+          "end": "2026-12-27T08:37:18Z",
+          "minutes": 398.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〖 プチプラネット 〗 無限に探索してしまう 〖 心白てと / ネオポルテ 〗",
+          "game": null,
+          "peakViewers": 279,
+          "avgViewers": 279.0,
+          "samples": [
+            [
+              "2026-12-27T01:58:40Z",
+              279
+            ]
+          ],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+          "name": "心白てと",
+          "videoId": "HBD7zCC3e3Q",
+          "videoUrl": "https://www.youtube.com/watch?v=HBD7zCC3e3Q",
+          "start": "2026-12-26T07:26:12Z",
+          "end": "2026-12-26T14:23:22Z",
+          "minutes": 417.2,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〖 APEX 〗 ミックステープもしたいし、ランクもいきたい.ᐟ.ᐟ⭐︎〖 心白てと / ネオポルテ 〗",
+          "game": null,
+          "peakViewers": 243,
+          "avgViewers": 243.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+          "name": "心白てと",
+          "videoId": "u8Pg2Dv3SLc",
+          "videoUrl": "https://www.youtube.com/watch?v=u8Pg2Dv3SLc",
+          "start": "2026-12-25T15:59:02Z",
+          "end": "2026-12-25T21:14:40Z",
+          "minutes": 315.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〖 プチプラネット 〗 まったりゲームをまた始めてしまう 〖 心白てと / ネオポルテ 〗",
+          "game": null,
+          "peakViewers": 162,
+          "avgViewers": 162.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+          "name": "心白てと",
+          "videoId": "2oNdaGkmaT0",
+          "videoUrl": "https://www.youtube.com/watch?v=2oNdaGkmaT0",
+          "start": "2026-12-23T21:31:02Z",
+          "end": "2026-12-24T01:51:50Z",
+          "minutes": 260.8,
+          "startSource": "youtube",
+          "endSource": "youtube",
+          "title": "〖 てともに╎#14 〗 メリークリスマスイヴ🎵みんなクリスマスは何するの～！〖 心白てと / ネオポルテ 〗",
+          "game": null,
+          "peakViewers": 251,
+          "avgViewers": 251.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+          "name": "心白てと",
+          "videoId": "k_kVQzPOEKk",
+          "videoUrl": "https://www.youtube.com/watch?v=k_kVQzPOEKk",
+          "start": "2026-12-23T17:44:53Z",
+          "end": "2026-12-23T22:16:41Z",
+          "minutes": 271.8,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〖 Valorant 〗 久々ヴァロ！ソロからの22時半頃からフルパだよ⁺₊✦〖 心白てと / ネオポルテ 〗",
+          "game": null,
+          "peakViewers": 218,
+          "avgViewers": 218.0,
+          "samples": [],
+          "isTargetGame": false
+        },
+        {
+          "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+          "name": "心白てと",
+          "videoId": "QvRS0uoQ4Rw",
+          "videoUrl": "https://www.youtube.com/watch?v=QvRS0uoQ4Rw",
+          "start": "2026-12-22T11:46:01Z",
+          "end": "2026-12-22T18:19:34Z",
+          "minutes": 393.6,
+          "startSource": "observed",
+          "endSource": "observed",
+          "title": "〖 World of Warships 〗 視聴者参加型.ᐟ.ᐟ⭐︎みんなでやろう⁺₊✦〖 心白てと / ネオポルテ 〗",
+          "game": null,
+          "peakViewers": 125,
+          "avgViewers": 125.0,
+          "samples": [],
+          "isTargetGame": false
+        }
+      ]
+    },
+    {
       "channelId": "UCo3zRhsnXIieauvm6c-xwkA",
       "name": "七乃羽すず",
       "registered": true,
@@ -1272,13 +1250,13 @@
       "lastTitle": "【Forza Horizon6】シーズンイベントで年越し！爆走無免許#71【#七乃羽すず┆すずみあ】",
       "buckets": {
         "today": {
-          "totalMinutes": 325.9,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 5.43,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 93.0,
-          "peakViewers": 93
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 799.5,
@@ -1460,13 +1438,13 @@
       "lastTitle": "【朝枠】1月1日はあさあむですよー【甘音あむ / ネオポルテ】",
       "buckets": {
         "today": {
-          "totalMinutes": 269.1,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 4.48,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 225.0,
-          "peakViewers": 225
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 1254.2,
@@ -1653,13 +1631,13 @@
       "lastTitle": "年内２万人おめでたああああ！念願のプチお披露目もあり！今年最後の配信！〚 甘成じゅい/ゆにれいど！ 〛",
       "buckets": {
         "today": {
-          "totalMinutes": 183.2,
+          "totalMinutes": 0.0,
           "gameMinutes": 0.0,
-          "totalHours": 3.05,
+          "totalHours": 0.0,
           "gameHours": 0.0,
-          "sessions": 1,
-          "avgViewers": 75.0,
-          "peakViewers": 75
+          "sessions": 0,
+          "avgViewers": null,
+          "peakViewers": null
         },
         "week": {
           "totalMinutes": 1084.3,
@@ -3815,12 +3793,7 @@
           "game": null,
           "peakViewers": 7,
           "avgViewers": 7.0,
-          "samples": [
-            [
-              "2026-12-25T08:39:17Z",
-              7
-            ]
-          ],
+          "samples": [],
           "isTargetGame": false
         },
         {
@@ -4122,6 +4095,54 @@
     }
   ],
   "recentSessions": [
+    {
+      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
+      "name": "心白てと",
+      "videoId": "OQAzlVCdnpU",
+      "videoUrl": "https://www.youtube.com/watch?v=OQAzlVCdnpU",
+      "start": "2027-01-01T12:29:32Z",
+      "end": "2027-01-01T20:21:58Z",
+      "minutes": 472.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "〖 ストリートファイター6 🔰〗 新年思い出すところからまたはじめますか🔥⚡ 〖 心白てと / ネオポルテ 〗",
+      "game": null,
+      "peakViewers": 177,
+      "avgViewers": 177.0,
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
+      "name": "グラニット",
+      "videoId": "RJH7mOEQTYo",
+      "videoUrl": "https://www.youtube.com/watch?v=RJH7mOEQTYo",
+      "start": "2027-01-01T12:29:32Z",
+      "end": "2027-01-01T20:21:58Z",
+      "minutes": 472.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【 poe2 】正月だろうがHCでエンドを回る 【グラニット/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 9,
+      "avgViewers": 9.0,
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
+      "name": "愁子",
+      "videoId": "S-4fpbG1EJY",
+      "videoUrl": "https://www.youtube.com/watch?v=S-4fpbG1EJY",
+      "start": "2027-01-01T12:29:32Z",
+      "end": "2027-01-01T20:21:58Z",
+      "minutes": 472.4,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "#ストグラSeason2 GTAV | メロイシ ユーコ Day.21夜！ 2027年はもっと、メロく。 #愁子",
+      "game": null,
+      "peakViewers": 87,
+      "avgViewers": 87.0,
+      "isTargetGame": false
+    },
     {
       "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
       "name": "甘音あむ",
@@ -5032,54 +5053,6 @@
       "game": null,
       "peakViewers": 70,
       "avgViewers": 70.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UCEtUOMEAuAMz8dor89rt2RA",
-      "name": "心白てと",
-      "videoId": "0dGlf5Dj37I",
-      "videoUrl": "https://www.youtube.com/watch?v=0dGlf5Dj37I",
-      "start": "2026-12-27T01:58:40Z",
-      "end": "2026-12-27T08:37:18Z",
-      "minutes": 398.6,
-      "startSource": "observed",
-      "endSource": "observed",
-      "title": "〖 プチプラネット 〗 無限に探索してしまう 〖 心白てと / ネオポルテ 〗",
-      "game": null,
-      "peakViewers": 279,
-      "avgViewers": 279.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UCAS1tKQTTPVw4-TFnKTzvnw",
-      "name": "水上蒼太",
-      "videoId": "Wia2Aup5MKM",
-      "videoUrl": "https://www.youtube.com/watch?v=Wia2Aup5MKM",
-      "start": "2026-12-27T01:58:40Z",
-      "end": "2026-12-27T08:37:18Z",
-      "minutes": 398.6,
-      "startSource": "observed",
-      "endSource": "observed",
-      "title": "【朝活/雑談】年に一回あるかないかの朝配信を開始する【水上蒼太/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 48,
-      "avgViewers": 48.0,
-      "isTargetGame": false
-    },
-    {
-      "channelId": "UC1_HUmjQShLtT_MuZjry3hQ",
-      "name": "グラニット",
-      "videoId": "GIa695uOy7Q",
-      "videoUrl": "https://www.youtube.com/watch?v=GIa695uOy7Q",
-      "start": "2026-12-26T22:44:58Z",
-      "end": "2026-12-27T08:37:18Z",
-      "minutes": 592.3,
-      "startSource": "observed",
-      "endSource": "observed",
-      "title": "【 poe2 】HC act5まじで慎重に大胆に【グラニット/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 13,
-      "avgViewers": 11.0,
       "isTargetGame": false
     }
   ]
