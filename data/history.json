@@ -1,46 +1,7 @@
 {
   "_설명": "방송 이력 원본 데이터입니다. track.py가 매 확인 주기에 자동으로 갱신하므로 직접 수정할 필요는 없습니다. open = 지금 진행 중인 방송(채널ID -> 세션), sessions = 끝난 방송 기록.",
   "version": 1,
-  "open": {
-    "UC6FprWVXuULaY9mZOcqTe4A": {
-      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
-      "name": "甘音あむ",
-      "videoId": "qpzmcF0KPtU",
-      "start": "2026-12-31T23:29:03Z",
-      "startSource": "observed",
-      "title": "【朝枠】1月1日はあさあむですよー【甘音あむ / ネオポルテ】",
-      "game": null,
-      "peakViewers": 225,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-31T23:29:03Z",
-      "lastSeenAt": "2026-12-31T23:29:03Z",
-      "samples": [
-        [
-          "2026-12-31T23:29:03Z",
-          225
-        ]
-      ]
-    },
-    "UCJWTT5HZQbrkP1NUBwwVEbQ": {
-      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
-      "name": "望月ほぐの",
-      "videoId": "0ASN6zs1FIA",
-      "start": "2026-12-31T23:29:03Z",
-      "startSource": "observed",
-      "title": "【朝活/雑談】#334［2027.1/1］2027年最初の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
-      "game": null,
-      "peakViewers": 865,
-      "isTargetGame": false,
-      "firstSeenAt": "2026-12-31T23:29:03Z",
-      "lastSeenAt": "2026-12-31T23:29:03Z",
-      "samples": [
-        [
-          "2026-12-31T23:29:03Z",
-          865
-        ]
-      ]
-    }
-  },
+  "open": {},
   "sessions": [
     {
       "channelId": "UCb8nGgTFAL6B5zOm060Ff3Q",
@@ -16138,12 +16099,7 @@
       "game": null,
       "peakViewers": 238,
       "avgViewers": 238.0,
-      "samples": [
-        [
-          "2026-11-16T18:47:16Z",
-          238
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -16160,12 +16116,7 @@
       "game": null,
       "peakViewers": 33,
       "avgViewers": 33.0,
-      "samples": [
-        [
-          "2026-11-16T18:47:16Z",
-          33
-        ]
-      ],
+      "samples": [],
       "isTargetGame": false
     },
     {
@@ -23841,6 +23792,50 @@
         [
           "2026-12-31T18:03:09Z",
           45
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UC6FprWVXuULaY9mZOcqTe4A",
+      "name": "甘音あむ",
+      "videoId": "qpzmcF0KPtU",
+      "videoUrl": "https://www.youtube.com/watch?v=qpzmcF0KPtU",
+      "start": "2026-12-31T23:29:03Z",
+      "end": "2027-01-01T03:58:06Z",
+      "minutes": 269.1,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【朝枠】1月1日はあさあむですよー【甘音あむ / ネオポルテ】",
+      "game": null,
+      "peakViewers": 225,
+      "avgViewers": 225.0,
+      "samples": [
+        [
+          "2026-12-31T23:29:03Z",
+          225
+        ]
+      ],
+      "isTargetGame": false
+    },
+    {
+      "channelId": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+      "name": "望月ほぐの",
+      "videoId": "0ASN6zs1FIA",
+      "videoUrl": "https://www.youtube.com/watch?v=0ASN6zs1FIA",
+      "start": "2026-12-31T23:29:03Z",
+      "end": "2027-01-01T03:58:06Z",
+      "minutes": 269.1,
+      "startSource": "observed",
+      "endSource": "observed",
+      "title": "【朝活/雑談】#334［2027.1/1］2027年最初の朝に癒しをお届け！【望月ほぐの/ゆにれいど！】",
+      "game": null,
+      "peakViewers": 865,
+      "avgViewers": 865.0,
+      "samples": [
+        [
+          "2026-12-31T23:29:03Z",
+          865
         ]
       ],
       "isTargetGame": false
